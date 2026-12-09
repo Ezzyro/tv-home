@@ -1,8 +1,13 @@
 (function () {
+  // TV Home v7. Motion rules (animation-principles, premium-minimal limits): only transform + opacity
+  // animate, slow-out arrivals, quick ease-in exits, no bounce or overshoot.
   var BASE = /^https?:/.test(location.protocol) ? "" : CONFIG.server;
+  var Q = {};
+  location.search.replace(/^\?/, "").split("&").forEach(function (kv) { if (kv) { var p = kv.split("="); Q[p[0]] = decodeURIComponent(p[1] || "1"); } });
   function $(id) { return document.getElementById(id); }
   function esc(s) { var d = document.createElement("div"); d.textContent = s == null ? "" : String(s); return d.innerHTML; }
   function pad(n) { return n < 10 ? "0" + n : "" + n; }
+  var stage = $("stage"), scale = 1;
 
   function beacon(msg) {
     try {
@@ -15,29 +20,83 @@
   window.onerror = function (m, src, line) { beacon("ERROR " + m + " @" + line); };
 
   function fit() {
-    var s = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
-    $("stage").style.transform = "scale(" + s + ")";
+    scale = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
+    stage.style.transform = "scale(" + scale + ")";
   }
   window.addEventListener("resize", fit); fit();
+  if (CONFIG.motion === "lite") stage.classList.add("lite");
 
-  var img = new Image();
-  img.onload = function () { $("wall").style.backgroundImage = "url(" + CONFIG.wallpaper + ")"; };
-  img.src = CONFIG.wallpaper;
+  // ---- Living wallpaper: stars + embers (fixed seed, so the sky is the same every launch) ----
+  var seed = 7;
+  function R() { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; }
+  (function () {
+    var h = "", n = 0;
+    while (n < 48) {
+      var x = R() * 1920, y = R() * 640;
+      var dark = y < 230 ? (x < 800 || x > 1120) : (x < 330 || x > 1600);
+      if (!dark) continue;
+      var s = R() < .25 ? 3 : 2;
+      h += '<i class="st" style="left:' + x.toFixed(0) + "px;top:" + y.toFixed(0) + "px;width:" + s + "px;height:" + s +
+        "px;animation-duration:" + (3 + R() * 5).toFixed(2) + "s;animation-delay:-" + (R() * 6).toFixed(2) + 's"></i>';
+      n++;
+    }
+    $("stars").innerHTML = h; h = "";
+    for (var i = 0; i < 26; i++) {
+      h += '<i class="em" style="left:' + (700 + R() * 520).toFixed(0) + "px;top:" + (925 + R() * 60).toFixed(0) +
+        "px;--dx:" + ((R() - .5) * 170).toFixed(0) + "px;--dy:-" + (300 + R() * 480).toFixed(0) +
+        "px;animation-duration:" + (9 + R() * 8).toFixed(2) + "s;animation-delay:-" + (R() * 16).toFixed(2) + 's"></i>';
+    }
+    $("embers").innerHTML = h;
+  })();
 
-  // ---- Icons (thin line, currentColor) ----
+  // ---- Time of day: dawn / day / dusk / night tints cross-fade ----
+  var skyNow = "";
+  function sky(H) {
+    if (Q.hour) H = +Q.hour;
+    var t = H >= 5 && H < 8 ? "dawn" : H >= 8 && H < 16 ? "day" : H >= 16 && H < 19 ? "dusk" : "night";
+    if (t === skyNow) return;
+    if (skyNow) stage.classList.remove("t-" + skyNow);
+    stage.classList.add("t-" + t); skyNow = t;
+  }
+
+  // ---- Weather you can see ----
+  var wxNow = "";
+  function wxFx(code, isDay) {
+    var k = code >= 95 ? "storm" : code >= 51 ? "rain" : code === 45 || code === 48 ? "fog" : code === 3 ? "cloudy" : code === 2 ? "partly" : "clear";
+    if (Q.wx) k = Q.wx;
+    if (k === wxNow) return; wxNow = k;
+    var h = "", i;
+    if (k === "rain" || k === "storm") for (i = 0; i < 64; i++) {
+      h += '<i class="drop" style="left:' + (-120 + R() * 2160).toFixed(0) + "px;opacity:" + (.14 + R() * .22).toFixed(2) +
+        ";animation-duration:" + (.65 + R() * .45).toFixed(2) + "s;animation-delay:-" + R().toFixed(2) + 's"></i>';
+    }
+    var hz = { partly: 1, cloudy: 3, fog: 4, rain: 2, storm: 3 }[k] || 0;
+    for (i = 0; i < hz; i++) {
+      h += '<div class="haze" style="left:' + (-300 + R() * 1700).toFixed(0) + "px;top:" + (-150 + R() * 700).toFixed(0) +
+        "px;width:" + (1100 + R() * 500).toFixed(0) + "px;height:" + (500 + R() * 250).toFixed(0) + "px;opacity:" + (k === "fog" ? 1 : .7) +
+        ";animation-duration:" + (70 + R() * 50).toFixed(0) + "s;animation-delay:-" + (R() * 60).toFixed(0) + 's"></div>';
+    }
+    if (k === "storm") h += '<div class="flash"></div>';
+    if (k === "clear" && isDay) h += '<div class="sunleak"></div>';
+    $("wx").innerHTML = h;
+  }
+
+  // ---- Icons ----
   var I = {
     home: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 2.5 11h2.5v9h5.5v-6h3v6H19v-9h2.5z"/></svg>',
     play: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg>',
     music: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>',
-    arrow: '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>',
     sun: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>',
+    partly: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="9" cy="9" r="3.2"/><path d="M9 2.5v1.6M3.6 4.6l1.1 1.1M2.5 9h1.6M14.4 4.6l-1.1 1.1"/><path d="M9 20h8.5a3.5 3.5 0 0 0 .4-7 5 5 0 0 0-9.4 1.2A2.9 2.9 0 0 0 9 20z"/></svg>',
     cloud: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 18h10a4 4 0 0 0 .5-8 6 6 0 0 0-11.5 1.5A3.3 3.3 0 0 0 7 18z"/></svg>',
     rain: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 15h10a4 4 0 0 0 .5-8 6 6 0 0 0-11.5 1.5A3.3 3.3 0 0 0 7 15z"/><path d="m9 18-1 3m5-3-1 3m5-3-1 3"/></svg>',
     fog: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 9h16M3 13h18M5 17h14"/></svg>',
-    storm: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 15h10a4 4 0 0 0 .5-8 6 6 0 0 0-11.5 1.5A3.3 3.3 0 0 0 7 15z"/><path d="m12 15-2 4h4l-2 4"/></svg>'
+    storm: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 15h10a4 4 0 0 0 .5-8 6 6 0 0 0-11.5 1.5A3.3 3.3 0 0 0 7 15z"/><path d="m12 15-2 4h4l-2 4"/></svg>',
+    yt: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg>'
   };
   function wIcon(code) {
     if (code === 0 || code === 1) return I.sun;
+    if (code === 2) return I.partly;
     if (code === 45 || code === 48) return I.fog;
     if (code >= 95) return I.storm;
     if (code >= 51) return I.rain;
@@ -47,17 +106,41 @@
     51:"Light drizzle right now",53:"Drizzle right now",55:"Drizzle right now",61:"Light rain right now",63:"It's raining right now",65:"Heavy rain right now",
     80:"Showers right now",81:"Showers right now",82:"Heavy showers right now",95:"Thunderstorm right now"};
 
-  // ---- Clock + greeting ----
+  // ---- Rolling digits: only the characters that changed roll up ----
+  function chr(c) { return c === " " ? "&nbsp;" : esc(c); }
+  function roll(el, str) {
+    if (el._s === str) return;
+    if (el._s == null || el._s.length !== str.length) {
+      el.innerHTML = str.split("").map(function (c) { return '<span class="dg"><i>' + chr(c) + "</i></span>"; }).join("");
+      el._s = str; return;
+    }
+    for (var i = 0; i < str.length; i++) if (str.charAt(i) !== el._s.charAt(i)) (function (slot, c) {
+      var old = slot.firstChild, nx = document.createElement("i");
+      while (slot.children.length > 1) slot.removeChild(slot.lastChild);
+      nx.className = "nx"; nx.innerHTML = chr(c); slot.appendChild(nx);
+      void nx.offsetWidth;
+      old.className = "gone"; nx.style.transition = "transform .7s cubic-bezier(.22,1,.36,1) .08s, opacity .55s cubic-bezier(.22,1,.36,1) .08s";
+      nx.style.transform = "translate3d(0,0,0)"; nx.style.opacity = "1";
+      setTimeout(function () { if (old.parentNode === slot) slot.removeChild(old); nx.className = ""; nx.removeAttribute("style"); }, 850);
+    })(el.children[i], str.charAt(i));
+    el._s = str;
+  }
+
+  // ---- Clock, greeting, sky ----
   var DAYS = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
   var MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var greetNow = "", dayNow = "";
   function tick() {
-    var d = new Date(), H = d.getHours(), h = H % 12 || 12;
-    $("clock").textContent = h + ":" + pad(d.getMinutes()) + " " + (H < 12 ? "AM" : "PM");
+    var d = new Date(), H = d.getHours(), h = H % 12 || 12, mm = pad(d.getMinutes());
+    roll($("clock"), h + ":" + mm + " " + (H < 12 ? "AM" : "PM"));
+    roll($("aClock"), h + ":" + mm);
     var g = H < 5 ? "Good night" : H < 12 ? "Good morning" : H < 17 ? "Good afternoon" : "Good evening";
-    $("greet").innerHTML = g + ",<br>" + esc(CONFIG.name || "");
-    $("date").textContent = DAYS[d.getDay()] + ", " + d.getDate() + " " + MONTHS[d.getMonth()];
+    if (g !== greetNow) { $("greet").innerHTML = g + ",<br>" + esc(CONFIG.name || ""); greetNow = g; }
+    var ds = DAYS[d.getDay()] + ", " + d.getDate() + " " + MONTHS[d.getMonth()];
+    if (ds !== dayNow) { $("date").textContent = ds; $("aDate").textContent = ds; dayNow = ds; renderCards(); }
+    sky(H);
   }
-  tick(); setInterval(tick, 5000);
+  tick(); setInterval(tick, 1000);
 
   // ---- Weather (direct from open-meteo) ----
   function weather() {
@@ -65,13 +148,12 @@
     if (!c || c.lat == null) { $("weather").innerHTML = '<div class="wset">Weather: set your city in config.js</div>'; return; }
     var x = new XMLHttpRequest();
     x.open("GET", "https://api.open-meteo.com/v1/forecast?latitude=" + c.lat + "&longitude=" + c.lon +
-      "&current=temperature_2m,weather_code&hourly=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min&timezone=auto&forecast_days=2");
+      "&current=temperature_2m,weather_code,is_day&hourly=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min&timezone=auto&forecast_days=2");
     x.onload = function () {
       try {
         var w = JSON.parse(x.responseText), now = new Date(), h = '<div class="wnow"><div class="tiny">' +
           (c.name ? c.name + "  ·  " : "") + (WTXT[w.current.weather_code] || "Right now") + '</div><div class="temps">' + Math.round(w.current.temperature_2m) +
           '<sup>°</sup><span>' + Math.round(w.daily.temperature_2m_min[0]) + "<sup>°</sup></span></div></div>";
-        // next three slots, 2 hours apart
         var start = 0;
         for (var i = 0; i < w.hourly.time.length; i++) { if (new Date(w.hourly.time[i]) > now) { start = i + 1; break; } }
         for (var k = 0; k < 3; k++) {
@@ -80,8 +162,10 @@
             "<b>" + Math.round(w.hourly.temperature_2m[j]) + "°</b></div>";
         }
         $("weather").innerHTML = h;
+        wxFx(w.current.weather_code, w.current.is_day === 1);
       } catch (e) { beacon("weather " + e.message); }
     };
+    x.onerror = function () { if (Q.wx) wxFx(0, true); };
     x.send();
   }
   weather(); setInterval(weather, 30 * 60 * 1000);
@@ -93,50 +177,95 @@
     return "" + n;
   }
 
-  // ---- Navigation (apps) ----
+  // ---- Navigation (apps). Number keys 1-5 open them directly. ----
   var apps = CONFIG.apps || [];
   var navItems = [{ name: "Home", icon: I.home, home: true }].concat(apps);
   $("nav").innerHTML = navItems.map(function (a, i) {
-    return '<div class="nv' + (i === 0 ? " on" : "") + '">' + (a.icon || (a.name === "Spotify" ? I.music : I.play)) + "<span>" + esc(a.name) + "</span></div>";
+    return '<div class="nv' + (i === 0 ? " on" : "") + '">' + (a.icon || (a.name === "Spotify" ? I.music : I.play)) + "<span>" + esc(a.name) + "</span>" +
+      (i ? '<span class="n">' + i + "</span>" : "") + "</div>";
   }).join("");
 
+  // ---- Saved ideas (only on this TV, never in the public repo) ----
+  var saved = [];
+  try { saved = JSON.parse(localStorage.getItem("saved") || "[]"); } catch (e) {}
+  function isSaved(n) { for (var i = 0; i < saved.length; i++) if (saved[i].title === n.title) return i; return -1; }
+
   // ---- Cards ----
-  // Motion rules (animation-principles, premium-minimal limits): only transform + opacity
-  // animate (GPU, no repaints), slow-out easing, no bounce or overshoot, content swaps
-  // crossfade with a small rise, and the second card follows 140 ms behind the first.
   var data = null, ideaIdx = { myth: 0, tech: 0 }, LABEL = { myth: "Trending · Mythology", tech: "Trending · Tech" };
+  function has(key) { return data && data.ideas && (data.ideas[key] || []).length; }
+  function cur(key) { var l = data.ideas[key]; return l[ideaIdx[key] % l.length]; }
+  var C = 113.1;
   function ideaBody(key) {
-    var list = (data.ideas && data.ideas[key]) || [], n = list[ideaIdx[key] % list.length];
+    var list = data.ideas[key], n = cur(key);
     return '<div class="in"><div class="k">' + esc(LABEL[key]) + " · " + (ideaIdx[key] % list.length + 1) + "/" + list.length + "</div>" +
       "<h2>" + esc(n.title) + "</h2><p>" + esc(n.hook) + "</p></div>" +
-      '<div class="why"><span class="score">' + esc(n.score) + "</span><span>" + esc(n.why) + "</span></div>" +
-      '<div class="win">' + esc(n.window) + "</div>";
+      '<div class="why"><div class="ring" data-s="' + esc(n.score) + '"><svg viewBox="0 0 40 40"><circle class="bg" cx="20" cy="20" r="18"/><circle class="fg" cx="20" cy="20" r="18"/></svg><span>' +
+      esc(n.score) + "</span></div><span>" + esc(n.why) + "</span></div>" +
+      '<div class="win">' + esc(n.window) + '</div><div class="star">★</div>';
   }
-  function has(key) { return data && data.ideas && (data.ideas[key] || []).length; }
+  var MON = "JanFebMarAprMayJunJulAugSepOctNovDec";
+  function nextEvent() {
+    var fut = (data.ideas && data.ideas.future) || [], now = new Date(); now.setHours(0, 0, 0, 0);
+    var best = null;
+    fut.forEach(function (f) {
+      var m = /(\d{1,2})\s+([A-Za-z]{3})/.exec(f.date || ""); if (!m) return;
+      var mi = MON.indexOf(m[2].charAt(0).toUpperCase() + m[2].slice(1, 3).toLowerCase()) / 3; if (mi < 0) return;
+      var d = new Date(now.getFullYear(), mi, +m[1]);
+      if (d - now < -180 * 864e5) d = new Date(now.getFullYear() + 1, mi, +m[1]);
+      if (d >= now && (!best || d < best.d)) best = { d: d, f: f, days: Math.round((d - now) / 864e5) };
+    });
+    return best;
+  }
+  function ago(iso) {
+    if (!iso) return "";
+    var s = (Date.now() - new Date(iso).getTime()) / 1000;
+    if (s < 3600) return Math.max(1, Math.round(s / 60)) + " min ago";
+    if (s < 86400) return Math.round(s / 3600) + " h ago";
+    var d = Math.round(s / 86400); return d === 1 ? "yesterday" : d + " days ago";
+  }
+  function yt0() { return data && (data.youtube || [])[0]; }
+  function savedBody() {
+    return '<div class="in"><div class="k"><b>★</b> Saved · ' + saved.length + '</div><ul class="sv">' + saved.slice(0, 5).map(function (s) {
+      return "<li>" + esc(s.title) + "<i>" + (s.key === "tech" ? "Tech" : "Mythology") + " · score " + esc(s.score) + "</i></li>";
+    }).join("") + '</ul></div><div class="lbl"><div>Hold OK on an idea to save or remove it</div></div>';
+  }
   var built = "";
   function renderCards() {
     if (!data) return;
-    var fut = (data.ideas && data.ideas.future) || [];
+    var fut = (data.ideas && data.ideas.future) || [], ev = nextEvent(), yt = yt0(), lt = yt && yt.latest;
+    var sig = JSON.stringify([data.ideas || null, lt && lt.id, ev && ev.days, saved.length ? 1 : 0]);
+    if (sig === built) { updateLive(); return; }                  // same cards: leave the DOM (and any motion) alone
+    var first = !built; built = sig;
     var h = ["myth", "tech"].filter(has).map(function (k) {
       return '<div class="card idea ' + k + '"><div class="body">' + ideaBody(k) + "</div></div>";
     }).join("");
+    if (ev) h += '<div class="card cd"><div class="body"><div class="in"><div class="k">Next festival · countdown</div><div class="big">' +
+      (ev.days === 0 ? "Today" : ev.days === 1 ? "Kal" : ev.days + "<small>days</small>") + '</div></div><div class="lbl"><h3>' + esc(ev.f.title) +
+      "</h3><div>" + esc(ev.f.date) + " · " + esc(ev.f.note) + "</div></div></div></div>";
+    if (lt) h += '<div class="card up"><div class="body"><div class="in"><div class="k">Latest upload</div><h2>' + esc(lt.title) +
+      '</h2></div><div class="lbl"><div class="vv"><b class="views">' + fmt(lt.views) + '</b> views</div><div class="when">Posted ' + esc(ago(lt.published)) +
+      " · OK opens YouTube</div></div></div></div>";
     h += '<div class="card plan"><div class="body"><div class="in"><div class="k">Coming up</div><ul class="fut">' + fut.map(function (f) {
       return "<li><b>" + esc(f.date) + "</b><span>" + esc(f.title) + "<i>" + esc(f.note) + "</i></span></li>";
     }).join("") + "</ul></div></div></div>";
-    var sig = JSON.stringify(data.ideas || null);
-    if (sig === built) return;                     // same ideas: leave the DOM (and any motion) alone
-    var first = !built; built = sig;
+    if (saved.length) h += '<div class="card sv"><div class="body">' + savedBody() + "</div></div>";
     $("cards").innerHTML = h;
-    if (first) enter($("cards").children, 260);
-    paintFocus();
+    if (first) enter($("cards").children, 1000, 120);
+    if (row === 1) col = Math.min(col, $("cards").children.length - 1);
+    paintFocus(true);
   }
-  // Staged entrance: each element rises 14px and fades in, one after another.
-  function enter(els, start) {
+  function updateLive() {
+    var lt = yt0() && yt0().latest, c = document.querySelector(".card.up");
+    if (lt && c) { c.querySelector(".views").textContent = fmt(lt.views); c.querySelector(".when").textContent = "Posted " + ago(lt.published) + " · OK opens YouTube"; }
+    var s = document.querySelector(".card.sv .body"); if (s) s.innerHTML = savedBody();
+  }
+  // Staged entrance: each element rises and fades in, one after another.
+  function enter(els, start, step) {
     for (var i = 0; i < els.length; i++) (function (el, d) {
       el.classList.add("pre");
       void el.offsetWidth;
       setTimeout(function () { el.classList.remove("pre"); }, d);
-    })(els[i], start + i * 120);
+    })(els[i], start + i * (step || 120));
   }
   // Crossfade one idea card to its next idea: out (fast, ease-in) → swap → in (slow, ease-out).
   function swapCard(key, delay) {
@@ -149,63 +278,146 @@
         body.classList.remove("out"); body.classList.add("pre");
         void body.offsetWidth;
         body.classList.remove("pre");
+        paintCard(card, card.classList.contains("focus"));
       }, 230);
     }, delay || 0);
   }
-  // Full research for one idea
+  // Score ring draws itself when the card is focused; star shows saved ideas.
+  function paintCard(card, on) {
+    var r = card.querySelector(".ring");
+    if (r) r.querySelector(".fg").style.strokeDashoffset = on ? (C * (1 - Math.max(0, Math.min(10, +r.getAttribute("data-s") || 0)) / 10)).toFixed(1) : C;
+    if (/idea/.test(card.className)) card.classList.toggle("saved", isSaved(cur(/tech/.test(card.className) ? "tech" : "myth")) >= 0);
+  }
+
+  // ---- Detail: the focused card grows into the full research page ----
   var open = null;
   function detailHtml(key) {
-    var n = data.ideas[key][ideaIdx[key] % data.ideas[key].length];
-    return '<div class="dc"><div class="dk">' + (key === "myth" ? "Mythology channel" : "Tech channel") + " · score " + esc(n.score) + "/10 · " + esc(n.window) + "</div>" +
+    var n = cur(key);
+    return '<div class="dc"><div class="dk">' + (key === "myth" ? "Mythology channel" : "Tech channel") + " · score " + esc(n.score) + "/10 · " + esc(n.window) +
+      (isSaved(n) >= 0 ? " · ★ saved" : "") + "</div>" +
       "<h2>" + esc(n.title) + '</h2><div class="dh">“' + esc(n.hook) + '”</div><div class="dw">Why now: ' + esc(n.why) + "</div><ul>" +
       (n.facts || []).map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("") + '</ul><div class="ds">Sources: ' + esc((n.sources || []).join(" · ")) +
-      '</div></div><div class="dx">OK or Back to close  ·  ← → next idea</div>';
+      '</div></div><div class="dx">OK or Back to close  ·  ← → next idea  ·  hold OK to save ★</div>';
   }
+  function rectOf(el) {
+    var b = el.getBoundingClientRect(), s = stage.getBoundingClientRect();
+    return { x: (b.left - s.left) / scale, y: (b.top - s.top) / scale, w: b.width / scale, h: b.height / scale };
+  }
+  function toRect(p, r) { p.style.transform = "translate3d(" + r.x.toFixed(1) + "px," + r.y.toFixed(1) + "px,0) scale3d(" + (r.w / 1920).toFixed(4) + "," + (r.h / 1080).toFixed(4) + ",1)"; }
   function showDetail(key) {
     if (!has(key)) return;
-    var d = $("detail");
-    d.innerHTML = detailHtml(key);
-    open = key; d.classList.remove("on"); void d.offsetWidth; d.classList.add("on");
+    var d = $("detail"), p = d.querySelector(".panel"), card = document.querySelector(".card.idea." + key);
+    var w = d.querySelector(".wrap"); if (!w) { w = document.createElement("div"); w.className = "wrap"; d.appendChild(w); }
+    w.innerHTML = detailHtml(key); open = key;
+    p.className = "panel"; p.style.opacity = ".6";
+    if (card) toRect(p, rectOf(card)); else p.style.transform = "scale3d(.9,.9,1)";
+    d.classList.add("on"); void p.offsetWidth;
+    p.className = "panel go"; p.style.transform = "translate3d(0,0,0)"; p.style.opacity = "1";
+    d.classList.add("show");
   }
   function stepDetail(dir) {
-    var list = data.ideas[open], d = $("detail"), dc = d.querySelector(".dc");
+    var list = data.ideas[open], w = $("detail").querySelector(".wrap"), dc = w.querySelector(".dc");
     ideaIdx[open] = (ideaIdx[open] + dir + list.length) % list.length;
     swapCard(open);
     dc.classList.add("out");
     setTimeout(function () {
       var x = document.createElement("div"); x.innerHTML = detailHtml(open);
-      var nd = x.firstChild; nd.classList.add("pre");
-      d.replaceChild(nd, dc); void nd.offsetWidth; nd.classList.remove("pre");
+      var nd = x.firstChild; nd.classList.add("pre", "swap");
+      w.replaceChild(nd, dc); void nd.offsetWidth; nd.classList.remove("pre");
     }, 200);
   }
-  function closeDetail() { $("detail").classList.remove("on"); open = null; }
+  function closeDetail() {
+    var d = $("detail"), p = d.querySelector(".panel"), card = document.querySelector(".card.idea." + open);
+    d.classList.remove("show"); p.className = "panel back";
+    if (card) toRect(p, rectOf(card)); p.style.opacity = "0";
+    open = null;
+    setTimeout(function () { if (!open) d.classList.remove("on"); }, 400);
+  }
+
+  // ---- Toast + milestone sweep ----
+  var toastT;
+  function toast(html, ms) {
+    var t = $("toast"); t.innerHTML = html; t.classList.add("on");
+    clearTimeout(toastT); toastT = setTimeout(function () { t.classList.remove("on"); }, ms || 2600);
+  }
+  var MILES = [100, 250, 500, 1000, 2500, 5000, 10000, 25000, 50000, 100000, 250000, 500000, 1000000];
+  function today() { var d = new Date(); return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()); }
+  function milestone(subs) {
+    var m = 0; MILES.forEach(function (x) { if (subs >= x) m = x; });
+    var st = localStorage.getItem("mile");
+    if (Q.milestone) st = "0", m = m || 100;
+    if (st == null) { localStorage.setItem("mile", m); return; }        // first run: don't celebrate old milestones
+    if (m > +st) {
+      localStorage.setItem("mile", m); localStorage.setItem("mileDay", today());
+      setTimeout(function () {
+        var s = $("sweep"); s.classList.remove("go"); void s.offsetWidth; s.classList.add("go");
+        toast("New milestone · <b>" + fmt(m) + " subscribers</b>", 8000);
+      }, 2200);
+    }
+  }
+
+  // ---- Stats: count up, "+N today" rises in, 14-day sparkline draws itself ----
+  var shown = {};
+  function countTo(el, from, to, dur, done) {
+    var t0 = null;
+    function f(ts) {
+      if (!t0) t0 = ts;
+      var p = Math.min(1, (ts - t0) / dur), e = 1 - Math.pow(1 - p, 3);
+      el.textContent = fmt(Math.round(from + (to - from) * e));
+      if (p < 1) requestAnimationFrame(f); else { el.textContent = fmt(to); if (done) done(); }
+    }
+    requestAnimationFrame(f);
+  }
+  function sparkSvg(pts) {
+    var v = pts.map(function (p) { return p.subs; }), mn = Math.min.apply(0, v), mx = Math.max.apply(0, v), n = v.length;
+    var xy = v.map(function (s, i) { return [(i / (n - 1) * 150).toFixed(1), (32 - (mx === mn ? .5 : (s - mn) / (mx - mn)) * 28).toFixed(1)]; });
+    var l = "M" + xy.map(function (p) { return p.join(","); }).join(" L");
+    var last = xy[n - 1];
+    return '<svg viewBox="0 0 150 34"><path class="a" d="' + l + ' L150,34 L0,34 Z"/><path class="l" d="' + l + '"/><circle cx="' + last[0] + '" cy="' + last[1] + '" r="3.5"/></svg>';
+  }
   function renderInfo() {
-    if (!data) return;
-    var yt = (data.youtube || [])[0]; if (!yt) return;
-    function delta(n) { return n == null ? "" : '<em class="' + (n > 0 ? "up" : n < 0 ? "down" : "flat") + '">' + (n > 0 ? "+" : "") + fmt(n) + " today</em>"; }
-    var items = [
-      ["Subscribers", yt.subs, delta(yt.subsToday)],
-      ["Total views", yt.views, delta(yt.viewsToday)],
-      ["Videos", yt.videos, ""]
-    ];
-    $("info").innerHTML = '<div class="who"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg><span>' +
-      esc(yt.handle) + "</span></div>" + items.map(function (m) {
-        return (m[0] === "Subscribers" ? "" : '<div class="vr"></div>') + '<div class="mk"><span class="tiny">' + m[0] + "</span><b>" + fmt(m[1]) + m[2] + "</b></div>";
-      }).join("");
+    var yt = yt0(); if (!yt) return;
+    var spark = yt.spark || [];
+    if (Q.demo && spark.length < 2) spark = [96, 97, 97, 99, 100, 101, 103, 104, 104, 106, 107, 109, 110, yt.subs].map(function (s) { return { subs: s }; });
+    function delta(n) { return n == null ? "" : '<em class="pre ' + (n > 0 ? "up" : n < 0 ? "down" : "flat") + '">' + (n > 0 ? "+" : "") + fmt(n) + " today</em>"; }
+    var badge = localStorage.getItem("mileDay") === today() ? '<span class="badge">' + fmt(+localStorage.getItem("mile")) + " ★</span>" : "";
+    var items = [["subs", "Subscribers", yt.subs, delta(yt.subsToday) + badge], ["views", "Total views", yt.views, delta(yt.viewsToday)], ["videos", "Videos", yt.videos, ""]];
+    var sig = yt.handle + "|" + spark.length + "|" + badge;
+    if ($("info")._sig !== sig) {
+      $("info")._sig = sig;
+      $("info").innerHTML = '<div class="who">' + I.yt + "<span>" + esc(yt.handle) + "</span>" +
+        (spark.length >= 2 ? '<span class="sp">' + spark.length + " days" + sparkSvg(spark) + "</span>" : "") + "</div>" +
+        items.map(function (m, i) {
+          return (i ? '<div class="vr"></div>' : "") + '<div class="mk"><span class="tiny">' + m[1] + '</span><b><span data-k="' + m[0] + '">' + fmt(m[2]) + "</span>" + m[3] + "</b></div>";
+        }).join("");
+      var sp = $("info").querySelector(".sp");
+      if (sp) {
+        var l = sp.querySelector("path.l"), len = l.getTotalLength();
+        l.style.strokeDasharray = len; l.style.strokeDashoffset = len;
+        setTimeout(function () { l.style.strokeDashoffset = 0; sp.classList.add("drawn"); }, 1100);
+      }
+    }
+    items.forEach(function (m) {
+      var el = $("info").querySelector('[data-k="' + m[0] + '"]'); if (!el || m[2] == null) return;
+      var from = shown[m[0]] == null ? Math.round(m[2] * .9) : shown[m[0]], first = shown[m[0]] == null;
+      shown[m[0]] = m[2];
+      if (from === m[2] && !first) return;
+      el.textContent = fmt(from);
+      setTimeout(function () {
+        countTo(el, from, m[2], first ? 1600 : 1200, function () {
+          var em = el.parentNode.querySelector("em.pre"); if (em) em.classList.remove("pre");
+        });
+      }, first ? 1000 : 0);
+    });
+    milestone(yt.subs);
   }
-  function ago(iso) {
-    if (!iso) return "";
-    var s = (Date.now() - new Date(iso).getTime()) / 1000;
-    if (s < 3600) return Math.max(1, Math.round(s / 60)) + " min ago";
-    if (s < 86400) return Math.round(s / 3600) + " h ago";
-    var d = Math.round(s / 86400); return d === 1 ? "yesterday" : d + " days ago";
-  }
-  // rotate the idea cards slowly
-  setInterval(function () { if (open) return; ideaIdx.myth++; ideaIdx.tech++; swapCard("myth", 0); swapCard("tech", 140); }, 40000);
+
+  // rotate the idea cards slowly (not while reading one, or in ambient mode)
+  setInterval(function () { if (open || amb) return; ideaIdx.myth++; ideaIdx.tech++; swapCard("myth", 0); swapCard("tech", 140); }, 40000);
 
   function load() {
     var x = new XMLHttpRequest();
-    x.open("GET", (CONFIG.dataUrl || BASE + "/data.json") + "?t=" + Date.now());
+    x.open("GET", (Q.data || CONFIG.dataUrl || BASE + "/data.json") + "?t=" + Date.now());
     x.timeout = 15000;
     x.onload = function () {
       try {
@@ -215,57 +427,166 @@
     };
     x.send();
   }
-  try { var c = localStorage.getItem("dash"); if (c) { data = JSON.parse(c); renderCards(); renderInfo(); } } catch (e) {}
-  load(); setInterval(load, 10 * 60 * 1000);
-  setTimeout(function () { location.reload(); }, 4 * 60 * 60 * 1000);
+
+  // ---- Ambient "Frame" mode: after 2 idle minutes (or Blue) only the clock + today's shloka stay ----
+  var amb = false, idleT;
+  function shlokaHtml() {
+    var L = window.SHLOKAS || []; if (!L.length) return "";
+    var d = new Date(), doy = Math.floor((d - new Date(d.getFullYear(), 0, 0)) / 864e5), s = L[doy % L.length];
+    return '<div class="sa a a3">' + s.sa.map(esc).join("<br>") + '</div><div class="m a a4">' + esc(s.m) + '</div><div class="r a a5">Bhagavad Gita ' + esc(s.ref) + "</div>";
+  }
+  function enterAmbient() {
+    if (amb) return;
+    if (open) closeDetail();
+    $("shloka").innerHTML = shlokaHtml();
+    $("aClock").className = "roll a a1"; $("aDate").className = "a a2";
+    amb = true; stage.classList.add("amb");
+    $("sky").style.transform = "translate3d(0,0,0)";
+  }
+  function exitAmbient() { amb = false; stage.classList.remove("amb"); paintFocus(); }
+  function wake() { clearTimeout(idleT); idleT = setTimeout(enterAmbient, (CONFIG.ambientAfter || 120) * 1000); }
+
+  // ---- Optional soft tick on focus moves (CONFIG.tickSound) ----
+  var ac = null;
+  function tickSound() {
+    if (!CONFIG.tickSound) return;
+    try {
+      ac = ac || new (window.AudioContext || window.webkitAudioContext)();
+      var o = ac.createOscillator(), g = ac.createGain(), t = ac.currentTime;
+      o.frequency.value = 1900; g.gain.setValueAtTime(.025, t); g.gain.exponentialRampToValueAtTime(.0001, t + .04);
+      o.connect(g); g.connect(ac.destination); o.start(t); o.stop(t + .05);
+    } catch (e) {}
+  }
 
   // ---- Remote focus: row 0 = nav, row 1 = cards ----
   var row = 0, col = 1;
-  function paintFocus() {
+  function paintFocus(quiet) {
     var nv = $("nav").children, cd = $("cards").children, k;
-    for (k = 0; k < nv.length; k++) nv[k].className = "nv" + (k === 0 ? " on" : "") + (row === 0 && k === col ? " focus" : "");
-    for (k = 0; k < cd.length; k++) cd[k].className = cd[k].className.replace(/ focus/g, "") + (row === 1 && k === col ? " focus" : "");
+    for (k = 0; k < nv.length; k++) nv[k].classList.toggle("focus", row === 0 && k === col);
+    for (k = 0; k < cd.length; k++) {
+      var on = row === 1 && k === col;
+      cd[k].classList.toggle("focus", on); cd[k].classList.toggle("dimmed", row === 1 && !on);
+      paintCard(cd[k], on);
+    }
     $("cards").style.transform = "translate3d(" + (row === 1 ? -col * 500 : 0) + "px,0,0)";
+    // parallax: the wallpaper drifts a little against the cards
+    if (!amb) $("sky").style.transform = row === 1 ? "translate3d(" + (-col * 10 - 6) + "px,-4px,0)" : "translate3d(" + ((col - 3) * -3) + "px,0,0)";
+    if (!quiet) tickSound();
   }
   function launchApp(a) {
     if (!a || a.home) return;
-    if (!a.appId) { beacon("no appId for " + a.name); return; }
+    if (!a.appId) { toast(esc(a.name) + " isn't installed on the TV yet"); beacon("no appId for " + a.name); return; }
     try { tizen.application.launch(a.appId, null, function (e) { beacon("launch fail " + a.name + " " + e.message); }); }
     catch (e) { beacon("launch (not on TV) " + a.name); }
   }
-  function activate() {
+  function cardKey(c) { return /idea/.test(c.className) ? (/tech/.test(c.className) ? "tech" : "myth") : null; }
+  function shortOk() {
+    if (open) return closeDetail();
     if (row === 0) return launchApp(navItems[col]);
     var c = $("cards").children[col]; if (!c) return;
-    if (/idea/.test(c.className)) showDetail(/tech/.test(c.className) ? "tech" : "myth");
+    if (cardKey(c)) showDetail(cardKey(c));
+    else if (/ up/.test(c.className)) launchApp(apps.filter(function (a) { return a.name === "YouTube"; })[0]);
   }
+  function longOk() {
+    var key = open || (row === 1 && $("cards").children[col] && cardKey($("cards").children[col]));
+    if (!key) return shortOk();
+    var n = cur(key), i = isSaved(n);
+    if (i >= 0) { saved.splice(i, 1); toast("Removed from saved"); }
+    else { saved.unshift({ key: key, title: n.title, score: n.score }); saved = saved.slice(0, 12); toast("<b>★ Saved</b> · " + esc(n.title)); }
+    localStorage.setItem("saved", JSON.stringify(saved));
+    var c = document.querySelector(".card.idea." + key); if (c) paintCard(c, c.classList.contains("focus"));
+    renderCards();
+  }
+  function jump(sel) {
+    if (open) closeDetail();
+    var cd = $("cards").children;
+    for (var i = 0; i < cd.length; i++) if (cd[i].matches(sel)) { row = 1; col = i; paintFocus(); return; }
+  }
+  // OK: short press acts on release, a hold (key repeats) saves the idea.
+  var okT = null, okRep = 0, okHeld = false, swallow = false;
   document.addEventListener("keydown", function (e) {
+    var c = e.keyCode;
+    wake();
+    if (amb) { if (c === 13) swallow = true; exitAmbient(); return; }
+    if (c === 13) {
+      if (okHeld || e.repeat) { okRep++; return; }
+      okHeld = true; okRep = 0;
+      okT = setTimeout(function () { okT = null; if (okRep > 0) longOk(); else { okHeld = false; shortOk(); } }, 800);
+      return;
+    }
+    if (c === 403) return jump(".idea.myth");                    // Red
+    if (c === 404) return jump(".idea.tech");                    // Green
+    if (c === 405) return jump(".cd, .plan");                    // Yellow
+    if (c === 406) return enterAmbient();                        // Blue
+    if (c >= 49 && c <= 57) return launchApp(apps[c - 49]);      // 1-5 → apps
     if (open) {
-      if (e.keyCode === 13 || e.keyCode === 10009 || e.keyCode === 27) closeDetail();
-      else if (e.keyCode === 39 || e.keyCode === 37) stepDetail(e.keyCode === 39 ? 1 : -1);
+      if (c === 10009 || c === 27) closeDetail();
+      else if (c === 39 || c === 37) stepDetail(c === 39 ? 1 : -1);
       return;
     }
     var max = row === 0 ? navItems.length : $("cards").children.length;
-    if (e.keyCode === 37) col = Math.max(0, col - 1);
-    else if (e.keyCode === 39) col = Math.min(max - 1, col + 1);
-    else if (e.keyCode === 38) { row = 0; col = Math.min(col, navItems.length - 1); }
-    else if (e.keyCode === 40) { if (row === 0) col = 0; row = 1; }
-    else if (e.keyCode === 13) activate();
-    else if (e.keyCode === 10009) { try { tizen.application.getCurrentApplication().exit(); } catch (x) {} return; }
+    if (c === 37) col = Math.max(0, col - 1);
+    else if (c === 39) col = Math.min(max - 1, col + 1);
+    else if (c === 38) { row = 0; col = Math.min(col, navItems.length - 1); }
+    else if (c === 40) { if (row === 0) col = 0; row = 1; }
+    else if (c === 10009) { try { tizen.application.getCurrentApplication().exit(); } catch (x) {} return; }
+    else return;
     paintFocus();
   });
+  document.addEventListener("keyup", function (e) {
+    if (e.keyCode !== 13) return;
+    if (swallow) { swallow = false; okHeld = false; return; }
+    if (!okHeld) return;
+    okHeld = false;
+    if (okT) { clearTimeout(okT); okT = null; shortOk(); }
+  });
+  document.addEventListener("click", function () { wake(); if (amb) exitAmbient(); }, true);
   $("cards").onclick = function (e) {
     var t = e.target.closest(".card"); if (!t) return;
-    row = 1; col = [].indexOf.call($("cards").children, t); paintFocus(); activate();
+    row = 1; col = [].indexOf.call($("cards").children, t); paintFocus(); shortOk();
   };
-  $("detail").onclick = closeDetail;
+  $("detail").onclick = function () { if (open) closeDetail(); };
   $("nav").onclick = function (e) {
     var t = e.target.closest(".nv"); if (!t) return;
-    row = 0; col = [].indexOf.call($("nav").children, t); paintFocus(); activate();
+    row = 0; col = [].indexOf.call($("nav").children, t); paintFocus(); shortOk();
   };
-  // Page entrance: greeting, then weather + stats (cards stage themselves when data arrives)
-  enter([$("hello"), $("weather"), $("info")], 60);
-  paintFocus();
+  try {
+    ["ColorF0Red", "ColorF1Green", "ColorF2Yellow", "ColorF3Blue", "1", "2", "3", "4", "5"].forEach(function (k) {
+      try { tizen.tvinputdevice.registerKey(k); } catch (e) {}
+    });
+  } catch (e) {}
+
+  // ---- Opening: sky fades up, the rule draws, then nav, greeting, weather, stats, cards ----
+  enter([$("rule")], 250);
+  enter($("nav").children, 380, 45);
+  enter([$("hello")], 560); enter([$("weather")], 720); enter([$("info")], 840);
+  requestAnimationFrame(function () { requestAnimationFrame(function () { stage.classList.remove("booting"); }); });
+  try { var cached = localStorage.getItem("dash"); if (cached && !Q.data) { data = JSON.parse(cached); renderCards(); renderInfo(); } } catch (e) {}
+  load(); setInterval(load, 10 * 60 * 1000);
+  setTimeout(function () { location.reload(); }, 4 * 60 * 60 * 1000);
+  paintFocus(true); wake();
+  if (Q.amb) setTimeout(enterAmbient, 1500);
+  // preview helper: ?keys=40,39,13 presses remote keys after the entrance
+  if (Q.keys) Q.keys.split(",").forEach(function (c, i) {
+    setTimeout(function () {
+      document.dispatchEvent(new KeyboardEvent("keydown", { keyCode: +c, bubbles: true }));
+      document.dispatchEvent(new KeyboardEvent("keyup", { keyCode: +c, bubbles: true }));
+    }, 2600 + i * 350);
+  });
 
   try { webapis.appcommon.setScreenSaver(webapis.appcommon.AppCommonScreenSaverState.SCREEN_SAVER_OFF); } catch (e) {}
-  setTimeout(function () { beacon({ ok: "rendered", v: 2, w: window.innerWidth, h: window.innerHeight }); }, 3000);
+  setTimeout(function () { beacon({ ok: "rendered", v: 7, w: window.innerWidth, h: window.innerHeight }); }, 3000);
+  // Measure real frame rate on the TV; drop to lite motion if the GPU can't keep up.
+  setTimeout(function () {
+    var n = 0, t0 = performance.now();
+    (function f() {
+      n++;
+      if (performance.now() - t0 < 5000) requestAnimationFrame(f);
+      else {
+        var fps = Math.round(n * 1000 / (performance.now() - t0));
+        if (fps < 40 && CONFIG.motion !== "full") stage.classList.add("lite");
+        beacon({ fps: fps, lite: stage.classList.contains("lite") });
+      }
+    })();
+  }, 9000);
 })();

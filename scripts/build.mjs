@@ -39,12 +39,26 @@ async function channel(handle, history) {
   const views = num((page.match(/"viewCountText":"([^"]+)"/) || [])[1]);
   const videos = num((page.match(/"videoCountText":"([^"]+)"/) || [])[1]);
   if (subs == null) throw new Error("no subscriber count on page");
+  const channelId = (page.match(/"externalId":"(UC[^"]+)"/) || [])[1];
   const day = today();
   const h = (history[handle] = history[handle] || {});
   if (!h[day]) h[day] = { subs, views };                 // first reading of the day
   const base = h[day];
-  return { handle, subs, views, videos,
+  // last 14 days of first-of-day readings, for the sparkline
+  const spark = Object.keys(h).sort().slice(-14).map((d) => ({ d, subs: h[d].subs, views: h[d].views }));
+  return { handle, subs, views, videos, spark, latest: channelId ? await latest(channelId) : null,
     subsToday: subs - base.subs, viewsToday: views != null && base.views != null ? views - base.views : null };
+}
+
+// Newest upload from the channel's public RSS feed (no key needed).
+async function latest(channelId) {
+  try {
+    const xml = await get("https://www.youtube.com/feeds/videos.xml?channel_id=" + channelId);
+    const e = (xml.match(/<entry>([\s\S]*?)<\/entry>/) || [])[1];
+    if (!e) return null;
+    const v = (e.match(/<media:statistics views="(\d+)"/) || [])[1];
+    return { id: tag(e, "yt:videoId"), title: tag(e, "title"), published: tag(e, "published"), views: v ? +v : null };
+  } catch (err) { console.log("latest", err.message); return null; }
 }
 
 // One news photo per idea, found from its imageQuery (Bing News RSS).

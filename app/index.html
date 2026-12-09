@@ -8,29 +8,51 @@
 <script src="$WEBAPIS/webapis/webapis.js"></script>
 </head>
 <body>
-<div id="stage">
-  <div id="wall"></div>
+<div id="stage" class="booting">
+  <!-- Living wallpaper: parallax shell > slow push-in > photo + light layers -->
+  <div id="sky">
+    <div id="kb">
+      <div id="wall"></div>
+      <img id="glow" class="lyr" src="glow.png" alt="">
+      <img id="ripple" class="lyr" src="glow.png" alt="">
+      <div class="core c1"></div><div class="core c2"></div>
+      <div id="horizon"></div>
+    </div>
+    <div id="stars"></div>
+    <div id="embers"></div>
+    <div id="shoot"></div>
+  </div>
+  <div id="tDawn" class="tint"></div><div id="tDusk" class="tint"></div><div id="tNight" class="tint"></div>
+  <div id="wx"></div>
   <div id="shade"></div>
+  <div id="ambShade"></div>
 
-  <nav id="nav"></nav>
-  <div id="rule"></div>
+  <div id="ui">
+    <nav id="nav"></nav>
+    <div id="rule"></div>
+    <section id="hello">
+      <div class="tiny">Local time</div>
+      <div id="clock" class="roll"></div>
+      <h1 id="greet">Good evening,<br>Rohit</h1>
+      <div id="date" class="dim"></div>
+    </section>
+    <section id="weather"></section>
+    <div id="rail"><section id="cards"></section></div>
+    <section id="info"></section>
+  </div>
 
-  <section id="hello">
-    <div class="tiny">Local time</div>
-    <div id="clock">--:--</div>
-    <h1 id="greet">Good evening,<br>Rohit</h1>
-    <div id="date" class="dim"></div>
+  <section id="ambient">
+    <div id="aClock" class="roll"></div>
+    <div id="aDate"></div>
+    <div id="shloka"></div>
   </section>
 
-  <section id="weather"></section>
-
-  <div id="rail"><section id="cards"></section></div>
-
-  <section id="info"></section>
-  <div id="researched"></div>
-  <div id="detail"></div>
+  <div id="sweep"></div>
+  <div id="toast"></div>
+  <div id="detail"><div class="panel"></div></div>
 </div>
 <script src="config.js"></script>
+<script src="shlokas.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

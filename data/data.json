@@ -1,11 +1,24 @@
 {
- "updated": 1796838198,
+ "updated": 1796839171,
  "youtube": [
   {
    "handle": "@TheGuyThatExplainsstuff",
    "subs": 111,
    "views": 53619,
    "videos": 28,
+   "spark": [
+    {
+     "d": "2026-12-09",
+     "subs": 111,
+     "views": 53617
+    }
+   ],
+   "latest": {
+    "id": "gDddOii7cV8",
+    "title": "Dharm ko kyun mila shraap? Vidura ki kahani | Mahabharath Part 4",
+    "published": "2026-12-03T16:12:35+00:00",
+    "views": 29
+   },
    "subsToday": 0,
    "viewsToday": 2
   }

@@ -10,6 +10,12 @@ var CONFIG = {
   city: { name: "Bengaluru", lat: 12.97, lon: 77.59 },
   // Wallpaper image inside the app folder. Missing file = calm dark gradient.
   wallpaper: "wallpaper.jpg",
+  // Ambient "Frame" mode (big clock + today's Gita shloka) after this many idle seconds. Blue key = now.
+  ambientAfter: 120,
+  // Soft tick sound when focus moves.
+  tickSound: false,
+  // "auto" = full motion, drops to lite if the TV measures < 40 fps. "lite" or "full" to force.
+  motion: "auto",
   // Launcher dock, in order. appId = Samsung Tizen app id.
   apps: [
     { name: "Netflix",     appId: "3201907018807", color: "#e50914" },
