@@ -1,7 +1,7 @@
 // Edit these, then reload the dashboard.
 var CONFIG = {
   // Where the TV reads its data (built on GitHub every 30 min). null = use the Mac server.
-  dataUrl: "https://raw.githubusercontent.com/GITHUB_USER/tv-home/main/data/data.json",
+  dataUrl: "https://raw.githubusercontent.com/Ezzyro/tv-home/main/data/data.json",
   // Optional Mac server (local preview + error beacons) (used when the page is installed as a TV app).
   server: "http://192.168.1.16:8787",
   // Name in the greeting.
