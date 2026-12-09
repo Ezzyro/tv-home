@@ -1,5 +1,5 @@
 {
- "updated": 1796837816,
+ "updated": 1796838198,
  "youtube": [
   {
    "handle": "@TheGuyThatExplainsstuff",
@@ -40,7 +40,7 @@
     "facts": [
      "Sauptika Parva: night raid on the Pandava camp, then Krishna's curse",
      "Curse: wander 3,000 years alone with a festering wound (Sauptika Parva)",
-     "Ties into your Ideas Bank 'Yudhishthir's half-truth' reel — make it a 2-part"
+     "Pairs with Yudhishthir's 'Ashwatthama hato' half-truth for a 2-part"
     ],
     "window": "Event · 1–3 days (ride the Kalki 2 news)",
     "score": 8,
@@ -129,6 +129,11 @@
   ],
   "future": [
    {
+    "date": "16 Dec",
+    "title": "Dhanurmasam (Margazhi) begins",
+    "note": "Month of Andal's Tiruppavai · daily-series idea"
+   },
+   {
     "date": "20 Dec",
     "title": "Gita Jayanti + Vaikuntha Ekadashi",
     "note": "Biggest calendar hit this month"
@@ -137,16 +142,6 @@
     "date": "23 Dec",
     "title": "Datta Jayanti",
     "note": "Trimurti avatar · 24 gurus list"
-   },
-   {
-    "date": "Queue",
-    "title": "Bhishma's vow — Devavrata → Bhishma",
-    "note": "Top of Notion Ideas Bank (High)"
-   },
-   {
-    "date": "Queue",
-    "title": "Yudhishthir's half-truth (Ashwatthama)",
-    "note": "Pair with the Kalki 2 reel"
    }
   ]
  }
