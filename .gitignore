@@ -1,0 +1,14 @@
+# Secrets and keys: never uploaded
+.env
+.env.*
+!.env.example
+*.p12
+*.pem
+# Local-only files
+*.wgt
+tv.log
+stats-history.json
+plan.json
+.DS_Store
+node_modules/
+__pycache__/

@@ -1,0 +1,26 @@
+name: Refresh TV data
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # every 30 min (GitHub may run it a few minutes late)
+  push:
+    paths: ["data/ideas.json"]  # rebuild right after the morning research lands
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: tv-data, cancel-in-progress: false }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node scripts/build.mjs
+        env:
+          YT_HANDLES: ${{ vars.YT_HANDLES }}
+      - name: Commit if changed
+        run: |
+          git config user.name "tv-data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/data.json data/history.json
+          git diff --cached --quiet || (git commit -m "data: refresh" && git pull --rebase && git push)
