@@ -126,3 +126,19 @@ ul.fut i { display: block; font-style: normal; font-size: 18px; color: rgba(242,
 .card.idea .in p { -webkit-line-clamp: 3; font-size: 21px; }
 #stage { overflow: clip; }
 #detail { background: rgba(8,8,9,.96); }
+
+/* v5: calm glass cards, no photos, scrolling stays inside its own lane */
+#rail { position: absolute; left: 1150px; right: 0; top: 250px; height: 560px; overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, #000 0%, #000 80%, transparent 100%); mask-image: linear-gradient(90deg, #000 0%, #000 80%, transparent 100%); }
+#rail #cards { position: absolute; left: 0; top: 10px; transition: transform .45s cubic-bezier(.2,.7,.2,1); }
+.card, .card.plan { height: 540px; background: rgba(255,255,255,.045); border: 1px solid rgba(255,255,255,.08);
+  -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); box-shadow: none; transition: background .3s, border-color .3s; }
+.card::after, .card.idea::after { display: none; }
+.card.focus { transform: none; background: rgba(255,255,255,.085); border-color: rgba(255,255,255,.32); }
+.card .k { color: rgba(242,240,238,.45); }
+.card .why { bottom: 92px; color: rgba(242,240,238,.6); }
+.card .score { background: none; border: 1.5px solid rgba(232,165,75,.8); color: #e8a54b; width: 36px; height: 36px; font-size: 17px; }
+.card .win { background: rgba(255,255,255,.06); color: rgba(242,240,238,.7); -webkit-backdrop-filter: none; backdrop-filter: none; }
+.card.plan ul.fut li { padding-left: 0; }
+.card.plan ul.fut li::before { display: none; }
+#info { bottom: 90px; }

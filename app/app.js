@@ -111,7 +111,7 @@
   function ideaCard(key, label) {
     var list = (data.ideas && data.ideas[key]) || []; if (!list.length) return "";
     var n = list[ideaIdx[key] % list.length];
-    return '<div class="card idea ' + key + '"' + (n.image ? ' style="background-image:url(\'' + n.image + '\')"' : "") + '><div class="in">' +
+    return '<div class="card idea ' + key + '"' + '><div class="in">' +
       '<div class="k">' + esc(label) + ' · ' + (ideaIdx[key] % list.length + 1) + '/' + list.length + '</div>' +
       "<h2>" + esc(n.title) + "</h2><p>" + esc(n.hook) + '</p></div>' +
       '<div class="why"><span class="score">' + esc(n.score) + '</span><span>' + esc(n.why) + '</span></div>' +
@@ -184,7 +184,7 @@
     var nv = $("nav").children, cd = $("cards").children, k;
     for (k = 0; k < nv.length; k++) nv[k].className = "nv" + (k === 0 ? " on" : "") + (row === 0 && k === col ? " focus" : "");
     for (k = 0; k < cd.length; k++) cd[k].className = cd[k].className.replace(/ focus/g, "") + (row === 1 && k === col ? " focus" : "");
-    if (row === 1) { $("cards").style.transform = "translateX(" + (-Math.max(0, col - 1) * 500) + "px)"; }
+    if (row === 1) { $("cards").style.transform = "translateX(" + (-col * 500) + "px)"; }
     else { $("cards").style.transform = ""; }
   }
   function launchApp(a) {

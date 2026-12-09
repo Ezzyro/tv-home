@@ -13,7 +13,11 @@
       ],
       "window": "Calendar · post by 17–18 Dec",
       "score": 9,
-      "sources": ["prokerala.com", "hindutone.com", "The Hindu"],
+      "sources": [
+        "prokerala.com",
+        "hindutone.com",
+        "The Hindu"
+      ],
       "imageQuery": "Vaikunta Ekadasi Srirangam"
     },
     {
@@ -23,11 +27,14 @@
       "facts": [
         "Sauptika Parva: night raid on the Pandava camp, then Krishna's curse",
         "Curse: wander 3,000 years alone with a festering wound (Sauptika Parva)",
-        "Ties into your Ideas Bank 'Yudhishthir's half-truth' reel — make it a 2-part"
+        "Pairs with Yudhishthir's 'Ashwatthama hato' half-truth for a 2-part"
       ],
       "window": "Event · 1–3 days (ride the Kalki 2 news)",
       "score": 8,
-      "sources": ["Google Trends India", "Mahabharata, Sauptika Parva"],
+      "sources": [
+        "Google Trends India",
+        "Mahabharata, Sauptika Parva"
+      ],
       "imageQuery": "Kalki 2 Amitabh Bachchan Ashwatthama"
     },
     {
@@ -41,7 +48,10 @@
       ],
       "window": "Calendar · post by 20–21 Dec",
       "score": 7,
-      "sources": ["hindutone.com", "Bhagavata Purana 11.7–9"],
+      "sources": [
+        "hindutone.com",
+        "Bhagavata Purana 11.7–9"
+      ],
       "imageQuery": "Datta Jayanti Dattatreya"
     }
   ],
@@ -57,7 +67,11 @@
       ],
       "window": "Breaking · post within 48 h",
       "score": 9,
-      "sources": ["blog.google", "news.ycombinator.com", "trends24 (X India)"],
+      "sources": [
+        "blog.google",
+        "news.ycombinator.com",
+        "trends24 (X India)"
+      ],
       "imageQuery": "Google Nano Banana 3"
     },
     {
@@ -71,7 +85,11 @@
       ],
       "window": "Developing · 1–2 weeks (evergreen angle)",
       "score": 7,
-      "sources": ["Google Trends India", "jal.co.jp", "bleepingcomputer.com"],
+      "sources": [
+        "Google Trends India",
+        "jal.co.jp",
+        "bleepingcomputer.com"
+      ],
       "imageQuery": "Amadeus outage Japan Airlines"
     },
     {
@@ -85,14 +103,27 @@
       ],
       "window": "Developing · this week",
       "score": 6,
-      "sources": ["space.com"],
+      "sources": [
+        "space.com"
+      ],
       "imageQuery": "James Webb exomoon"
     }
   ],
   "future": [
-    { "date": "20 Dec", "title": "Gita Jayanti + Vaikuntha Ekadashi", "note": "Biggest calendar hit this month" },
-    { "date": "23 Dec", "title": "Datta Jayanti", "note": "Trimurti avatar · 24 gurus list" },
-    { "date": "Queue", "title": "Bhishma's vow — Devavrata → Bhishma", "note": "Top of Notion Ideas Bank (High)" },
-    { "date": "Queue", "title": "Yudhishthir's half-truth (Ashwatthama)", "note": "Pair with the Kalki 2 reel" }
+    {
+      "date": "16 Dec",
+      "title": "Dhanurmasam (Margazhi) begins",
+      "note": "Month of Andal's Tiruppavai · daily-series idea"
+    },
+    {
+      "date": "20 Dec",
+      "title": "Gita Jayanti + Vaikuntha Ekadashi",
+      "note": "Biggest calendar hit this month"
+    },
+    {
+      "date": "23 Dec",
+      "title": "Datta Jayanti",
+      "note": "Trimurti avatar · 24 gurus list"
+    }
   ]
 }
