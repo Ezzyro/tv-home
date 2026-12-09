@@ -101,46 +101,84 @@
   }).join("");
 
   // ---- Cards ----
-  var data = null, newsIdx = { tech: 0, hindu: 0 };
-  function card(cls, kicker, title, sub, image) {
-    return '<div class="card ' + cls + '"' + (image ? ' style="background-image:url(\'' + image + '\')"' : "") + '><div class="in"><div class="k">' +
-      esc(kicker) + "</div><h2>" + esc(title) + "</h2>" + (sub ? "<p>" + esc(sub) + "</p>" : "") + '</div><div class="go">' + I.arrow + "</div></div>";
+  // Motion rules (animation-principles, premium-minimal limits): only transform + opacity
+  // animate (GPU, no repaints), slow-out easing, no bounce or overshoot, content swaps
+  // crossfade with a small rise, and the second card follows 140 ms behind the first.
+  var data = null, ideaIdx = { myth: 0, tech: 0 }, LABEL = { myth: "Trending · Mythology", tech: "Trending · Tech" };
+  function ideaBody(key) {
+    var list = (data.ideas && data.ideas[key]) || [], n = list[ideaIdx[key] % list.length];
+    return '<div class="in"><div class="k">' + esc(LABEL[key]) + " · " + (ideaIdx[key] % list.length + 1) + "/" + list.length + "</div>" +
+      "<h2>" + esc(n.title) + "</h2><p>" + esc(n.hook) + "</p></div>" +
+      '<div class="why"><span class="score">' + esc(n.score) + "</span><span>" + esc(n.why) + "</span></div>" +
+      '<div class="win">' + esc(n.window) + "</div>";
   }
-  // Idea cards: researched each morning (ideas.json via the server)
-  var ideaIdx = { myth: 0, tech: 0 };
-  function ideaCard(key, label) {
-    var list = (data.ideas && data.ideas[key]) || []; if (!list.length) return "";
-    var n = list[ideaIdx[key] % list.length];
-    return '<div class="card idea ' + key + '"' + '><div class="in">' +
-      '<div class="k">' + esc(label) + ' · ' + (ideaIdx[key] % list.length + 1) + '/' + list.length + '</div>' +
-      "<h2>" + esc(n.title) + "</h2><p>" + esc(n.hook) + '</p></div>' +
-      '<div class="why"><span class="score">' + esc(n.score) + '</span><span>' + esc(n.why) + '</span></div>' +
-      '<div class="win">' + esc(n.window) + "</div></div>";
-  }
+  function has(key) { return data && data.ideas && (data.ideas[key] || []).length; }
+  var built = "";
   function renderCards() {
     if (!data) return;
-    var h = ideaCard("myth", "Trending · Mythology") + ideaCard("tech", "Trending · Tech");
     var fut = (data.ideas && data.ideas.future) || [];
-    h += '<div class="card plan"><div class="in"><div class="k">Coming up</div><ul class="fut">' + fut.map(function (f) {
-      return '<li><b>' + esc(f.date) + '</b><span>' + esc(f.title) + '<i>' + esc(f.note) + '</i></span></li>';
-    }).join("") + "</ul></div></div>";
+    var h = ["myth", "tech"].filter(has).map(function (k) {
+      return '<div class="card idea ' + k + '"><div class="body">' + ideaBody(k) + "</div></div>";
+    }).join("");
+    h += '<div class="card plan"><div class="body"><div class="in"><div class="k">Coming up</div><ul class="fut">' + fut.map(function (f) {
+      return "<li><b>" + esc(f.date) + "</b><span>" + esc(f.title) + "<i>" + esc(f.note) + "</i></span></li>";
+    }).join("") + "</ul></div></div></div>";
+    var sig = JSON.stringify(data.ideas || null);
+    if (sig === built) return;                     // same ideas: leave the DOM (and any motion) alone
+    var first = !built; built = sig;
     $("cards").innerHTML = h;
-    var g = data.ideas && data.ideas.generated;
-    $("researched").textContent = g ? "Researched " + ago(g) : "";
+    if (first) enter($("cards").children, 260);
     paintFocus();
+  }
+  // Staged entrance: each element rises 14px and fades in, one after another.
+  function enter(els, start) {
+    for (var i = 0; i < els.length; i++) (function (el, d) {
+      el.classList.add("pre");
+      void el.offsetWidth;
+      setTimeout(function () { el.classList.remove("pre"); }, d);
+    })(els[i], start + i * 120);
+  }
+  // Crossfade one idea card to its next idea: out (fast, ease-in) → swap → in (slow, ease-out).
+  function swapCard(key, delay) {
+    var card = document.querySelector(".card.idea." + key); if (!card) return;
+    var body = card.querySelector(".body");
+    setTimeout(function () {
+      body.classList.add("out");
+      setTimeout(function () {
+        body.innerHTML = ideaBody(key);
+        body.classList.remove("out"); body.classList.add("pre");
+        void body.offsetWidth;
+        body.classList.remove("pre");
+      }, 230);
+    }, delay || 0);
   }
   // Full research for one idea
   var open = null;
-  function showDetail(key) {
-    var list = (data.ideas && data.ideas[key]) || []; if (!list.length) return;
-    var n = list[ideaIdx[key] % list.length];
-    $("detail").innerHTML = '<div class="dk">' + (key === "myth" ? "Mythology channel" : "Tech channel") + " · score " + esc(n.score) + "/10 · " + esc(n.window) + "</div>" +
+  function detailHtml(key) {
+    var n = data.ideas[key][ideaIdx[key] % data.ideas[key].length];
+    return '<div class="dc"><div class="dk">' + (key === "myth" ? "Mythology channel" : "Tech channel") + " · score " + esc(n.score) + "/10 · " + esc(n.window) + "</div>" +
       "<h2>" + esc(n.title) + '</h2><div class="dh">“' + esc(n.hook) + '”</div><div class="dw">Why now: ' + esc(n.why) + "</div><ul>" +
       (n.facts || []).map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("") + '</ul><div class="ds">Sources: ' + esc((n.sources || []).join(" · ")) +
-      '</div><div class="dx">OK or Back to close  ·  ← → next idea</div>';
-    $("detail").className = "on"; open = key;
+      '</div></div><div class="dx">OK or Back to close  ·  ← → next idea</div>';
   }
-  function closeDetail() { $("detail").className = ""; open = null; }
+  function showDetail(key) {
+    if (!has(key)) return;
+    var d = $("detail");
+    d.innerHTML = detailHtml(key);
+    open = key; d.classList.remove("on"); void d.offsetWidth; d.classList.add("on");
+  }
+  function stepDetail(dir) {
+    var list = data.ideas[open], d = $("detail"), dc = d.querySelector(".dc");
+    ideaIdx[open] = (ideaIdx[open] + dir + list.length) % list.length;
+    swapCard(open);
+    dc.classList.add("out");
+    setTimeout(function () {
+      var x = document.createElement("div"); x.innerHTML = detailHtml(open);
+      var nd = x.firstChild; nd.classList.add("pre");
+      d.replaceChild(nd, dc); void nd.offsetWidth; nd.classList.remove("pre");
+    }, 200);
+  }
+  function closeDetail() { $("detail").classList.remove("on"); open = null; }
   function renderInfo() {
     if (!data) return;
     var yt = (data.youtube || [])[0]; if (!yt) return;
@@ -163,14 +201,17 @@
     var d = Math.round(s / 86400); return d === 1 ? "yesterday" : d + " days ago";
   }
   // rotate the idea cards slowly
-  setInterval(function () { if (open) return; ideaIdx.myth++; ideaIdx.tech++; renderCards(); }, 40000);
+  setInterval(function () { if (open) return; ideaIdx.myth++; ideaIdx.tech++; swapCard("myth", 0); swapCard("tech", 140); }, 40000);
 
   function load() {
     var x = new XMLHttpRequest();
     x.open("GET", (CONFIG.dataUrl || BASE + "/data.json") + "?t=" + Date.now());
     x.timeout = 15000;
     x.onload = function () {
-      try { data = JSON.parse(x.responseText); localStorage.setItem("dash", x.responseText); renderCards(); renderInfo(); } catch (e) {}
+      try {
+        if (x.responseText === localStorage.getItem("dash") && built) return;   // nothing new: no re-render
+        data = JSON.parse(x.responseText); localStorage.setItem("dash", x.responseText); renderCards(); renderInfo();
+      } catch (e) {}
     };
     x.send();
   }
@@ -184,8 +225,7 @@
     var nv = $("nav").children, cd = $("cards").children, k;
     for (k = 0; k < nv.length; k++) nv[k].className = "nv" + (k === 0 ? " on" : "") + (row === 0 && k === col ? " focus" : "");
     for (k = 0; k < cd.length; k++) cd[k].className = cd[k].className.replace(/ focus/g, "") + (row === 1 && k === col ? " focus" : "");
-    if (row === 1) { $("cards").style.transform = "translateX(" + (-col * 500) + "px)"; }
-    else { $("cards").style.transform = ""; }
+    $("cards").style.transform = "translate3d(" + (row === 1 ? -col * 500 : 0) + "px,0,0)";
   }
   function launchApp(a) {
     if (!a || a.home) return;
@@ -201,14 +241,14 @@
   document.addEventListener("keydown", function (e) {
     if (open) {
       if (e.keyCode === 13 || e.keyCode === 10009 || e.keyCode === 27) closeDetail();
-      else if (e.keyCode === 39 || e.keyCode === 37) { ideaIdx[open] += e.keyCode === 39 ? 1 : -1 + 3; renderCards(); showDetail(open); }
+      else if (e.keyCode === 39 || e.keyCode === 37) stepDetail(e.keyCode === 39 ? 1 : -1);
       return;
     }
     var max = row === 0 ? navItems.length : $("cards").children.length;
     if (e.keyCode === 37) col = Math.max(0, col - 1);
     else if (e.keyCode === 39) col = Math.min(max - 1, col + 1);
     else if (e.keyCode === 38) { row = 0; col = Math.min(col, navItems.length - 1); }
-    else if (e.keyCode === 40) { row = 1; col = Math.min(col, $("cards").children.length - 1); }
+    else if (e.keyCode === 40) { if (row === 0) col = 0; row = 1; }
     else if (e.keyCode === 13) activate();
     else if (e.keyCode === 10009) { try { tizen.application.getCurrentApplication().exit(); } catch (x) {} return; }
     paintFocus();
@@ -222,7 +262,8 @@
     var t = e.target.closest(".nv"); if (!t) return;
     row = 0; col = [].indexOf.call($("nav").children, t); paintFocus(); activate();
   };
-  $("cards").style.transition = "transform .3s ease-out";
+  // Page entrance: greeting, then weather + stats (cards stage themselves when data arrives)
+  enter([$("hello"), $("weather"), $("info")], 60);
   paintFocus();
 
   try { webapis.appcommon.setScreenSaver(webapis.appcommon.AppCommonScreenSaverState.SCREEN_SAVER_OFF); } catch (e) {}

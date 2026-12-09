@@ -142,3 +142,39 @@ ul.fut i { display: block; font-style: normal; font-size: 18px; color: rgba(242,
 .card.plan ul.fut li { padding-left: 0; }
 .card.plan ul.fut li::before { display: none; }
 #info { bottom: 90px; }
+
+/* v6 motion: GPU-only (transform + opacity), no blur/mask, slow-out easing, no overshoot */
+:root { --out: cubic-bezier(.22,1,.36,1); --in: cubic-bezier(.55,0,.75,.06); }
+.card, .card.plan, .card .win, #detail { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+#rail { -webkit-mask-image: none; mask-image: none; }
+#rail #cards { transition: transform .62s var(--out); will-change: transform; }
+.card, .card.plan { background: rgba(255,255,255,.05); transition: none; }
+.card.focus { background: rgba(255,255,255,.05); border-color: rgba(255,255,255,.08); }
+/* focus = a glow layer that only fades (no repaint of the card) */
+.card::before { content: ""; position: absolute; inset: -1px; border-radius: inherit; pointer-events: none;
+  background: rgba(255,255,255,.045); border: 1px solid rgba(255,255,255,.34); opacity: 0; transition: opacity .32s var(--out); will-change: opacity; }
+.card.focus::before { opacity: 1; }
+/* content swap: fast exit up, slow arrival from below */
+.card .body, #detail .dc { position: absolute; inset: 0; transition: opacity .45s var(--out), transform .55s var(--out); will-change: opacity, transform; }
+#detail .dc { position: static; }
+.card .body.out, #detail .dc.out { opacity: 0; transform: translate3d(0,-10px,0); transition: opacity .2s var(--in), transform .2s var(--in); }
+.card .body.pre, #detail .dc.pre { opacity: 0; transform: translate3d(0,14px,0); transition: none; }
+/* staged entrance for whole blocks */
+#hello, #weather, #info, .card { transition: opacity .7s var(--out), transform .8s var(--out); }
+.pre { opacity: 0 !important; transform: translate3d(0,16px,0) !important; transition: none !important; }
+/* nav: the highlight pill fades between items instead of popping */
+.nv { position: relative; transition: color .25s var(--out); }
+.nv.focus { background: none; }
+.nv::before { content: ""; position: absolute; inset: 0; border-radius: 14px; background: rgba(255,255,255,.14); opacity: 0;
+  transform: scale3d(.94,.94,1); transition: opacity .28s var(--out), transform .36s var(--out); z-index: -1; }
+.nv.focus::before { opacity: 1; transform: scale3d(1,1,1); }
+/* research overlay: fades over the page, its text rises in with a slight lag per line */
+#detail { display: block; background: rgba(8,8,9,.96); opacity: 0; visibility: hidden; transition: opacity .3s var(--out), visibility 0s linear .3s; }
+#detail.on { opacity: 1; visibility: visible; transition: opacity .34s var(--out); }
+#detail .dc > * { transform: translate3d(0,22px,0); opacity: 0; transition: transform .6s var(--out), opacity .5s var(--out); }
+#detail.on .dc > * { transform: none; opacity: 1; }
+#detail.on .dc > :nth-child(2) { transition-delay: .05s; } #detail.on .dc > :nth-child(3) { transition-delay: .1s; }
+#detail.on .dc > :nth-child(4) { transition-delay: .14s; } #detail.on .dc > :nth-child(5) { transition-delay: .18s; }
+#detail.on .dc > :nth-child(6) { transition-delay: .22s; }
+.nv { z-index: 0; }
+.card.plan { transition: opacity .7s var(--out), transform .8s var(--out); }
