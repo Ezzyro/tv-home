@@ -16,6 +16,8 @@ var CONFIG = {
   tickSound: false,
   // "auto" = full motion, drops to lite if the TV measures < 40 fps. "lite" or "full" to force.
   motion: "auto",
+  // Remote Home key brings you back here (press Home twice quickly for Samsung's own home).
+  homeBounce: true,
   // Launcher dock, in order. appId = Samsung Tizen app id.
   apps: [
     { name: "Netflix",     appId: "3201907018807", color: "#e50914" },

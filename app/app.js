@@ -587,6 +587,7 @@
   function launchApp(a) {
     if (!a || a.home) return;
     if (!a.appId) { toast(esc(a.name) + " isn't installed on the TV yet"); beacon("no appId for " + a.name); return; }
+    leftAt = Date.now();
     try { tizen.application.launch(a.appId, null, function (e) { beacon("launch fail " + a.name + " " + e.message); }); }
     catch (e) { beacon("launch (not on TV) " + a.name); }
   }
@@ -645,7 +646,7 @@
     else if (c === 39) col = Math.min(max - 1, col + 1);
     else if (c === 38) { row = 0; col = Math.min(col, navItems.length - 1); }
     else if (c === 40) { if (row === 0) col = 0; row = 1; }
-    else if (c === 10009) { try { tizen.application.getCurrentApplication().exit(); } catch (x) {} return; }
+    else if (c === 10009) { leftAt = Date.now() + 1e9; try { tizen.application.getCurrentApplication().exit(); } catch (x) {} return; }
     else return;
     paintFocus();
   });
@@ -693,8 +694,26 @@
     }, 2600 + i * 350);
   });
 
+  // ---- Home button → back to this app (CONFIG.homeBounce). Samsung won't let an app replace its home
+  // screen, so when we're hidden by the remote's Home key we bring ourselves back to the front.
+  // Escape hatch: press Home again within 4 s of a bounce → Samsung's own home stays.
+  var leftAt = 0, bouncedAt = 0, SELF = "TGTEdash01.TVDashboard";
+  function bounce(tag) {
+    try { tizen.application.launch(SELF, function () { beacon("bounce ok " + tag); }, function (e) { beacon("bounce fail " + tag + " " + e.message); }); }
+    catch (e) { beacon("bounce err " + tag + " " + e.message); }
+  }
+  document.addEventListener("visibilitychange", function () {
+    if (!document.hidden) { beacon("visible"); return; }
+    // the bounce relaunches the app fresh, so the last bounce time lives in localStorage
+    var now = Date.now(); bouncedAt = +(localStorage.getItem("bouncedAt") || 0);
+    var why = now - leftAt < 6000 ? "our-launch" : now - bouncedAt < 5000 ? "escape" : "home";
+    beacon("hidden: " + why);
+    if (CONFIG.homeBounce === false || why !== "home") return;
+    bouncedAt = now; try { localStorage.setItem("bouncedAt", String(now)); } catch (e) {}
+    bounce("now"); setTimeout(function () { bounce("400ms"); }, 400);
+  });
   try { webapis.appcommon.setScreenSaver(webapis.appcommon.AppCommonScreenSaverState.SCREEN_SAVER_OFF); } catch (e) {}
-  setTimeout(function () { beacon({ ok: "rendered", v: 8, lists: !!LS, w: window.innerWidth, h: window.innerHeight }); }, 3000);
+  setTimeout(function () { beacon({ ok: "rendered", v: 9, lists: !!LS, w: window.innerWidth, h: window.innerHeight }); }, 3000);
   // Measure real frame rate on the TV; drop to lite motion if the GPU can't keep up.
   setTimeout(function () {
     var n = 0, t0 = performance.now();
@@ -703,7 +722,8 @@
       if (performance.now() - t0 < 5000) requestAnimationFrame(f);
       else {
         var fps = Math.round(n * 1000 / (performance.now() - t0));
-        if (fps < 40 && CONFIG.motion !== "full") stage.classList.add("lite");
+        var justBounced = Date.now() - (+(localStorage.getItem("bouncedAt") || 0)) < 20000;   // Samsung's home was still animating
+        if (fps < 40 && CONFIG.motion !== "full" && !justBounced) stage.classList.add("lite");
         beacon({ fps: fps, lite: stage.classList.contains("lite") });
       }
     })();
