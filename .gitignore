@@ -12,3 +12,6 @@ plan.json
 .DS_Store
 node_modules/
 __pycache__/
+_upload/
+wallpaper-master/
+wallpaper-before-after.jpg
