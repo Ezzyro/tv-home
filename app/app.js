@@ -714,18 +714,23 @@
   });
   try { webapis.appcommon.setScreenSaver(webapis.appcommon.AppCommonScreenSaverState.SCREEN_SAVER_OFF); } catch (e) {}
   setTimeout(function () { beacon({ ok: "rendered", v: 9, lists: !!LS, w: window.innerWidth, h: window.innerHeight }); }, 3000);
-  // Measure real frame rate on the TV; drop to lite motion if the GPU can't keep up.
-  setTimeout(function () {
+  // Measure real frame rate on the TV twice (at 9 s and 25 s; the first can land in Samsung's own
+  // launch animation) and keep the better one; drop to lite motion only if both are slow.
+  var bestFps = 0;
+  function measure(final) {
     var n = 0, t0 = performance.now();
     (function f() {
       n++;
       if (performance.now() - t0 < 5000) requestAnimationFrame(f);
       else {
-        var fps = Math.round(n * 1000 / (performance.now() - t0));
-        var justBounced = Date.now() - (+(localStorage.getItem("bouncedAt") || 0)) < 20000;   // Samsung's home was still animating
-        if (fps < 40 && CONFIG.motion !== "full" && !justBounced) stage.classList.add("lite");
-        beacon({ fps: fps, lite: stage.classList.contains("lite") });
+        bestFps = Math.max(bestFps, Math.round(n * 1000 / (performance.now() - t0)));
+        if (final) {
+          stage.classList.toggle("lite", CONFIG.motion === "lite" || (bestFps < 40 && CONFIG.motion !== "full"));
+          beacon({ fps: bestFps, lite: stage.classList.contains("lite") });
+        }
       }
     })();
-  }, 9000);
+  }
+  setTimeout(function () { measure(false); }, 9000);
+  setTimeout(function () { measure(true); }, 25000);
 })();
