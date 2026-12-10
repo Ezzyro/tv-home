@@ -15,3 +15,8 @@ __pycache__/
 _upload/
 wallpaper-master/
 wallpaper-before-after.jpg
+
+# Opus lists (generated, holds the secret endpoint)
+alexa/skill.json
+lists/.wrangler/
+app/secrets.js

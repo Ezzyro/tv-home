@@ -1,0 +1,13 @@
+# Opus lists: Alexa skill endpoint + private list API for the TV app.
+# Secrets (never in git): TV_KEY, ALEXA_PATH, SKILL_ID  →  `npx wrangler secret put NAME`
+name = "opus-lists"
+main = "worker.js"
+compatibility_date = "2025-06-01"
+
+[[durable_objects.bindings]]
+name = "STORE"
+class_name = "Lists"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Lists"]

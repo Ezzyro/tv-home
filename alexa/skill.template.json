@@ -1,0 +1,44 @@
+{
+ "manifest": {
+  "publishingInformation": {
+   "locales": {
+    "en-IN": {
+     "name": "Opus",
+     "summary": "Shopping list and tasks on my TV",
+     "description": "Personal skill: adds items and tasks to the lists shown on my TV home screen.",
+     "examplePhrases": [
+      "Alexa, open opus",
+      "Alexa, tell opus to add milk",
+      "Alexa, ask opus what's on my list"
+     ],
+     "keywords": []
+    }
+   },
+   "isAvailableWorldwide": false,
+   "distributionCountries": [
+    "IN"
+   ],
+   "testingInstructions": "Personal use only.",
+   "category": "ORGANIZERS_AND_ASSISTANTS"
+  },
+  "apis": {
+   "custom": {
+    "endpoint": {
+     "uri": "__ENDPOINT__",
+     "sslCertificateType": "Wildcard"
+    }
+   }
+  },
+  "manifestVersion": "1.0",
+  "privacyAndCompliance": {
+   "allowsPurchases": false,
+   "usesPersonalInfo": false,
+   "isChildDirected": false,
+   "isExportCompliant": true,
+   "containsAds": false,
+   "locales": {
+    "en-IN": {}
+   }
+  }
+ }
+}

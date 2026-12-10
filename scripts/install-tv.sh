@@ -11,6 +11,10 @@ T=~/tizen-studio/tools/ide/bin/tizen
 SDB=~/tizen-studio/tools/sdb
 BUILD="$(mktemp -d)"
 cp app/* "$BUILD"/
+# Opus lists: the private list address + key go into the package only (never into git)
+if [ -n "$LISTS_URL" ] && [ -n "$LISTS_KEY" ]; then
+  printf 'var LISTS = { url: "%s", key: "%s" };\n' "$LISTS_URL" "$LISTS_KEY" > "$BUILD/secrets.js"
+fi
 $SDB connect "$TV"
 $T package -t wgt -s "$PROFILE" -- "$BUILD"
 $T install -s "$TV" -n Home.wgt -- "$BUILD"

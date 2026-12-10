@@ -1,0 +1,167 @@
+{
+ "interactionModel": {
+  "languageModel": {
+   "invocationName": "opus",
+   "intents": [
+    {
+     "name": "AddShoppingIntent",
+     "slots": [
+      {
+       "name": "item",
+       "type": "AMAZON.SearchQuery"
+      }
+     ],
+     "samples": [
+      "add {item}",
+      "add {item} to the list",
+      "add {item} to my list",
+      "add {item} to shopping list",
+      "add {item} to my shopping list",
+      "put {item} on the list",
+      "put {item} on my shopping list",
+      "i need {item}",
+      "we need {item}",
+      "buy {item}",
+      "we are out of {item}",
+      "{item} khatam ho gaya",
+      "{item} lana hai",
+      "list mein {item} daalo",
+      "{item} add karo"
+     ]
+    },
+    {
+     "name": "AddTaskIntent",
+     "slots": [
+      {
+       "name": "task",
+       "type": "AMAZON.SearchQuery"
+      }
+     ],
+     "samples": [
+      "add a task {task}",
+      "add task {task}",
+      "add a to do {task}",
+      "add to do {task}",
+      "new task {task}",
+      "remind me to {task}",
+      "i have to {task}",
+      "i need to remember to {task}",
+      "task {task}",
+      "kaam add karo {task}",
+      "yaad dilana {task}"
+     ]
+    },
+    {
+     "name": "ReadListIntent",
+     "slots": [
+      {
+       "name": "list",
+       "type": "LIST_NAME"
+      }
+     ],
+     "samples": [
+      "what's on my list",
+      "what is on my {list}",
+      "what's on my {list}",
+      "read my {list}",
+      "read the {list}",
+      "tell me my {list}",
+      "what do i need to buy",
+      "what are my tasks",
+      "what do i have to do",
+      "{list} batao",
+      "meri {list} batao"
+     ]
+    },
+    {
+     "name": "MarkDoneIntent",
+     "slots": [
+      {
+       "name": "item",
+       "type": "AMAZON.SearchQuery"
+      }
+     ],
+     "samples": [
+      "remove {item}",
+      "i bought {item}",
+      "bought {item}",
+      "got {item}",
+      "tick off {item}",
+      "mark {item} done",
+      "mark {item} as done",
+      "{item} is done",
+      "{item} done",
+      "finished {item}",
+      "{item} ho gaya",
+      "{item} le liya"
+     ]
+    },
+    {
+     "name": "ClearDoneIntent",
+     "slots": [],
+     "samples": [
+      "clear done items",
+      "clear the done items",
+      "clear finished items",
+      "clean up the list",
+      "clear ticked items",
+      "remove done items"
+     ]
+    },
+    {
+     "name": "AMAZON.HelpIntent",
+     "samples": []
+    },
+    {
+     "name": "AMAZON.StopIntent",
+     "samples": []
+    },
+    {
+     "name": "AMAZON.CancelIntent",
+     "samples": []
+    },
+    {
+     "name": "AMAZON.NavigateHomeIntent",
+     "samples": []
+    },
+    {
+     "name": "AMAZON.FallbackIntent",
+     "samples": []
+    }
+   ],
+   "types": [
+    {
+     "name": "LIST_NAME",
+     "values": [
+      {
+       "name": {
+        "value": "shopping list",
+        "synonyms": [
+         "shopping",
+         "list",
+         "grocery list",
+         "groceries",
+         "saman",
+         "saman ki list"
+        ]
+       }
+      },
+      {
+       "name": {
+        "value": "tasks",
+        "synonyms": [
+         "task list",
+         "to do list",
+         "to dos",
+         "to do",
+         "kaam",
+         "tasks list"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

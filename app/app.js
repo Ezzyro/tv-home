@@ -229,6 +229,113 @@
       return "<li>" + esc(s.title) + "<i>" + (s.key === "tech" ? "Tech" : "Mythology") + " · score " + esc(s.score) + "</i></li>";
     }).join("") + '</ul></div><div class="lbl"><div>Hold OK on an idea to save or remove it</div></div>';
   }
+
+  // ---- Opus lists: Alexa ("Alexa, tell Opus to add milk") → Cloudflare Worker → this card ----
+  // window.LISTS = { url, key } comes from secrets.js, written by install-tv.sh from .env (never in git).
+  var LS = window.LISTS || (Q.lists ? { demo: true } : null), L = null, lsRev = -1, lf = { c: 0, i: 0 };
+  var LNAME = { shopping: "Shopping", tasks: "Tasks" }, LKEYS = ["shopping", "tasks"];
+  function demoDb() {
+    var n = Date.now(), m = function (t, d, a) { return { id: t.replace(/\W/g, "").toLowerCase(), t: t, done: !!d, at: n - (a || 0) }; };
+    return { rev: 1, shopping: [m("Milk"), m("Bread", 0, 9e5), m("Eggs (12)", 0, 2e6), m("Tulsi tea", 0, 3e6), m("Atta 5 kg", 1, 5e6)],
+             tasks: [m("Edit Mahabharat Part 5 script"), m("Call the bank about the card", 0, 7e5), m("Record VO for Reel 24", 0, 4e6), m("Pay electricity bill", 1, 9e6)] };
+  }
+  function lsReq(method, path, body, cb) {
+    if (LS.demo) { if (!L) L = demoDb(); if (cb) cb(L); return; }
+    var x = new XMLHttpRequest();
+    x.open(method, LS.url.replace(/\/$/, "") + path); x.timeout = 12000;
+    x.setRequestHeader("X-Key", LS.key);
+    if (body) x.setRequestHeader("Content-Type", "application/json");
+    x.onload = function () { try { var r = JSON.parse(x.responseText); if (x.status === 200 && cb) cb(r.db || r); } catch (e) {} };
+    x.send(body ? JSON.stringify(body) : null);
+  }
+  function openOf(l) { return (L && L[l] || []).filter(function (x) { return !x.done; }); }
+  function lsItem(x, max) {
+    return '<li data-id="' + esc(x.id) + '"' + (x.done ? ' class="done"' : "") + '><i class="ck"></i><span>' + esc(x.t) + "</span></li>";
+  }
+  function lsCardBody() {
+    if (!L) return '<div class="in"><div class="k">Lists · Opus</div><p class="lsh">Connecting…</p></div>';
+    var tot = openOf("shopping").length + openOf("tasks").length;
+    var h = '<div class="in"><div class="k">Lists · <b>Opus</b></div>';
+    if (!tot) return h + '<p class="lsh">All clear.<br>Say “Alexa, tell Opus to add milk”</p></div>';
+    LKEYS.forEach(function (l, j) {
+      var o = openOf(l), cap = j ? 3 : 4, more = o.length - cap;
+      h += '<div class="lsg"><div class="lsk">' + LNAME[l] + "<b>" + o.length + "</b></div>" + (o.length ? '<ul class="ls">' + o.slice(0, cap).map(lsItem).join("") +
+        "</ul>" + (more > 0 ? '<div class="lsm">+' + more + " more</div>" : "") : '<div class="lsm">Nothing here</div>') + "</div>";
+    });
+    return h + "</div>";
+  }
+  // New rows rise in; everything else stays still.
+  function riseNew(root, seen) {
+    var li = root.querySelectorAll("li[data-id]"), fresh = [];
+    for (var i = 0; i < li.length; i++) if (seen && !seen[li[i].getAttribute("data-id")]) fresh.push(li[i]);
+    if (fresh.length) enter(fresh, 60, 90);
+  }
+  function idsIn(root) { var o = {}, li = root ? root.querySelectorAll("li[data-id]") : []; for (var i = 0; i < li.length; i++) o[li[i].getAttribute("data-id")] = 1; return o; }
+  function paintLists() {
+    var c = document.querySelector(".card.ls .body");
+    if (c) { var seen = idsIn(c); c.innerHTML = lsCardBody(); riseNew(c, seen); }
+    if (open === "lists") paintListsDetail(true);
+  }
+  function gotLists(db, quiet) {
+    if (!db || db.rev == null) return;
+    if (db.rev === lsRev && L) return;
+    var before = L, fresh = [];
+    if (before && !quiet) LKEYS.forEach(function (l) {
+      var had = {}; (before[l] || []).forEach(function (x) { if (!x.done) had[x.id] = 1; });
+      (db[l] || []).forEach(function (x) { if (!x.done && !had[x.id]) fresh.push(x.t); });
+    });
+    L = db; lsRev = db.rev;
+    try { localStorage.setItem("lists", JSON.stringify(db)); } catch (e) {}
+    paintLists();
+    if (fresh.length) toast("Opus added <b>" + esc(fresh.slice(0, 3).join(", ")) + "</b>" + (fresh.length > 3 ? " +" + (fresh.length - 3) : ""), 3600);
+  }
+  function pollLists() { if (LS) lsReq("GET", "/list", null, function (db) { gotLists(db); }); }
+  // full-screen view: two columns, ↑↓ pick, ← → switch list, OK ticks, hold OK clears ticked
+  function lsCol(l, ci) {
+    var all = (L && L[l]) || [], o = all.filter(function (x) { return !x.done; }), d = all.filter(function (x) { return x.done; });
+    return '<div class="lc' + (lf.c === ci ? " on" : "") + '"><div class="lck">' + LNAME[l] + "<b>" + o.length + "</b></div><ul>" +
+      o.concat(d).map(lsItem).join("") + (all.length ? "" : '<li class="emp"><span>Empty. Say “Alexa, tell Opus to add …”</span></li>') + "</ul></div>";
+  }
+  function lsRows(ci) { var all = (L && L[LKEYS[ci]]) || []; return all.filter(function (x) { return !x.done; }).concat(all.filter(function (x) { return x.done; })); }
+  function paintListsDetail(keep) {
+    var w = $("detail").querySelector(".wrap"); if (!w) return;
+    var dc = w.querySelector(".dc.lists"), seen = keep && dc ? idsIn(dc) : null;
+    var h = '<div class="dk">Lists · Opus</div><div class="lcs">' + lsCol("shopping", 0) + lsCol("tasks", 1) + "</div>";
+    if (dc && keep) { dc.innerHTML = h; riseNew(dc, seen); }
+    else w.innerHTML = '<div class="dc lists">' + h + '</div><div class="dx">↑ ↓ pick  ·  ← → switch list  ·  OK tick off  ·  hold OK clear ticked  ·  Back close</div>';
+    lsFocus();
+  }
+  function lsFocus() {
+    var rows = lsRows(lf.c); lf.i = Math.max(0, Math.min(lf.i, rows.length - 1));
+    var cols = $("detail").querySelectorAll(".lc");
+    for (var c = 0; c < cols.length; c++) {
+      cols[c].classList.toggle("on", c === lf.c);
+      var li = cols[c].querySelectorAll("li[data-id]");
+      for (var i = 0; i < li.length; i++) li[i].classList.toggle("f", c === lf.c && i === lf.i);
+    }
+  }
+  function lsToggle() {
+    var it = lsRows(lf.c)[lf.i]; if (!it) return;
+    it.done = !it.done; it.at = Date.now();
+    var el = $("detail").querySelector('.lc li[data-id="' + it.id + '"]'); if (el) el.classList.toggle("done", it.done);
+    var c = document.querySelector(".card.ls .body"); if (c) c.innerHTML = lsCardBody();
+    lsReq("POST", "/toggle", { list: LKEYS[lf.c], id: it.id, done: it.done }, function (db) { lsRev = -1; L = null; gotLists(db, true); });
+  }
+  function lsClear() {
+    var n = 0; LKEYS.forEach(function (l) { n += ((L && L[l]) || []).filter(function (x) { return x.done; }).length; });
+    if (!n) return toast("Nothing ticked yet");
+    if (LS.demo) { LKEYS.forEach(function (l) { L[l] = L[l].filter(function (x) { return !x.done; }); }); L.rev++; lsRev = -1; var d = L; L = null; gotLists(d, true); }
+    else lsReq("POST", "/clear", {}, function (db) { lsRev = -1; L = null; gotLists(db, true); });
+    toast("Cleared <b>" + n + "</b> ticked item" + (n > 1 ? "s" : ""));
+  }
+  function lsKey(c) {
+    var rows = lsRows(lf.c).length;
+    if (c === 38) lf.i = Math.max(0, lf.i - 1);
+    else if (c === 40) lf.i = Math.min(rows - 1, lf.i + 1);
+    else if (c === 37 || c === 39) { lf.c = c === 39 ? 1 : 0; lf.i = Math.min(lf.i, lsRows(lf.c).length - 1); }
+    else return;
+    lsFocus(); tickSound();
+  }
   var built = "";
   function renderCards() {
     if (!data) return;
@@ -236,7 +343,8 @@
     var sig = JSON.stringify([data.ideas || null, lt && lt.id, ev && ev.days, saved.length ? 1 : 0]);
     if (sig === built) { updateLive(); return; }                  // same cards: leave the DOM (and any motion) alone
     var first = !built; built = sig;
-    var h = ["myth", "tech"].filter(has).map(function (k) {
+    var h = LS ? '<div class="card ls"><div class="body">' + lsCardBody() + "</div></div>" : "";
+    h += ["myth", "tech"].filter(has).map(function (k) {
       return '<div class="card idea ' + k + '"><div class="body">' + ideaBody(k) + "</div></div>";
     }).join("");
     if (ev) h += '<div class="card cd"><div class="body"><div class="in"><div class="k">Next festival · countdown</div><div class="big">' +
@@ -304,11 +412,14 @@
     return { x: (b.left - s.left) / scale, y: (b.top - s.top) / scale, w: b.width / scale, h: b.height / scale };
   }
   function toRect(p, r) { p.style.transform = "translate3d(" + r.x.toFixed(1) + "px," + r.y.toFixed(1) + "px,0) scale3d(" + (r.w / 1920).toFixed(4) + "," + (r.h / 1080).toFixed(4) + ",1)"; }
+  function cardOf(key) { return document.querySelector(key === "lists" ? ".card.ls" : ".card.idea." + key); }
   function showDetail(key) {
-    if (!has(key)) return;
-    var d = $("detail"), p = d.querySelector(".panel"), card = document.querySelector(".card.idea." + key);
+    if (key !== "lists" && !has(key)) return;
+    var d = $("detail"), p = d.querySelector(".panel"), card = cardOf(key);
     var w = d.querySelector(".wrap"); if (!w) { w = document.createElement("div"); w.className = "wrap"; d.appendChild(w); }
-    w.innerHTML = detailHtml(key); open = key;
+    open = key;
+    if (key === "lists") { lf = { c: openOf("shopping").length || !openOf("tasks").length ? 0 : 1, i: 0 }; paintListsDetail(); }
+    else w.innerHTML = detailHtml(key);
     p.className = "panel"; p.style.opacity = ".6";
     if (card) toRect(p, rectOf(card)); else p.style.transform = "scale3d(.9,.9,1)";
     d.classList.add("on"); void p.offsetWidth;
@@ -327,7 +438,7 @@
     }, 200);
   }
   function closeDetail() {
-    var d = $("detail"), p = d.querySelector(".panel"), card = document.querySelector(".card.idea." + open);
+    var d = $("detail"), p = d.querySelector(".panel"), card = cardOf(open);
     d.classList.remove("show"); p.className = "panel back";
     if (card) toRect(p, rectOf(card)); p.style.opacity = "0";
     open = null;
@@ -481,13 +592,16 @@
   }
   function cardKey(c) { return /idea/.test(c.className) ? (/tech/.test(c.className) ? "tech" : "myth") : null; }
   function shortOk() {
+    if (open === "lists") return lsToggle();
     if (open) return closeDetail();
     if (row === 0) return launchApp(navItems[col]);
     var c = $("cards").children[col]; if (!c) return;
+    if (/ ls/.test(c.className)) return showDetail("lists");
     if (cardKey(c)) showDetail(cardKey(c));
     else if (/ up/.test(c.className)) launchApp(apps.filter(function (a) { return a.name === "YouTube"; })[0]);
   }
   function longOk() {
+    if (open === "lists") return lsClear();
     var key = open || (row === 1 && $("cards").children[col] && cardKey($("cards").children[col]));
     if (!key) return shortOk();
     var n = cur(key), i = isSaved(n);
@@ -519,6 +633,8 @@
     if (c === 405) return jump(".cd, .plan");                    // Yellow
     if (c === 406) return enterAmbient();                        // Blue
     if (c >= 49 && c <= 57) return launchApp(apps[c - 49]);      // 1-5 → apps
+    if (c === 48) return open === "lists" ? null : (jump(".ls"), showDetail("lists"));   // 0 → lists
+    if (open === "lists") { if (c === 10009 || c === 27) closeDetail(); else lsKey(c); return; }
     if (open) {
       if (c === 10009 || c === 27) closeDetail();
       else if (c === 39 || c === 37) stepDetail(c === 39 ? 1 : -1);
@@ -551,7 +667,7 @@
     row = 0; col = [].indexOf.call($("nav").children, t); paintFocus(); shortOk();
   };
   try {
-    ["ColorF0Red", "ColorF1Green", "ColorF2Yellow", "ColorF3Blue", "1", "2", "3", "4", "5"].forEach(function (k) {
+    ["ColorF0Red", "ColorF1Green", "ColorF2Yellow", "ColorF3Blue", "0", "1", "2", "3", "4", "5"].forEach(function (k) {
       try { tizen.tvinputdevice.registerKey(k); } catch (e) {}
     });
   } catch (e) {}
@@ -562,6 +678,9 @@
   enter([$("hello")], 560); enter([$("weather")], 720); enter([$("info")], 840);
   requestAnimationFrame(function () { requestAnimationFrame(function () { stage.classList.remove("booting"); }); });
   try { var cached = localStorage.getItem("dash"); if (cached && !Q.data) { data = JSON.parse(cached); renderCards(); renderInfo(); } } catch (e) {}
+  if (LS) { try { var lc = localStorage.getItem("lists"); if (lc && !LS.demo) gotLists(JSON.parse(lc), true); } catch (e) {}
+    if (LS.demo) setTimeout(function () { gotLists(demoDb(), true); }, 400);
+    else { pollLists(); setInterval(function () { if (!document.hidden) pollLists(); }, 15000); } }
   load(); setInterval(load, 10 * 60 * 1000);
   setTimeout(function () { location.reload(); }, 4 * 60 * 60 * 1000);
   paintFocus(true); wake();
@@ -575,7 +694,7 @@
   });
 
   try { webapis.appcommon.setScreenSaver(webapis.appcommon.AppCommonScreenSaverState.SCREEN_SAVER_OFF); } catch (e) {}
-  setTimeout(function () { beacon({ ok: "rendered", v: 7, w: window.innerWidth, h: window.innerHeight }); }, 3000);
+  setTimeout(function () { beacon({ ok: "rendered", v: 8, lists: !!LS, w: window.innerWidth, h: window.innerHeight }); }, 3000);
   // Measure real frame rate on the TV; drop to lite motion if the GPU can't keep up.
   setTimeout(function () {
     var n = 0, t0 = performance.now();
