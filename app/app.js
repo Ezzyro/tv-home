@@ -713,7 +713,7 @@
     bounce("now"); setTimeout(function () { bounce("400ms"); }, 400);
   });
   try { webapis.appcommon.setScreenSaver(webapis.appcommon.AppCommonScreenSaverState.SCREEN_SAVER_OFF); } catch (e) {}
-  setTimeout(function () { beacon({ ok: "rendered", v: 9, lists: !!LS, w: window.innerWidth, h: window.innerHeight }); }, 3000);
+  setTimeout(function () { beacon({ ok: "rendered", v: 9, lists: !!LS, hidden: document.hidden, vis: document.visibilityState, w: window.innerWidth, h: window.innerHeight }); }, 3000);
   // Measure real frame rate on the TV twice (at 9 s and 25 s; the first can land in Samsung's own
   // launch animation) and keep the better one; drop to lite motion only if both are slow.
   var bestFps = 0;
