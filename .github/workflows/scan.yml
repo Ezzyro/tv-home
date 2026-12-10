@@ -1,0 +1,27 @@
+name: Morning trend scan
+# The cloud research task's sandbox can't reach HN / Google Trends (proxy 403),
+# so GitHub runs both scans first and commits the raw output for it to read.
+on:
+  schedule:
+    - cron: "5 1 * * *"   # 01:05 UTC = 6:35 AM IST, before the 7:00 research
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: tv-data, cancel-in-progress: false }
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          mkdir -p data/scan
+          python3 scripts/trends.py all    > data/scan/trends.txt 2>&1 || true
+          python3 scripts/tech_scan.py all > data/scan/tech.txt   2>&1 || true
+          date -u +"%Y-%m-%dT%H:%M:%SZ" > data/scan/at.txt
+      - run: |
+          git config user.name "tv-data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/scan
+          git diff --cached --quiet || (git commit -m "data: morning scan" && git pull --rebase && git push)

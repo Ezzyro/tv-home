@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=1920, height=1080">
 <title>Home</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap">
 <link rel="stylesheet" href="style.css">
 <script src="$WEBAPIS/webapis/webapis.js"></script>
 </head>
@@ -25,16 +27,16 @@
   <div id="tDawn" class="tint"></div><div id="tDusk" class="tint"></div><div id="tNight" class="tint"></div>
   <div id="wx"></div>
   <div id="shade"></div>
+  <div id="pool"></div>
   <div id="ambShade"></div>
 
   <div id="ui">
     <nav id="nav"></nav>
     <div id="rule"></div>
     <section id="hello">
-      <div class="tiny">Local time</div>
-      <div id="clock" class="roll"></div>
-      <h1 id="greet">Good evening,<br>Rohit</h1>
-      <div id="date" class="dim"></div>
+      <div id="date"></div>
+      <div class="clk"><span id="clock" class="roll"></span><span id="ampm"></span></div>
+      <h1 id="greet">Good evening, Rohit</h1>
     </section>
     <section id="weather"></section>
     <div id="rail"><section id="cards"></section></div>
@@ -46,6 +48,8 @@
     <div id="aDate"></div>
     <div id="shloka"></div>
   </section>
+
+  <section id="brief"></section>
 
   <div id="sweep"></div>
   <div id="toast"></div>

@@ -25,10 +25,17 @@ Both channels speak Hinglish. Titles and hooks are in Hinglish (Roman script). F
 
 ## Step 1: Scan (no web searches yet)
 
+A GitHub Action runs both scan scripts at 6:35 AM IST (this sandbox can't reach their sites)
+and commits the output. Read it:
+
 ```bash
-python3 scripts/trends.py all     > /tmp/trends.txt 2>&1
-python3 scripts/tech_scan.py all  > /tmp/tech.txt   2>&1
+cat data/scan/at.txt; cat data/scan/trends.txt; echo =====; cat data/scan/tech.txt
 ```
+
+If `at.txt` is more than 6 hours old, also try `python3 scripts/trends.py all` and
+`python3 scripts/tech_scan.py all`. If both the files and the scripts give nothing, do not stop:
+use up to 4 of your 10 web searches as the scan (for example "trending India today Hindu",
+"top tech news today"), and write only numbers those results show.
 
 Read both files in full. If a script fails, note it and keep going with the other one.
 Write a scratch list of **up to 8 candidates** (4 per channel) with their raw signals copied exactly, for example:

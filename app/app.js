@@ -132,10 +132,10 @@
   var greetNow = "", dayNow = "";
   function tick() {
     var d = new Date(), H = d.getHours(), h = H % 12 || 12, mm = pad(d.getMinutes());
-    roll($("clock"), h + ":" + mm + " " + (H < 12 ? "AM" : "PM"));
+    roll($("clock"), h + ":" + mm); $("ampm").textContent = H < 12 ? "AM" : "PM";
     roll($("aClock"), h + ":" + mm);
     var g = H < 5 ? "Good night" : H < 12 ? "Good morning" : H < 17 ? "Good afternoon" : "Good evening";
-    if (g !== greetNow) { $("greet").innerHTML = g + ",<br>" + esc(CONFIG.name || ""); greetNow = g; }
+    if (g !== greetNow) { $("greet").textContent = g + ", " + (CONFIG.name || ""); greetNow = g; }
     var ds = DAYS[d.getDay()] + ", " + d.getDate() + " " + MONTHS[d.getMonth()];
     if (ds !== dayNow) { $("date").textContent = ds; $("aDate").textContent = ds; dayNow = ds; renderCards(); }
     sky(H);
@@ -143,15 +143,16 @@
   tick(); setInterval(tick, 1000);
 
   // ---- Weather (direct from open-meteo) ----
+  var wxData = null;
   function weather() {
     var c = CONFIG.city;
     if (!c || c.lat == null) { $("weather").innerHTML = '<div class="wset">Weather: set your city in config.js</div>'; return; }
     var x = new XMLHttpRequest();
     x.open("GET", "https://api.open-meteo.com/v1/forecast?latitude=" + c.lat + "&longitude=" + c.lon +
-      "&current=temperature_2m,weather_code,is_day&hourly=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min&timezone=auto&forecast_days=2");
+      "&current=temperature_2m,weather_code,is_day&hourly=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=auto&forecast_days=2");
     x.onload = function () {
       try {
-        var w = JSON.parse(x.responseText), now = new Date(), h = '<div class="wnow"><div class="tiny">' +
+        var w = wxData = JSON.parse(x.responseText), now = new Date(), h = '<div class="wnow"><div class="tiny">' +
           (c.name ? c.name + "  ·  " : "") + (WTXT[w.current.weather_code] || "Right now") + '</div><div class="temps">' + Math.round(w.current.temperature_2m) +
           '<sup>°</sup><span>' + Math.round(w.daily.temperature_2m_min[0]) + "<sup>°</sup></span></div></div>";
         var start = 0;
@@ -350,21 +351,49 @@
     if (ev) h += '<div class="card cd"><div class="body"><div class="in"><div class="k">Next festival · countdown</div><div class="big">' +
       (ev.days === 0 ? "Today" : ev.days === 1 ? "Kal" : ev.days + "<small>days</small>") + '</div></div><div class="lbl"><h3>' + esc(ev.f.title) +
       "</h3><div>" + esc(ev.f.date) + " · " + esc(ev.f.note) + "</div></div></div></div>";
-    if (lt) h += '<div class="card up"><div class="body"><div class="in"><div class="k">Latest upload</div><h2>' + esc(lt.title) +
-      '</h2></div><div class="lbl"><div class="vv"><b class="views">' + fmt(lt.views) + '</b> views</div><div class="when">Posted ' + esc(ago(lt.published)) +
-      " · OK opens YouTube</div></div></div></div>";
+    if (lt) h += '<div class="card up"><div class="body">' + upBody(lt) + "</div></div>";
     h += '<div class="card plan"><div class="body"><div class="in"><div class="k">Coming up</div><ul class="fut">' + fut.map(function (f) {
       return "<li><b>" + esc(f.date) + "</b><span>" + esc(f.title) + "<i>" + esc(f.note) + "</i></span></li>";
     }).join("") + "</ul></div></div></div>";
     if (saved.length) h += '<div class="card sv"><div class="body">' + savedBody() + "</div></div>";
     $("cards").innerHTML = h;
     if (first) enter($("cards").children, 1000, 120);
+    var uc = document.querySelector(".card.up");
+    if (uc) { var bb = uc.querySelectorAll(".bars i"); for (var q = 0; q < bb.length; q++) bb[q].style.transform = "scale3d(1,0,1)";
+      setTimeout(function () { growBars(uc, true); }, first ? 1800 : 100); }
     if (row === 1) col = Math.min(col, $("cards").children.length - 1);
     paintFocus(true);
   }
+  // Latest upload vs the 6 uploads before it: bars + "N× your recent median".
+  function median(a) { a = a.slice().sort(function (x, y) { return x - y; }); var m = a.length >> 1; return a.length % 2 ? a[m] : (a[m - 1] + a[m]) / 2; }
+  function upStats(lt) {
+    var r = (lt.recent || []).filter(function (v) { return v.views != null; });
+    if (r.length < 3 || lt.views == null) return null;
+    var prev = r.slice(1).map(function (v) { return v.views; }), med = median(prev), ageD = (Date.now() - new Date(lt.published).getTime()) / 864e5;
+    var rank = 1; prev.forEach(function (v) { if (v > lt.views) rank++; });
+    var x = med ? lt.views / med : 0, line;
+    if (ageD < 2) line = "Day " + Math.max(1, Math.ceil(ageD)) + " · still growing · recent median <b>" + fmt(Math.round(med)) + "</b>";
+    else if (x >= 1.1) line = "<b>" + x.toFixed(1) + "×</b> your recent median (" + fmt(Math.round(med)) + ")";
+    else line = "<b>#" + rank + "</b> of your last " + r.length + " · median " + fmt(Math.round(med));
+    var mx = Math.max.apply(0, r.map(function (v) { return v.views; })) || 1;
+    var bars = r.slice().reverse().map(function (v, i, a) {
+      return '<i class="' + (i === a.length - 1 ? "me" : "") + '" data-h="' + Math.max(.04, v.views / mx).toFixed(3) + '"></i>';
+    }).join("");
+    return { line: line, bars: bars };
+  }
+  function upBody(lt) {
+    var st = upStats(lt);
+    return '<div class="in"><div class="k">Latest upload · ' + esc(ago(lt.published)) + "</div><h2>" + esc(lt.title) +
+      '</h2></div><div class="lbl"><div class="vv"><b class="views">' + fmt(lt.views) + "</b> views</div>" +
+      (st ? '<div class="vs">' + st.line + '</div><div class="bars">' + st.bars + "</div>" : '<div class="when">OK opens YouTube</div>') + "</div>";
+  }
+  function growBars(card, on) {
+    var b = card.querySelectorAll(".bars i");
+    for (var i = 0; i < b.length; i++) b[i].style.transform = "scale3d(1," + (on ? b[i].getAttribute("data-h") : 0) + ",1)";
+  }
   function updateLive() {
     var lt = yt0() && yt0().latest, c = document.querySelector(".card.up");
-    if (lt && c) { c.querySelector(".views").textContent = fmt(lt.views); c.querySelector(".when").textContent = "Posted " + ago(lt.published) + " · OK opens YouTube"; }
+    if (lt && c) { c.querySelector(".body").innerHTML = upBody(lt); growBars(c, true); }
     var s = document.querySelector(".card.sv .body"); if (s) s.innerHTML = savedBody();
   }
   // Staged entrance: each element rises and fades in, one after another.
@@ -554,6 +583,50 @@
     amb = true; stage.classList.add("amb");
     $("sky").style.transform = "translate3d(0,0,0)";
   }
+  // ---- Morning Brief: one calm screen on the first open of the day (and on key 9) ----
+  var briefOn = false, briefT;
+  function bestIdea() {
+    var all = [];
+    ["myth", "tech"].forEach(function (k) { ((data && data.ideas && data.ideas[k]) || []).forEach(function (n) { all.push({ k: k, n: n }); }); });
+    all.sort(function (a, b) { return (+b.n.score || 0) - (+a.n.score || 0); });
+    return all[0];
+  }
+  function briefHtml() {
+    var d = new Date(), H = d.getHours(), g = H < 5 ? "Good night" : H < 12 ? "Good morning" : H < 17 ? "Good afternoon" : "Good evening";
+    var cols = [], w = wxData;
+    if (w) cols.push('<div class="col"><div class="ck2">Weather · ' + esc((CONFIG.city && CONFIG.city.name) || "") + '</div><div class="big2">' +
+      Math.round(w.current.temperature_2m) + "°<small>" + Math.round(w.daily.temperature_2m_min[0]) + "° – " + Math.round(w.daily.temperature_2m_max[0]) + "°</small></div>" +
+      '<div class="s2">' + esc((WTXT[w.current.weather_code] || "").replace(" right now", "")) +
+      (w.daily.precipitation_probability_max ? " · rain chance " + w.daily.precipitation_probability_max[0] + "%" : "") + "</div></div>");
+    if (LS) { var t = openOf("tasks"); cols.push('<div class="col"><div class="ck2">Today’s tasks · ' + t.length + "</div>" +
+      (t.length ? "<ul>" + t.slice(0, 3).map(function (x) { return "<li><span>" + esc(x.t) + "</span></li>"; }).join("") + "</ul>" : '<div class="s2">Nothing pending. Say “Alexa, tell Opus to add a task”.</div>') + "</div>"); }
+    var bi = bestIdea();
+    if (bi) cols.push('<div class="col"><div class="ck2">Best idea · ' + (bi.k === "tech" ? "Tech" : "Mythology") + " · " + esc(bi.n.score) + '/10</div><div class="t2">' +
+      esc(bi.n.title) + '</div><div class="s2">' + esc(bi.n.window) + "</div></div>");
+    var ev = data && nextEvent();
+    if (ev) cols.push('<div class="col"><div class="ck2">Next festival</div><div class="big2">' + (ev.days === 0 ? "Today" : ev.days === 1 ? "Kal" : ev.days + "<small>days</small>") +
+      '</div><div class="s2">' + esc(ev.f.title) + "</div></div>");
+    var SL = window.SHLOKAS || [], doy = Math.floor((d - new Date(d.getFullYear(), 0, 0)) / 864e5), s = SL.length ? SL[doy % SL.length] : null;
+    return '<div class="bk b b1">Aaj ka brief · ' + esc(DAYS[d.getDay()] + ", " + d.getDate() + " " + MONTHS[d.getMonth()]) + "</div>" +
+      '<h1 class="b b2">' + g + ", <em>" + esc(CONFIG.name || "") + ".</em></h1>" +
+      '<div class="cols">' + cols.map(function (c, i) { return c.replace('class="col"', 'class="col b b' + (3 + Math.min(i, 2)) + '"'); }).join("") + "</div>" +
+      (s ? '<div class="gita b b6">“' + esc(s.m) + "”<i>Bhagavad Gita " + esc(s.ref) + "</i></div>" : "") +
+      '<div class="bar"><i></i></div><div class="hint">Any key to continue · 9 opens this again</div>';
+  }
+  function showBrief() {
+    if (open) closeDetail();
+    var b = $("brief"); b.innerHTML = briefHtml(); b.className = "";
+    void b.offsetWidth; b.className = "on"; briefOn = true; stage.classList.add("brf");
+    setTimeout(function () { if (briefOn) b.classList.add("run"); }, 60);
+    clearTimeout(briefT); briefT = setTimeout(hideBrief, 14500);
+    try { localStorage.setItem("briefDay", today()); } catch (e) {}
+  }
+  function hideBrief() { if (!briefOn) return; briefOn = false; clearTimeout(briefT); $("brief").className = ""; stage.classList.remove("brf"); wake(); }
+  function maybeBrief() {
+    if (Q.keys || (!Q.brief && localStorage.getItem("briefDay") === today())) return;
+    var tries = 0;
+    (function wait() { if ((data && (!LS || L)) || ++tries > 12) showBrief(); else setTimeout(wait, 500); })();
+  }
   function exitAmbient() { amb = false; stage.classList.remove("amb"); paintFocus(); }
   function wake() { clearTimeout(idleT); idleT = setTimeout(enterAmbient, (CONFIG.ambientAfter || 120) * 1000); }
 
@@ -607,7 +680,13 @@
     if (!key) return shortOk();
     var n = cur(key), i = isSaved(n);
     if (i >= 0) { saved.splice(i, 1); toast("Removed from saved"); }
-    else { saved.unshift({ key: key, title: n.title, score: n.score }); saved = saved.slice(0, 12); toast("<b>★ Saved</b> · " + esc(n.title)); }
+    else {
+      saved.unshift({ key: key, title: n.title, score: n.score }); saved = saved.slice(0, 12);
+      if (LS && !LS.demo) {                                   // the idea also lands in Opus Tasks
+        lsReq("POST", "/add", { list: "tasks", t: "Idea: " + n.title }, function (db) { lsRev = -1; gotLists(db, true); });
+        toast("<b>★ Saved</b> · added to Opus Tasks", 3200);
+      } else toast("<b>★ Saved</b> · " + esc(n.title));
+    }
     localStorage.setItem("saved", JSON.stringify(saved));
     var c = document.querySelector(".card.idea." + key); if (c) paintCard(c, c.classList.contains("focus"));
     renderCards();
@@ -623,6 +702,8 @@
     var c = e.keyCode;
     wake();
     if (amb) { if (c === 13) swallow = true; exitAmbient(); return; }
+    if (briefOn) { if (c === 13) swallow = true; hideBrief(); return; }
+    if (c === 57) return showBrief();                            // 9 → Morning Brief
     if (c === 13) {
       if (okHeld || e.repeat) { okRep++; return; }
       okHeld = true; okRep = 0;
@@ -633,7 +714,7 @@
     if (c === 404) return jump(".idea.tech");                    // Green
     if (c === 405) return jump(".cd, .plan");                    // Yellow
     if (c === 406) return enterAmbient();                        // Blue
-    if (c >= 49 && c <= 57) return launchApp(apps[c - 49]);      // 1-5 → apps
+    if (c >= 49 && c <= 56) return launchApp(apps[c - 49]);      // 1-5 → apps
     if (c === 48) return open === "lists" ? null : (jump(".ls"), showDetail("lists"));   // 0 → lists
     if (open === "lists") { if (c === 10009 || c === 27) closeDetail(); else lsKey(c); return; }
     if (open) {
@@ -657,7 +738,7 @@
     okHeld = false;
     if (okT) { clearTimeout(okT); okT = null; shortOk(); }
   });
-  document.addEventListener("click", function () { wake(); if (amb) exitAmbient(); }, true);
+  document.addEventListener("click", function () { wake(); if (amb) exitAmbient(); if (briefOn) hideBrief(); }, true);
   $("cards").onclick = function (e) {
     var t = e.target.closest(".card"); if (!t) return;
     row = 1; col = [].indexOf.call($("cards").children, t); paintFocus(); shortOk();
@@ -668,7 +749,7 @@
     row = 0; col = [].indexOf.call($("nav").children, t); paintFocus(); shortOk();
   };
   try {
-    ["ColorF0Red", "ColorF1Green", "ColorF2Yellow", "ColorF3Blue", "0", "1", "2", "3", "4", "5"].forEach(function (k) {
+    ["ColorF0Red", "ColorF1Green", "ColorF2Yellow", "ColorF3Blue", "0", "1", "2", "3", "4", "5", "9"].forEach(function (k) {
       try { tizen.tvinputdevice.registerKey(k); } catch (e) {}
     });
   } catch (e) {}
@@ -686,6 +767,7 @@
   setTimeout(function () { location.reload(); }, 4 * 60 * 60 * 1000);
   paintFocus(true); wake();
   if (Q.amb) setTimeout(enterAmbient, 1500);
+  else setTimeout(maybeBrief, 1400);
   // preview helper: ?keys=40,39,13 presses remote keys after the entrance
   if (Q.keys) Q.keys.split(",").forEach(function (c, i) {
     setTimeout(function () {
@@ -713,7 +795,7 @@
     bounce("now"); setTimeout(function () { bounce("400ms"); }, 400);
   });
   try { webapis.appcommon.setScreenSaver(webapis.appcommon.AppCommonScreenSaverState.SCREEN_SAVER_OFF); } catch (e) {}
-  setTimeout(function () { beacon({ ok: "rendered", v: 9, lists: !!LS, hidden: document.hidden, vis: document.visibilityState, w: window.innerWidth, h: window.innerHeight }); }, 3000);
+  setTimeout(function () { beacon({ ok: "rendered", v: 10, lists: !!LS, hidden: document.hidden, vis: document.visibilityState, w: window.innerWidth, h: window.innerHeight }); }, 3000);
   // Measure real frame rate on the TV twice (at 9 s and 25 s; the first can land in Samsung's own
   // launch animation) and keep the better one; drop to lite motion only if both are slow.
   var bestFps = 0;

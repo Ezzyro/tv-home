@@ -50,14 +50,16 @@ async function channel(handle, history) {
     subsToday: subs - base.subs, viewsToday: views != null && base.views != null ? views - base.views : null };
 }
 
-// Newest upload from the channel's public RSS feed (no key needed).
+// Newest upload + the 6 before it, from the channel's public RSS feed (no key needed).
 async function latest(channelId) {
   try {
     const xml = await get("https://www.youtube.com/feeds/videos.xml?channel_id=" + channelId);
-    const e = (xml.match(/<entry>([\s\S]*?)<\/entry>/) || [])[1];
-    if (!e) return null;
-    const v = (e.match(/<media:statistics views="(\d+)"/) || [])[1];
-    return { id: tag(e, "yt:videoId"), title: tag(e, "title"), published: tag(e, "published"), views: v ? +v : null };
+    const es = [...xml.matchAll(/<entry>([\s\S]*?)<\/entry>/g)].slice(0, 7).map((m) => {
+      const e = m[1], v = (e.match(/<media:statistics views="(\d+)"/) || [])[1];
+      return { id: tag(e, "yt:videoId"), title: tag(e, "title"), published: tag(e, "published"), views: v ? +v : null };
+    });
+    if (!es.length) return null;
+    return { ...es[0], recent: es.map(({ id, published, views }) => ({ id, published, views })) };
   } catch (err) { console.log("latest", err.message); return null; }
 }
 
