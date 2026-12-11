@@ -1,10 +1,10 @@
 {
- "updated": 1796886917,
+ "updated": 1796948868,
  "youtube": [
   {
    "handle": "@TheGuyThatExplainsstuff",
    "subs": 111,
-   "views": 53622,
+   "views": 53627,
    "videos": 28,
    "spark": [
     {
@@ -16,13 +16,55 @@
      "d": "2026-12-10",
      "subs": 111,
      "views": 53622
+    },
+    {
+     "d": "2026-12-11",
+     "subs": 111,
+     "views": 53627
     }
    ],
    "latest": {
     "id": "gDddOii7cV8",
     "title": "Dharm ko kyun mila shraap? Vidura ki kahani | Mahabharath Part 4",
     "published": "2026-12-03T16:12:35+00:00",
-    "views": 29
+    "views": 29,
+    "recent": [
+     {
+      "id": "gDddOii7cV8",
+      "published": "2026-12-03T16:12:35+00:00",
+      "views": 29
+     },
+     {
+      "id": "Ml0RvDhAzUU",
+      "published": "2026-12-01T15:21:23+00:00",
+      "views": 2187
+     },
+     {
+      "id": "AH7hQHyTnQA",
+      "published": "2026-11-30T15:01:01+00:00",
+      "views": 48
+     },
+     {
+      "id": "e4P0pxmuIqs",
+      "published": "2026-11-30T14:30:12+00:00",
+      "views": 42
+     },
+     {
+      "id": "c3uuDj7CWgA",
+      "published": "2026-11-29T14:30:18+00:00",
+      "views": 387
+     },
+     {
+      "id": "1jRMH3fzMx8",
+      "published": "2026-11-29T08:03:11+00:00",
+      "views": 1433
+     },
+     {
+      "id": "RoL8-ROoD5Y",
+      "published": "2026-11-28T20:37:24+00:00",
+      "views": 256
+     }
+    ]
    },
    "subsToday": 0,
    "viewsToday": 0
