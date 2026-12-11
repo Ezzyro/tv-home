@@ -1,10 +1,10 @@
 {
- "updated": 1796952860,
+ "updated": 1797003262,
  "youtube": [
   {
    "handle": "@TheGuyThatExplainsstuff",
    "subs": 111,
-   "views": 53627,
+   "views": 53640,
    "videos": 28,
    "spark": [
     {
@@ -42,7 +42,7 @@
      {
       "id": "AH7hQHyTnQA",
       "published": "2026-11-30T15:01:01+00:00",
-      "views": 48
+      "views": 51
      },
      {
       "id": "e4P0pxmuIqs",
@@ -67,7 +67,7 @@
     ]
    },
    "subsToday": 0,
-   "viewsToday": 0
+   "viewsToday": 13
   }
  ],
  "ideas": {
@@ -168,7 +168,7 @@
      "newsbytesapp.com"
     ],
     "imageQuery": "ISRO PSLV launch Sriharikota",
-    "image": null
+    "image": "https://www.bing.com/th?id=ONUT.5CpKfUvPLqoSkwD0aCh-FQ&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    },
    {
     "title": "Patch Tuesday: Microsoft ne itne security holes bhare",
