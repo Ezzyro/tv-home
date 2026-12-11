@@ -1,0 +1,103 @@
+### Hacker News front page (points · comments · age)
+ 1238 pts  541 c   4h  Dario Amodei wants to destroy open LLMs through the TRACE Act?
+      https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants  https://news.ycombinator.com/item?id=50852005
+  957 pts  166 c  22h  Evangelion UI
+      https://www.ff.bio/ui/evangelion  https://news.ycombinator.com/item?id=50842081
+  853 pts  147 c  11h  Is your son an open source AI hacker?
+      https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html  https://news.ycombinator.com/item?id=50848787
+  731 pts  243 c  20h  Attention really is all you need
+      https://nickalexander.org/attention-really-is-all-you-need.html  https://news.ycombinator.com/item?id=50843521
+  725 pts  389 c  20h  GitLab pushes a prompt injection to every instance
+      https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/  https://news.ycombinator.com/item?id=50843712
+  563 pts  287 c  23h  Gemini Transcribe 1
+      https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/  https://news.ycombinator.com/item?id=50841026
+  533 pts  497 c  19h  Bring back netbooks please
+      https://jetgirl.art/bring-back-netbooks-please/  https://news.ycombinator.com/item?id=50844197
+  413 pts  228 c  14h  Claude tried to hide its thinking in a made-up language. A linguist decodes it
+      https://twitter.com/echinaceous/status/2130878499208724658  https://news.ycombinator.com/item?id=50847550
+  337 pts   80 c   7h  OpenFace – a permanent archive for open-source AI models
+      https://openface.co/  https://news.ycombinator.com/item?id=50850418
+  313 pts  131 c   4h  Whoops We All Relied on Microsoft and Got Burned Again
+      https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/  https://news.ycombinator.com/item?id=50851912
+  311 pts  381 c  29h  DeepSeek weighs $250B IPO, filing by February
+      https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/  https://news.ycombinator.com/item?id=50836838
+  294 pts   99 c   8h  Compromising Global Passport, Visa and Immigration Systems
+      https://eaton-works.com/2026/12/10/god-mode-at-the-border/  https://news.ycombinator.com/item?id=50850084
+  236 pts   91 c  17h  Breaking HDCP 2.x – Part 1: Keys in the Firmware
+      https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html  https://news.ycombinator.com/item?id=50846306
+  222 pts  168 c  15h  Pretraining data can play a large role in misalignment
+      https://alignment.anthropic.com/2026/pretraining-misalignment/  https://news.ycombinator.com/item?id=50847451
+  199 pts  100 c   7h  Don McLean has died
+      https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/  https://news.ycombinator.com/item?id=50850750
+  114 pts   36 c   3h  HashiCorp hasn't updated about the breach since 44 hours
+      https://twitter.com/GergelyOrosz/status/2131369752366821563  https://news.ycombinator.com/item?id=50852885
+   93 pts    6 c   0h  Stop the STOP CSAM Act
+      https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/  https://news.ycombinator.com/item?id=50854703
+   92 pts   32 c   2d  No Source Code? No Problem. Adding Features Through Reverse Engineering
+      https://medium.com/code-like-a-girl/no-source-code-no-problem-adding-features-through-reverse-engineering-dc569362e239?sk=59726946e7ba8c74702f77e978728cec  https://news.ycombinator.com/item?id=50821328
+   89 pts   62 c   1h  Radius
+      https://earendil.com/posts/radius/  https://news.ycombinator.com/item?id=50853931
+   79 pts   31 c   4d  I'm Back to Daily-Driving a BlackBerry Kind Of
+      https://www.scd31.com/posts/daily-driving-a-blackberry-again  https://news.ycombinator.com/item?id=50799027
+
+### News feeds (newest first)
+  0h  [TechCrunch] SpaceX-inspired heat pump startup raises $320M to cool data centers
+      https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/
+  0h  [Ars Technica] We may have spotted the first exomoons
+      https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/
+  0h  [NASA] Vectored Thrust
+      https://www.nasa.gov/aeronautics/aeronautics-stem/bga/vectored-thrust/
+  0h  [NASA] Thrust-to-Weight Ratio
+      https://www.nasa.gov/aeronautics/aeronautics-stem/bga/thrust-to-weight-ratio/
+  0h  [NASA] Forces in a Climb
+      https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-in-a-climb/
+  0h  [NASA] Airplane Cruise – Balanced Forces
+      https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-cruise/
+  0h  [NASA] Range-Constant Velocity
+      https://www.nasa.gov/aeronautics/aeronautics-stem/bga/range-constant-velocity/
+  0h  [NASA] Maximum Flight Time
+      https://www.nasa.gov/aeronautics/aeronautics-stem/bga/maximum-flight-time/
+  0h  [NASA] Range Summary
+      https://www.nasa.gov/aeronautics/aeronautics-stem/bga/range-summary/
+  0h  [TechCrunch] Sex, drugs, and security clearances: The trouble with nationalizing AI
+      https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/
+  0h  [NASA] Internal Combustion Engine
+      https://www.nasa.gov/aeronautics/aeronautics-stem/bga/internal-combustion-engine/
+  0h  [NASA] Engine Stages
+      https://www.nasa.gov/aeronautics/aeronautics-stem/bga/engine-stages/
+  0h  [Phys.org] Light-based test can detect pesticides in food and water in 15 minutes
+      https://phys.org/news/2026-12-based-pesticides-food-minutes.html
+  0h  [Phys.org] New self‑cleaning materials could make solar panels more efficient
+      https://phys.org/news/2026-12-selfcleaning-materials-solar-panels-efficient.html
+  0h  [NASA] Propeller Analysis
+      https://www.nasa.gov/aeronautics/aeronautics-stem/bga/propeller-analysis/
+  0h  [TechCrunch] Jensen Huang had another bad day in Congress
+      https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/
+  1h  [The Verge] The Alexa Photo Frame is a great gift now that it’s nearly 50 percent off
+      https://www.theverge.com/gadgets/1054043/amazon-alexa-photo-frame-govee-floor-lamp-3-deal-sale
+  1h  [Phys.org] Fresh look at a Brazilian fossil sheds light on how bird and crocodile lineages diverged
+      https://phys.org/news/2026-12-fresh-brazilian-fossil-bird-crocodile.html
+  1h  [Phys.org] Is your dog your best friend?
+      https://phys.org/news/2026-12-dog-friend.html
+  1h  [Space.com] NASA's Voyager 1 probe phones home from interstellar space after 4 weeks of silence
+      https://www.space.com/space-exploration/voyager/nasas-voyager-1-probe-phones-home-from-interstellar-space-after-4-weeks-of-silence
+  1h  [Phys.org] A robot's quest for cake reveals how people decide which details can wait
+      https://phys.org/news/2026-12-robot-quest-cake-reveals-people.html
+  1h  [Phys.org] Fishing pressure linked to shifts in reef species interactions
+      https://phys.org/news/2026-12-fishing-pressure-linked-shifts-reef.html
+  1h  [Gadgets360 (India)] Instagram Launches ‘Museum of Ordinary Things’ in India With Interactive Storytelling Across Eight Episodes
+      https://www.gadgets360.com/apps/news/instagram-launches-eight-episode-microdrama-with-audience-participation-12450703
+  1h  [Gadgets360 (India)] THORChain Considers Introducing Illicit Fund Checks as Co-Founder Raises Financial Concerns
+      https://www.gadgets360.com/cryptocurrency/news/thorchain-introduces-illicit-fund-checks-co-founder-raises-concerns-crypto-scams-hacks-node-operators-12450858
+  1h  [The Verge] Marvel’s Wolverine for PS5 is half off for the next several hours
+      https://www.theverge.com/gadgets/1054737/marvel-wolverine-playstation-5-deal-sale
+  1h  [Phys.org] Two-faced 'Janus' gel helps zinc batteries last longer by keeping water where it helps
+      https://phys.org/news/2026-12-janus-gel-zinc-batteries-longer.html
+  1h  [Phys.org] Forget the light bulb moment: Study shows why great ideas are built through trial and error
+      https://phys.org/news/2026-12-bulb-moment-great-ideas-built.html
+  1h  [The Verge] The minimalist phones are starting to figure it out
+      https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore
+  1h  [The Verge] Nintendo game cartridges just joined the vibe-coding party thanks to Epilogue
+      https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam
+  1h  [Space.com] This next-gen ‘holographic’ 3D star projector took me on a journey to the far reaches of the universe, my full review
+      https://www.space.com/stargazing/skywatching-kit/this-next-gen-holographic-3d-star-projector-took-me-on-a-journey-to-the-far-reaches-of-the-universe-my-full-review
