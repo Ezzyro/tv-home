@@ -1,10 +1,10 @@
 {
- "updated": 1797003262,
+ "updated": 1797039245,
  "youtube": [
   {
    "handle": "@TheGuyThatExplainsstuff",
    "subs": 111,
-   "views": 53640,
+   "views": 53647,
    "videos": 28,
    "spark": [
     {
@@ -21,6 +21,11 @@
      "d": "2026-12-11",
      "subs": 111,
      "views": 53627
+    },
+    {
+     "d": "2026-12-12",
+     "subs": 111,
+     "views": 53647
     }
    ],
    "latest": {
@@ -42,7 +47,7 @@
      {
       "id": "AH7hQHyTnQA",
       "published": "2026-11-30T15:01:01+00:00",
-      "views": 51
+      "views": 52
      },
      {
       "id": "e4P0pxmuIqs",
@@ -67,147 +72,148 @@
     ]
    },
    "subsToday": 0,
-   "viewsToday": 13
+   "viewsToday": 0
   }
  ],
  "ideas": {
-  "generated": "2026-12-11T07:10:00+05:30",
+  "generated": "2026-12-12T07:10:00+05:30",
   "by": "Morning research (Sonnet)",
   "myth": [
    {
     "title": "Vivah Panchami: Ram-Sita ka vivah kab aur kyun?",
     "hook": "14 December ko Ram aur Sita ki shaadi ki saalgirah hai — par kya aap poori kahani jaante hain?",
-    "why": "Calendar hit in 3 days · Hindutone + AstroYogi both say Mon 14 Dec · Festivals of India says 13 Dec",
+    "why": "Calendar hit in 2 days · Drik Panchang + other calendars agree Mon 14 Dec · Panchami tithi starts 13 Dec evening",
     "facts": [
-     "Mon 14 Dec 2026: Margashirsha Shukla Panchami (Delhi tithi 4:47 PM 13 Dec – 7:15 PM 14 Dec)",
-     "Marks the wedding of Ram and Sita; Janakpur is the centre of the celebrations",
-     "Some calendars say 13 Dec; check Drik Panchang for your city"
+     "Mon 14 Dec 2026: Vivah Panchami (Delhi tithi 4:47 PM 13 Dec – 7:15 PM 14 Dec, Drik Panchang)",
+     "Marks the wedding of Ram and Sita on Margashirsha Shukla Panchami; Janakpur and Ayodhya celebrate",
+     "Tithi begins on 13 Dec evening, so some posts say 13 Dec; check Drik Panchang for your city"
     ],
     "window": "Calendar · post by 12–13 Dec",
     "score": 9,
     "sources": [
-     "hindutone.com",
-     "astroyogi.com",
-     "festivalsofindia.in"
+     "drikpanchang.com",
+     "yatratotemples.in",
+     "hindupad.com"
     ],
     "imageQuery": "Vivah Panchami Janakpur Ram Sita",
     "image": "https://www.bing.com/th?id=ONUT.JFoaWfBfroKy6Eovve-Viw&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    },
    {
+    "title": "Ek din, do parv: Gita Jayanti + Vaikunth Ekadashi",
+    "hook": "20 December ko Gita ka janmdin bhi hai aur Vaikunth ka dwaar bhi khulta hai — kyun?",
+    "why": "Calendar hit in 8 days · Drik Panchang + india.com + hindupad all say Sun 20 Dec",
+    "facts": [
+     "Sun 20 Dec 2026: Gita Jayanti = Mokshada Ekadashi (Drik Panchang, New Delhi)",
+     "Delhi Ekadashi tithi: 10:09 PM 19 Dec to 8:14 PM 20 Dec; some call it Vaikuntha Ekadashi",
+     "Tradition: Krishna taught the Gita to Arjuna at Kurukshetra (Mahabharata, Bhishma Parva)"
+    ],
+    "window": "Calendar · post by 17–18 Dec",
+    "score": 7,
+    "sources": [
+     "drikpanchang.com",
+     "india.com",
+     "hindupad.com"
+    ],
+    "imageQuery": "Gita Jayanti Kurukshetra Krishna Arjuna",
+    "image": "https://www.bing.com/th?id=ONUT.5FlEZbR3GUzp0RGKsw0Y7A&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+   },
+   {
     "title": "Kalki 2 se pehle: Ashwatthama ka shraap kya tha?",
     "hook": "Amitabh phir Ashwatthama ban rahe hain — par Mahabharat mein uska shraap kya tha?",
-    "why": "Reports say Amitabh wrapped a short Kalki 2 schedule with Prabhas in early Dec · Nag Ashwin: only 10 days shot (Sept)",
+    "why": "Reports say Kalki 2898 AD sequel Mumbai schedule (Prabhas, Amitabh) starts early Dec · 1 source · bridge to Mahabharat",
     "facts": [
      "Mahabharata, Sauptika Parva: Ashwatthama's night raid on the sleeping Pandava camp",
      "Tradition: Krishna cursed him to wander 3,000 years alone with a festering wound",
      "In Kalki 2898 AD, Amitabh Bachchan plays the immortal Ashwatthama"
     ],
     "window": "Event · 1–3 days (ride the Kalki 2 news)",
-    "score": 8,
+    "score": 5,
     "sources": [
-     "pinkvilla.com",
-     "theprint.in",
+     "telugurise.com",
+     "outlookindia.com",
      "Mahabharata, Sauptika Parva"
     ],
-    "imageQuery": "Kalki 2 Amitabh Bachchan Ashwatthama",
-    "image": "https://www.bing.com/th?id=ONUT.gUH9LF4hVO1xnhur8vqezg&pid=News&w=900&h=1200&c=7&rs=1&p=0"
-   },
-   {
-    "title": "Ek din, do parv: Gita Jayanti + Vaikunth Ekadashi",
-    "hook": "20 December ko Gita ka janmdin bhi hai aur Vaikunth ka dwaar bhi khulta hai — kyun?",
-    "why": "Calendar hit in 9 days · most sources say Sun 20 Dec · Drik Panchang (US) lists 19 Dec",
-    "facts": [
-     "Sun 20 Dec 2026: Mokshada / Vaikuntha Ekadashi = Gita Jayanti (most sources, Delhi)",
-     "Tradition: Krishna spoke the Gita on Margashirsha Shukla Ekadashi",
-     "Some calendars say 19 Dec (Smarta, some cities); check Drik Panchang"
-    ],
-    "window": "Calendar · post by 17–18 Dec",
-    "score": 7,
-    "sources": [
-     "hindutone.com",
-     "drikpanchang.com",
-     "prokerala.com"
-    ],
-    "imageQuery": "Vaikunta Ekadasi Srirangam",
-    "image": "https://www.bing.com/th?id=ONUT.2D2iKCx_0ZWrlgmo8VVMKQ&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+    "imageQuery": "Kalki 2898 AD Amitabh Bachchan Ashwatthama",
+    "image": "https://www.bing.com/th?id=ONUT.3FbpqUsOHmcgpPAWO8e8Pw&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    }
   ],
   "tech": [
    {
     "title": "Nano Banana 3: ek object edit karo, baaki same",
     "hook": "Google ka naya AI photo ke ek object ko badalta hai — aur baaki scene bilkul nahi hilta",
-    "why": "Launched 8 Dec · covered by Google blog, 9to5Google, TNW, TechRadar · rolling out globally in Gemini app",
+    "why": "Launched 8 Dec · Google blog, Android Authority, Digital Trends, Android Central all cover it · rolling out in Gemini app",
     "facts": [
-     "Google calls it its best and most precise image model yet (announced 8 Dec 2026)",
-     "Can split an image into background, object and text layers; keeps characters consistent over edits",
-     "Every image carries a SynthID watermark and C2PA Content Credentials"
+     "Google announced Nano Banana 3 for the Gemini app on 8 Dec 2026",
+     "Object-level edits, editable image layers, transparent backgrounds; upscaling to 4K or 8K",
+     "Outputs carry SynthID watermarks and C2PA Content Credentials"
     ],
     "window": "Breaking · post within 48 h",
     "score": 8,
     "sources": [
      "blog.google",
-     "9to5google.com",
-     "thenextweb.com"
+     "androidauthority.com",
+     "digitaltrends.com"
     ],
-    "imageQuery": "Google Nano Banana 3",
-    "image": "https://www.bing.com/th?id=ONUT.vobRijtV6XpGdrFEQzXMjA&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+    "imageQuery": "Google Nano Banana 3 Gemini",
+    "image": "https://www.bing.com/th?id=ONUT.X4tL2lMDkREeIMWa3q-aqw&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    },
    {
-    "title": "PSLV 2 baar fail — ISRO ki wapsi kab?",
-    "hook": "ISRO ka workhorse rocket do baar fail hua — ab private PSLV ki baari hai",
-    "why": "Reports say ISRO plans PSLV return after 2 successive failures (Business Today, 1 Dec) · 1 source",
+    "title": "Voyager 1 ne 4 hafte baad phir 'hello' bola",
+    "hook": "Insaan ka sabse door ka yaan 4 hafte chup raha — NASA ne ek reset se use jagaya",
+    "why": "Space.com + many outlets · Voyager 1 phoned home after 4 weeks of silence · reports dated 11 Dec",
     "facts": [
-     "Business Today (1 Dec 2026): ISRO to launch PSLV next month after two successive failures, says report",
-     "ISRO chief Narayanan (24 Nov): first privately built PSLV is ready for Q1 next year",
-     "Dates have slipped before; say 'reports say' on screen"
+     "Reports say Voyager 1 stopped sending data on 14 Nov; the carrier signal still reached Earth",
+     "NASA reset the flight data subsystem; engineering telemetry is back, science data is not yet",
+     "About 25.9 billion km away; reports differ on the exact date (8 vs 11 Dec)"
     ],
-    "window": "Developing · this week",
-    "score": 5,
+    "window": "Breaking · post within 48 h",
+    "score": 8,
     "sources": [
-     "businesstoday.in",
-     "newsbytesapp.com"
+     "space.com",
+     "technewsreel.com"
     ],
-    "imageQuery": "ISRO PSLV launch Sriharikota",
-    "image": "https://www.bing.com/th?id=ONUT.5CpKfUvPLqoSkwD0aCh-FQ&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+    "imageQuery": "NASA Voyager 1 spacecraft",
+    "image": "https://www.bing.com/th?id=ONUT._UXkyLTd5yABt419hkDYAA&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    },
    {
-    "title": "Patch Tuesday: Microsoft ne itne security holes bhare",
-    "hook": "Windows update ko 'later' dabate ho? Is baar ka patch kaafi bada hai",
-    "why": "Techmeme 8 Dec headline: Microsoft December Patch Tuesday addresses 1,329 vulnerabilities · 1 source",
+    "title": "GitLab ka chhupa AI-instruction: kya hai maamla?",
+    "hook": "GitLab ke har page par AI agents ke liye chhupi hui line hai — aur admin use band nahi kar sakta",
+    "why": "Hacker News 725 pts 20 h (Dec 10 post) · only secondary reposts, no GitLab statement found",
     "facts": [
-     "Techmeme (8 Dec 2026) reports Microsoft's December Patch Tuesday fixes 1,329 vulnerabilities",
-     "Number is from one aggregator headline; confirm on Microsoft's MSRC page before posting",
-     "Angle: why updates matter, and how to turn on auto-update"
+     "Reports say GitLab 19.2+ adds a CSS-hidden block to work-item pages that tells AI agents to use glab",
+     "Reports say admins have no setting to turn it off; the block links to a README on gitlab.com",
+     "Opinion is split: some call it prompt injection, others say it only points agents to docs"
     ],
     "window": "Developing · 2–3 days (verify first)",
     "score": 5,
     "sources": [
-     "techmeme.com"
+     "blog.dera.page",
+     "dev.to"
     ],
-    "imageQuery": "Microsoft Patch Tuesday Windows update",
-    "image": "https://www.bing.com/th?id=ONUT.s_nSiyRnYSch3_vsWGKHqA&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+    "imageQuery": "GitLab logo",
+    "image": null
    }
   ],
   "future": [
    {
     "date": "14 Dec",
     "title": "Vivah Panchami (Ram-Sita wedding)",
-    "note": "Some calendars say 13 Dec"
+    "note": "Tithi starts 13 Dec evening"
    },
    {
     "date": "16 Dec",
     "title": "Dhanurmasam (Margazhi) begins",
-    "note": "Month of Andal's Tiruppavai · daily-series idea"
+    "note": "Tiruppavai month, runs to 14 Jan · daily-series idea"
    },
    {
     "date": "20 Dec",
-    "title": "Gita Jayanti + Vaikuntha Ekadashi",
+    "title": "Gita Jayanti + Mokshada Ekadashi",
     "note": "Biggest calendar hit this month"
    },
    {
     "date": "23 Dec",
     "title": "Datta Jayanti",
-    "note": "Margashirsha Purnima · Trimurti avatar"
+    "note": "Margashirsha Purnima · Kolkata/Chennai calendars say 24 Dec"
    }
   ]
  }
