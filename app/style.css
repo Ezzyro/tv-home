@@ -12,7 +12,7 @@ body { font-family: "SamsungOneUI", "Samsung Sans", "SF Pro Display", "Helvetica
 
 /* ---------- Living wallpaper ---------- */
 #sky { position: absolute; inset: 0; transition: transform 1.1s var(--out), opacity 1.8s var(--out); will-change: transform; }
-#kb { position: absolute; inset: 0; transform-origin: 50% 32%; animation: kb 70s ease-in-out infinite alternate; will-change: transform; }
+#kb, #kb2 { position: absolute; inset: 0; transform-origin: 50% 32%; animation: kb 70s ease-in-out infinite alternate; will-change: transform; }
 @keyframes kb { from { transform: scale3d(1.07,1.07,1) translate3d(0,0,0); } to { transform: scale3d(1.13,1.13,1) translate3d(-10px,8px,0); } }
 #wall { position: absolute; inset: 0; background: #0d0a07 url(wallpaper.jpg) center / cover no-repeat; }
 .lyr { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; pointer-events: none; }
@@ -104,9 +104,15 @@ body { font-family: "SamsungOneUI", "Samsung Sans", "SF Pro Display", "Helvetica
 .amb #pool { opacity: 0; }
 #hello { position: absolute; left: 180px; top: 262px; }
 #date { font-size: 19px; letter-spacing: .22em; text-transform: uppercase; color: rgba(242,240,238,.62); }
-.clk { display: flex; align-items: baseline; margin-top: 6px; }
-#clock { font-family: var(--serif); font-size: 210px; font-weight: 200; line-height: 1.02; letter-spacing: -6px; color: #fbf6ee; }
-#ampm { font-size: 30px; letter-spacing: .14em; color: var(--acc); margin-left: 22px; }
+/* v12: clock behind Krishna (idea: couch-tv's clock behind the skyline). #clkLayer sits above #shade/#pool,
+   #front (the chakra arm cut-out, front.png, made by scripts/make-front.py) above it, moving exactly like #sky. */
+#clkSpace { height: 214px; margin-top: 6px; }
+#clkLayer { position: absolute; left: 180px; top: 291px; pointer-events: none; transition: opacity .7s var(--out), transform .8s var(--out); }
+#front { position: absolute; inset: 0; pointer-events: none; transition: transform 1.1s var(--out), opacity 1.8s var(--out); will-change: transform; }
+#fg { position: absolute; left: 543px; top: 400.5px; width: 176.25px; height: 172.5px; }
+.clk { display: flex; align-items: baseline; }
+#clock { font-family: var(--serif); font-size: 280px; font-weight: 200; line-height: 1.02; letter-spacing: -8px; color: #fbf6ee; }
+#ampm { font-size: 19px; letter-spacing: .22em; color: var(--acc); margin-left: 18px; }
 #greet { font-family: var(--serif); font-size: 46px; font-weight: 300; line-height: 1.1; margin-top: 10px; color: rgba(244,240,234,.9); }
 /* rolling digits */
 .roll { font-variant-numeric: tabular-nums; white-space: nowrap; }
@@ -214,7 +220,7 @@ ul.sv li i { display: block; font-style: normal; font-size: 16px; letter-spacing
 #hello, #weather, #info, .card, .nv { transition: opacity .7s var(--out), transform .8s var(--out); }
 .card { transition: opacity .7s var(--out), transform .8s var(--out); }
 .pre { opacity: 0 !important; transform: translate3d(0,16px,0) !important; transition: none !important; }
-.booting #sky { opacity: 0; transform: scale3d(1.04,1.04,1); transition: none; }
+.booting #sky, .booting #front { opacity: 0; transform: scale3d(1.04,1.04,1); transition: none; }
 
 /* ---------- Ambient "Frame" mode ---------- */
 #ambient { position: absolute; left: 180px; bottom: 110px; width: 1200px; opacity: 0; pointer-events: none; transition: opacity 1s var(--out); }
@@ -229,7 +235,7 @@ ul.sv li i { display: block; font-style: normal; font-size: 16px; letter-spacing
 .amb #ambient .a { opacity: 1; transform: none; }
 .amb #ambient .a2 { transition-delay: .12s; } .amb #ambient .a3 { transition-delay: .28s; }
 .amb #ambient .a4 { transition-delay: .4s; } .amb #ambient .a5 { transition-delay: .5s; }
-.amb #ui { opacity: 0; }
+.amb #ui, .amb #clkLayer, .amb #front, .brf #clkLayer, .brf #front { opacity: 0; }
 .amb #shade { opacity: 0; }
 .amb #ambShade { opacity: 1; }
 
@@ -274,7 +280,7 @@ ul.sv li i { display: block; font-style: normal; font-size: 16px; letter-spacing
 
 /* ---------- Lite mode (auto when the TV measures < 40 fps) ---------- */
 .lite #ripple, .lite #embers, .lite #shoot, .lite .st:nth-child(2n), .lite .drop:nth-child(2n) { display: none; }
-.lite #kb { animation-duration: 120s; }
+.lite #kb, .lite #kb2 { animation-duration: 120s; }
 
 /* ---------- Opus lists ---------- */
 .card.ls .k b { font-weight: 500; }

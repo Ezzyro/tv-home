@@ -132,7 +132,8 @@
   var greetNow = "", dayNow = "";
   function tick() {
     var d = new Date(), H = d.getHours(), h = H % 12 || 12, mm = pad(d.getMinutes());
-    roll($("clock"), h + ":" + mm); $("ampm").textContent = H < 12 ? "AM" : "PM";
+    roll($("clock"), Q.clock || (h + ":" + mm));   // ?clock=12:58 previews the widest time
+    $("ampm").textContent = H < 12 ? "AM" : "PM";
     roll($("aClock"), h + ":" + mm);
     var g = H < 5 ? "Good night" : H < 12 ? "Good morning" : H < 17 ? "Good afternoon" : "Good evening";
     if (g !== greetNow) { $("greet").textContent = g + ", " + (CONFIG.name || ""); greetNow = g; }
@@ -385,7 +386,7 @@
     var st = upStats(lt);
     return '<div class="in"><div class="k">Latest upload · ' + esc(ago(lt.published)) + "</div><h2>" + esc(lt.title) +
       '</h2></div><div class="lbl"><div class="vv"><b class="views">' + fmt(lt.views) + "</b> views</div>" +
-      (st ? '<div class="vs">' + st.line + '</div><div class="bars">' + st.bars + "</div>" : '<div class="when">OK opens YouTube</div>') + "</div>";
+      (st ? '<div class="vs">' + st.line + '</div><div class="bars">' + st.bars + "</div>" : '<div class="when">OK plays it on YouTube</div>') + "</div>";
   }
   function growBars(card, on) {
     var b = card.querySelectorAll(".bars i");
@@ -581,7 +582,7 @@
     $("shloka").innerHTML = shlokaHtml();
     $("aClock").className = "roll a a1"; $("aDate").className = "a a2";
     amb = true; stage.classList.add("amb");
-    $("sky").style.transform = "translate3d(0,0,0)";
+    skyT("translate3d(0,0,0)");
   }
   // ---- Morning Brief: one calm screen on the first open of the day (and on key 9) ----
   var briefOn = false, briefT;
@@ -654,15 +655,52 @@
     }
     $("cards").style.transform = "translate3d(" + (row === 1 ? -col * 500 : 0) + "px,0,0)";
     // parallax: the wallpaper drifts a little against the cards
-    if (!amb) $("sky").style.transform = row === 1 ? "translate3d(" + (-col * 10 - 6) + "px,-4px,0)" : "translate3d(" + ((col - 3) * -3) + "px,0,0)";
+    if (!amb) skyT(row === 1 ? "translate3d(" + (-col * 10 - 6) + "px,-4px,0)" : "translate3d(" + ((col - 3) * -3) + "px,0,0)");
     if (!quiet) tickSound();
   }
+  // the wallpaper and Krishna's cut-out (#front) always move together
+  function skyT(t) { $("sky").style.transform = t; $("front").style.transform = t; }
   function launchApp(a) {
     if (!a || a.home) return;
     if (!a.appId) { toast(esc(a.name) + " isn't installed on the TV yet"); beacon("no appId for " + a.name); return; }
     leftAt = Date.now();
     try { tizen.application.launch(a.appId, null, function (e) { beacon("launch fail " + a.name + " " + e.message); }); }
     catch (e) { beacon("launch (not on TV) " + a.name); }
+  }
+  // OK on Latest upload plays that video, not just the YouTube home (idea: couch-tv's deep links).
+  // 1) DIAL, the cast call phones use (the TV may refuse it from an app: it wants Origin youtube.com),
+  // 2) Samsung's app control with a PAYLOAD, the way its Universal Guide opens a title, 3) plain launch.
+  function playLatest() {
+    var yt = apps.filter(function (a) { return a.name === "YouTube"; })[0], lt = yt0() && yt0().latest;
+    if (!lt || !lt.id || !yt || !yt.appId) return launchApp(yt);
+    leftAt = Date.now();
+    var body = "v=" + lt.id;
+    dialYT(body, function (ok, how) {
+      beacon("latest dial " + how);
+      if (ok) return;
+      try {
+        var data = [new tizen.ApplicationControlData("PAYLOAD", [JSON.stringify({ values: body })])];
+        var ctl = new tizen.ApplicationControl("http://samsung.com/appcontrol/operation/eden_resume", null, null, null, data);
+        tizen.application.launchAppControl(ctl, yt.appId,
+          function () { beacon("latest appcontrol ok " + lt.id); },
+          function (e) { beacon("latest appcontrol fail " + (e && e.message)); launchApp(yt); });
+      } catch (e) { beacon("latest appcontrol err " + e); launchApp(yt); }
+    });
+  }
+  function dialYT(body, done) {
+    var hosts = ["127.0.0.1"];
+    try { var ip = webapis.network.getIp(); if (ip) hosts.push(ip); } catch (e) {}
+    (function next(i, why) {
+      if (i >= hosts.length) return done(false, why || "no host");
+      var x = new XMLHttpRequest();
+      try { x.open("POST", "http://" + hosts[i] + ":8080/ws/apps/YouTube"); } catch (e) { return next(i + 1, "open " + e); }
+      x.timeout = 2500;
+      x.setRequestHeader("Content-Type", "text/plain; charset=utf-8");
+      x.onload = function () { if (x.status === 200 || x.status === 201) done(true, hosts[i] + " " + x.status); else next(i + 1, hosts[i] + " " + x.status); };
+      x.onerror = function () { next(i + 1, hosts[i] + " error"); };
+      x.ontimeout = function () { next(i + 1, hosts[i] + " timeout"); };
+      x.send(body);
+    })(0);
   }
   function cardKey(c) { return /idea/.test(c.className) ? (/tech/.test(c.className) ? "tech" : "myth") : null; }
   function shortOk() {
@@ -672,7 +710,7 @@
     var c = $("cards").children[col]; if (!c) return;
     if (/ ls/.test(c.className)) return showDetail("lists");
     if (cardKey(c)) showDetail(cardKey(c));
-    else if (/ up/.test(c.className)) launchApp(apps.filter(function (a) { return a.name === "YouTube"; })[0]);
+    else if (/ up/.test(c.className)) playLatest();
   }
   function longOk() {
     if (open === "lists") return lsClear();
@@ -757,7 +795,13 @@
   // ---- Opening: sky fades up, the rule draws, then nav, greeting, weather, stats, cards ----
   enter([$("rule")], 250);
   enter($("nav").children, 380, 45);
-  enter([$("hello")], 560); enter([$("weather")], 720); enter([$("info")], 840);
+  // the big clock lives in #clkLayer (behind Krishna's arm); #clkSpace keeps its room in #hello
+  function placeClk() {
+    $("clkSpace").style.height = $("clkLayer").offsetHeight + "px";
+    $("clkLayer").style.top = ($("hello").offsetTop + $("clkSpace").offsetTop) + "px";
+  }
+  placeClk(); setTimeout(placeClk, 1500); setTimeout(placeClk, 6000);
+  enter([$("hello")], 560); enter([$("clkLayer")], 560); enter([$("weather")], 720); enter([$("info")], 840);
   requestAnimationFrame(function () { requestAnimationFrame(function () { stage.classList.remove("booting"); }); });
   try { var cached = localStorage.getItem("dash"); if (cached && !Q.data) { data = JSON.parse(cached); renderCards(); renderInfo(); } } catch (e) {}
   if (LS) { try { var lc = localStorage.getItem("lists"); if (lc && !LS.demo) gotLists(JSON.parse(lc), true); } catch (e) {}
@@ -767,6 +811,7 @@
   setTimeout(function () { location.reload(); }, 4 * 60 * 60 * 1000);
   paintFocus(true); wake();
   if (Q.amb) setTimeout(enterAmbient, 1500);
+  if (Q.nofg) $("front").style.visibility = "hidden";   // preview: compare without the cut-out
   else setTimeout(maybeBrief, 1400);
   // preview helper: ?keys=40,39,13 presses remote keys after the entrance
   if (Q.keys) Q.keys.split(",").forEach(function (c, i) {
