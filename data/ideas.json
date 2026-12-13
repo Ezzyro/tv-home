@@ -1,98 +1,98 @@
 {
-  "generated": "2026-12-12T07:10:00+05:30",
+  "generated": "2026-12-13T07:10:00+05:30",
   "by": "Morning research (Sonnet)",
   "myth": [
     {
       "title": "Vivah Panchami: Ram-Sita ka vivah kab aur kyun?",
-      "hook": "14 December ko Ram aur Sita ki shaadi ki saalgirah hai — par kya aap poori kahani jaante hain?",
-      "why": "Calendar hit in 2 days · Drik Panchang + other calendars agree Mon 14 Dec · Panchami tithi starts 13 Dec evening",
+      "hook": "Kal Ram aur Sita ki shaadi ki saalgirah hai — par kya aap poori kahani jaante hain?",
+      "why": "Calendar hit tomorrow · most panchangs say Mon 14 Dec · Panchami tithi begins today 4:47 PM (Delhi)",
       "facts": [
-        "Mon 14 Dec 2026: Vivah Panchami (Delhi tithi 4:47 PM 13 Dec – 7:15 PM 14 Dec, Drik Panchang)",
+        "Mon 14 Dec 2026: Vivah Panchami; Delhi tithi 4:47 PM 13 Dec to 7:15 PM 14 Dec",
         "Marks the wedding of Ram and Sita on Margashirsha Shukla Panchami; Janakpur and Ayodhya celebrate",
-        "Tithi begins on 13 Dec evening, so some posts say 13 Dec; check Drik Panchang for your city"
+        "One calendar lists 13 Dec; check Drik Panchang for your city"
       ],
-      "window": "Calendar · post by 12–13 Dec",
+      "window": "Calendar · post today 13 Dec",
       "score": 9,
-      "sources": ["drikpanchang.com", "yatratotemples.in", "hindupad.com"],
+      "sources": ["hindutone.com", "panchangbodh.com", "haindavam.org"],
       "imageQuery": "Vivah Panchami Janakpur Ram Sita"
     },
     {
       "title": "Ek din, do parv: Gita Jayanti + Vaikunth Ekadashi",
-      "hook": "20 December ko Gita ka janmdin bhi hai aur Vaikunth ka dwaar bhi khulta hai — kyun?",
-      "why": "Calendar hit in 8 days · Drik Panchang + india.com + hindupad all say Sun 20 Dec",
+      "hook": "Gita ka janmdin aur Vaikunth ka dwaar ek hi din — kyun? Aur date 19 hai ya 20?",
+      "why": "Calendar hit in 7 days · most sources say Sun 20 Dec · Drik Gita Jayanti page says Sat 19 Dec",
       "facts": [
-        "Sun 20 Dec 2026: Gita Jayanti = Mokshada Ekadashi (Drik Panchang, New Delhi)",
-        "Delhi Ekadashi tithi: 10:09 PM 19 Dec to 8:14 PM 20 Dec; some call it Vaikuntha Ekadashi",
+        "Most calendars: Gita Jayanti = Mokshada (Vaikuntha) Ekadashi on Sun 20 Dec 2026",
+        "Some calendars say 19 Dec (Drik Panchang Gita Jayanti page); check Drik Panchang for your city",
         "Tradition: Krishna taught the Gita to Arjuna at Kurukshetra (Mahabharata, Bhishma Parva)"
       ],
       "window": "Calendar · post by 17–18 Dec",
       "score": 7,
-      "sources": ["drikpanchang.com", "india.com", "hindupad.com"],
+      "sources": ["drikpanchang.com", "hindutone.com", "hindupad.com"],
       "imageQuery": "Gita Jayanti Kurukshetra Krishna Arjuna"
     },
     {
-      "title": "Kalki 2 se pehle: Ashwatthama ka shraap kya tha?",
-      "hook": "Amitabh phir Ashwatthama ban rahe hain — par Mahabharat mein uska shraap kya tha?",
-      "why": "Reports say Kalki 2898 AD sequel Mumbai schedule (Prabhas, Amitabh) starts early Dec · 1 source · bridge to Mahabharat",
+      "title": "Shani Dev: Surya ke bete ko pita ne kyun thukraya?",
+      "hook": "Surya ne apne hi putra Shani ko pehchanne se mana kar diya — Chhaya ki kahani kya hai?",
+      "why": "\"शनि देव\" 11 h in X India trends · 1 signal · bridge to a Puranic story",
       "facts": [
-        "Mahabharata, Sauptika Parva: Ashwatthama's night raid on the sleeping Pandava camp",
-        "Tradition: Krishna cursed him to wander 3,000 years alone with a festering wound",
-        "In Kalki 2898 AD, Amitabh Bachchan plays the immortal Ashwatthama"
+        "Tradition: Shani is the son of Surya and Chhaya, the shadow Sanjna left in her place",
+        "Story: Surya doubted the dark-complexioned child was his and rejected him",
+        "Brahma Purana names Savarni Manu and Shani as Chhaya's sons; Puranas differ on details"
       ],
-      "window": "Event · 1–3 days (ride the Kalki 2 news)",
-      "score": 5,
-      "sources": ["telugurise.com", "outlookindia.com", "Mahabharata, Sauptika Parva"],
-      "imageQuery": "Kalki 2898 AD Amitabh Bachchan Ashwatthama"
+      "window": "Event · 1–2 days (ride the trend)",
+      "score": 6,
+      "sources": ["wisdomlib.org", "hindutone.com", "wikipedia.org"],
+      "imageQuery": "Shani Dev temple"
     }
   ],
   "tech": [
     {
-      "title": "Nano Banana 3: ek object edit karo, baaki same",
-      "hook": "Google ka naya AI photo ke ek object ko badalta hai — aur baaki scene bilkul nahi hilta",
-      "why": "Launched 8 Dec · Google blog, Android Authority, Digital Trends, Android Central all cover it · rolling out in Gemini app",
+      "title": "Geminid meteor shower: 13–14 Dec ko aasmaan mein aatishbaazi",
+      "hook": "Aaj raat saal ka sabse accha meteor shower peak par hai — India se kab aur kaise dekhein?",
+      "why": "Space.com 2 stories (1 h, 5 h old) · Time Out India, Business Today also cover · peak night 13–14 Dec",
       "facts": [
-        "Google announced Nano Banana 3 for the Gemini app on 8 Dec 2026",
-        "Object-level edits, editable image layers, transparent backgrounds; upscaling to 4K or 8K",
-        "Outputs carry SynthID watermarks and C2PA Content Credentials"
+        "Space.com says the Geminids peak 13–14 Dec 2026 with up to 150 meteors per hour",
+        "NASA figures are lower: 40–50 per hour under dark skies; India times vary by source",
+        "Radiant is low in the evening in India, so pre-dawn hours give more meteors"
       ],
-      "window": "Breaking · post within 48 h",
+      "window": "Event · post today 13 Dec",
       "score": 8,
-      "sources": ["blog.google", "androidauthority.com", "digitaltrends.com"],
-      "imageQuery": "Google Nano Banana 3 Gemini"
+      "sources": ["space.com", "earthsky.org", "timeout.com"],
+      "imageQuery": "Geminid meteor shower"
     },
     {
-      "title": "Voyager 1 ne 4 hafte baad phir 'hello' bola",
-      "hook": "Insaan ka sabse door ka yaan 4 hafte chup raha — NASA ne ek reset se use jagaya",
-      "why": "Space.com + many outlets · Voyager 1 phoned home after 4 weeks of silence · reports dated 11 Dec",
+      "title": "GPT-6.3 Astra: HN par 1594 points, par kya sach hai?",
+      "hook": "OpenAI ka naya Astra Hacker News par chhaya hua hai — par abhi poori confirmation baaki hai",
+      "why": "HN 1594 pts 21 h (link on openai.com) · \"Astra\" 24 h in X India · no outlet confirms 6.3 yet",
       "facts": [
-        "Reports say Voyager 1 stopped sending data on 14 Nov; the carrier signal still reached Earth",
-        "NASA reset the flight data subsystem; engineering telemetry is back, science data is not yet",
-        "About 25.9 billion km away; reports differ on the exact date (8 vs 11 Dec)"
+        "HN post \"GPT-6.3 Astra\" links to an openai.com page; reports say it may have launched",
+        "Search found only a TestingCatalog rumor of 6.3 (Codex page entries); no outlet confirmation",
+        "Confirmed: OpenAI launched GPT-6 Astra on 3 Sep 2026 (Axios, InfoWorld)"
       ],
-      "window": "Breaking · post within 48 h",
-      "score": 8,
-      "sources": ["space.com", "technewsreel.com"],
-      "imageQuery": "NASA Voyager 1 spacecraft"
+      "window": "Breaking · post within 24 h (verify first)",
+      "score": 6,
+      "sources": ["news.ycombinator.com", "testingcatalog.com", "axios.com"],
+      "imageQuery": "OpenAI GPT-6 Astra"
     },
     {
-      "title": "GitLab ka chhupa AI-instruction: kya hai maamla?",
-      "hook": "GitLab ke har page par AI agents ke liye chhupi hui line hai — aur admin use band nahi kar sakta",
-      "why": "Hacker News 725 pts 20 h (Dec 10 post) · only secondary reposts, no GitLab statement found",
+      "title": "Roman Telescope ki pehli tasveerein: 1.3 billion pixel",
+      "hook": "NASA ke naye telescope ne ek hi photo mein lakhon sitare kaid kar liye — pehli tasveerein dekhiye",
+      "why": "ScienceDaily 2 stories (2–3 h old) · PopSci, NPR, TechSpot cover 7 Dec first images · 1 week old",
       "facts": [
-        "Reports say GitLab 19.2+ adds a CSS-hidden block to work-item pages that tells AI agents to use glab",
-        "Reports say admins have no setting to turn it off; the block links to a README on gitlab.com",
-        "Opinion is split: some call it prompt injection, others say it only points agents to docs"
+        "NASA released Roman Space Telescope's first science images on 7 Dec 2026",
+        "Reports say Carina Nebula mosaic is about 1.3 billion pixels with 2.5 million stars",
+        "Reports say Milky Way core mosaic exceeds 10 billion pixels and 300 million stars"
       ],
-      "window": "Developing · 2–3 days (verify first)",
-      "score": 5,
-      "sources": ["blog.dera.page", "dev.to"],
-      "imageQuery": "GitLab logo"
+      "window": "Developing · 2–3 days",
+      "score": 6,
+      "sources": ["popsci.com", "techspot.com", "sciencedaily.com"],
+      "imageQuery": "NASA Roman Space Telescope first images"
     }
   ],
   "future": [
     { "date": "14 Dec", "title": "Vivah Panchami (Ram-Sita wedding)", "note": "Tithi starts 13 Dec evening" },
-    { "date": "16 Dec", "title": "Dhanurmasam (Margazhi) begins", "note": "Tiruppavai month, runs to 14 Jan · daily-series idea" },
-    { "date": "20 Dec", "title": "Gita Jayanti + Mokshada Ekadashi", "note": "Biggest calendar hit this month" },
-    { "date": "23 Dec", "title": "Datta Jayanti", "note": "Margashirsha Purnima · Kolkata/Chennai calendars say 24 Dec" }
+    { "date": "16 Dec", "title": "Dhanu Sankranti / Dhanurmasam begins", "note": "Margazhi month, runs to mid-Jan · daily-series idea" },
+    { "date": "20 Dec", "title": "Gita Jayanti + Mokshada Ekadashi", "note": "Drik's Gita Jayanti page says 19 Dec" },
+    { "date": "23 Dec", "title": "Datta Jayanti", "note": "Margashirsha Purnima" }
   ]
 }
