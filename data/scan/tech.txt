@@ -1,103 +1,103 @@
 ### Hacker News front page (points · comments · age)
- 1594 pts  877 c  21h  GPT-6.3 Astra
-      https://openai.com/index/introducing-gpt-6-3-astra/  https://news.ycombinator.com/item?id=50857431
-  498 pts  224 c  18h  Portable Markdown – A PDF Alternative
-      https://portablemarkdown.com  https://news.ycombinator.com/item?id=50859578
-  487 pts  149 c  26h  A Statement from Cryptography Researchers
-      https://cryptography-letter.ai  https://news.ycombinator.com/item?id=50852427
-  422 pts   96 c  14h  How Diplomats See the World
+  805 pts  194 c  37h  How Diplomats See the World
       https://asteriskmag.com/issues/15/how-diplomats-see-the-world  https://news.ycombinator.com/item?id=50861500
-  417 pts   77 c  21h  Jank is being renamed to ClojureNative
-      https://jank-lang.org/blog/2026-12-11-clojurenative/  https://news.ycombinator.com/item?id=50857365
-  410 pts  121 c   9h  Search smuggling: AI rigs its research to prove its point
-      https://www.danshapiro.com/blog/2026/12/search-smuggling/  https://news.ycombinator.com/item?id=50863065
-  404 pts  111 c  18h  Detecting unreported random number generation in scientific papers
-      https://moreisdifferent.blog/p/detecting-random-number-generator  https://news.ycombinator.com/item?id=50859662
-  353 pts   89 c  16h  Cosmopolitan v5.0
-      https://github.com/jart/cosmopolitan/releases/tag/5.0.0  https://news.ycombinator.com/item?id=50860580
-  326 pts   81 c   2d  Show HN: I built a retro game console for my kids
-      https://simedw.com/2026/12/10/skiva-retro-console/  https://news.ycombinator.com/item?id=50838363
-  283 pts  122 c  24h  Ask HN: Technical books for learning AI?
-        https://news.ycombinator.com/item?id=50854831
-  268 pts  315 c   6d  My bike was stolen. I tracked it down and got it back
-      https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back  https://news.ycombinator.com/item?id=50788801
-  210 pts   74 c  10h  Notes on the TRACE Act
-      https://neilmacintyre.com/posts/trace-act/  https://news.ycombinator.com/item?id=50862859
-  180 pts   93 c   5h  Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent
-      https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups  https://news.ycombinator.com/item?id=50864336
-  177 pts  166 c   3d  I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet
-      https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html  https://news.ycombinator.com/item?id=50825488
-  158 pts   40 c  16h  What's new in TensorFlow 2.22
-      https://developers.googleblog.com/whats-new-in-tensorflow-222/  https://news.ycombinator.com/item?id=50860741
-   74 pts   60 c   4h  What the Old Internet Was and Why It Was Better
-      https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html  https://news.ycombinator.com/item?id=50864711
-   74 pts   43 c   5h  Show HN: Building a Peer to Peer "Internet"
-      https://github.com/plainprince/pwb  https://news.ycombinator.com/item?id=50864434
-   68 pts   28 c   4h  Majority of proposed data centres in Texas do not have customers
-      https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914  https://news.ycombinator.com/item?id=50864702
-   43 pts    5 c  25h  Phosphor3D (rendering 3D in HTML5 like it's 1996)
-      https://engineersneedart.com/blog/phosphor/phosphor.html  https://news.ycombinator.com/item?id=50853798
-   42 pts   11 c   5h  LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage
-      https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/  https://news.ycombinator.com/item?id=50864368
+  595 pts  271 c  17h  I found re-used images in Alzheimer's papers
+      https://science.caseyhandmer.com/alzheimers/  https://news.ycombinator.com/item?id=50870018
+  581 pts  542 c  20h  The abc conjecture [pdf]
+      https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf  https://news.ycombinator.com/item?id=50867875
+  413 pts  226 c  16h  The extended Riemann hypothesis
+      https://math.mit.edu/~drew/erh/  https://news.ycombinator.com/item?id=50870672
+  370 pts  119 c  18h  Cat Petting Simulator
+      https://pet-the-cat.pages.dev/  https://news.ycombinator.com/item?id=50869171
+  368 pts  113 c  21h  MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more
+      https://www.openwall.com/lists/oss-security/2026/12/12/5  https://news.ycombinator.com/item?id=50867581
+  355 pts   72 c  21h  TableTop-Beamer: Atmospheric projection mapping for tabletop board games
+      https://github.com/McFredward/TableTop-Beamer  https://news.ycombinator.com/item?id=50867196
+  306 pts  627 c  10h  Ask HN: What are you optimistic about?
+        https://news.ycombinator.com/item?id=50872798
+  252 pts  164 c  21h  Critical security update in Home Assistant 2026.12.2
+      https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/  https://news.ycombinator.com/item?id=50867211
+  252 pts   61 c  37h  Acorn Computers co-founder Chris Curry dies aged 80
+      https://www.bbc.co.uk/news/articles/cw62p1pevy79o  https://news.ycombinator.com/item?id=50861722
+  242 pts  130 c   9h  Memory safe C and C++, checked at compile time
+      https://safe-c-project.github.io/  https://news.ycombinator.com/item?id=50873078
+  237 pts  110 c  14h  Installing PWA just became way easier
+      https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/  https://news.ycombinator.com/item?id=50871407
+  177 pts  108 c   1h  As medical bills crush Americans, healthcare CEOs take home $4.3B
+      https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/  https://news.ycombinator.com/item?id=50875995
+  136 pts   20 c  10h  Extracting Smart Home Device Firmware with Electromagnetic Fault Injection
+      https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md  https://news.ycombinator.com/item?id=50872883
+  131 pts   31 c  18h  Debian Linux on 2020 iPad Pro with A12Z SoC
+      https://github.com/Pauli1Go/a12z-linux  https://news.ycombinator.com/item?id=50869295
+  128 pts   70 c   4h  Disappearing White Christmas
+      https://www.adriankrebs.ch/blog/white-christmas/  https://news.ycombinator.com/item?id=50874752
+  124 pts   86 c  10h  RScode: A VSCode Clone in Rust
+      https://github.com/rokartur/rscode  https://news.ycombinator.com/item?id=50872936
+  108 pts   18 c  13h  S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors
+      https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/  https://news.ycombinator.com/item?id=50871717
+   94 pts  219 c  15h  Why JRR Tolkien never goes out of date
+      https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date  https://news.ycombinator.com/item?id=50870982
+   63 pts   37 c   7h  Oxford Handbooks
+      https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk  https://news.ycombinator.com/item?id=50873458
 
 ### News feeds (newest first)
-  1h  [The Verge] Why the SpaceX-Tesla merger fell apart
-      https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart
-  1h  [Space.com] Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14?
-      https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14
-  1h  [Phys.org] This autonomous hovering robot could explore lunar lava tubes
-      https://phys.org/news/2026-12-autonomous-robot-explore-lunar-lava.html
-  1h  [Space.com] On this day in space! Dec. 12, 1967: NASA preps Pioneer 8 spacecraft to launch on a mission to study the sun
-      https://www.space.com/space-exploration/on-this-day-in-space-december-12-2026
-  2h  [The Verge] Teenage Engineering’s KO-Amp is almost a knockout
-      https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review
-  2h  [Inc42 (India)] Marriott Invests ₹50 Cr In OYO Parent PRISM’s IPO
-      https://inc42.com/buzz/marriott-invests-%e2%82%b950-cr-in-oyo-parent-prisms-ipo/
-  2h  [ScienceDaily Tech] A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature
-      https://www.sciencedaily.com/releases/2026/12/261210215141.htm
-  2h  [ScienceDaily] Shark-mounted cameras reveal the secret lives of the world’s largest fish
-      https://www.sciencedaily.com/releases/2026/12/261210215202.htm
-  2h  [ScienceDaily Tech] New plastic uses atomic chaos to block heat without sacrificing strength
-      https://www.sciencedaily.com/releases/2026/12/261209235654.htm
-  2h  [ScienceDaily Tech] NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision
-      https://www.sciencedaily.com/releases/2026/12/261212012815.htm
-  3h  [Phys.org] A remarkable comeback for Michigan's ancient lake sturgeon
-      https://phys.org/news/2026-12-remarkable-comeback-michigan-ancient-lake.html
-  3h  [The Verge] Time to get back into Fortnite
-      https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer
-  3h  [Space.com] Watch an exclusive clip from NOVA's new Vera C. Rubin Telescope special, 'Universe in Motion' (video)
-      https://www.space.com/astronomy/watch-an-exclusive-clip-from-novas-new-vera-c-rubin-telescope-special-universe-in-motion-video
-  3h  [ScienceDaily Tech] NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image
-      https://www.sciencedaily.com/releases/2026/12/261212012807.htm
-  3h  [Gadgets360 (India)] Hot Wallet vs Cold Wallet: Which Is Safer for Storing Cryptocurrency?
-      https://www.gadgets360.com/cryptocurrency/news/hot-wallet-cold-wallet-explained-crypto-explainer-safest-crypto-wallet-security-12443509
-  3h  [Inc42 (India)] Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More
-      https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/
-  3h  [Inc42 (India)] Indian Unicorn Tracker: Funding, Investors, Revenue And More
-      https://inc42.com/features/indian-unicorn-tracker-funding-investors-revenue-and-more/
-  3h  [Ars Technica] For sale: Custom space program, ready to launch
-      https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/
-  4h  [The Verge] AI fan films have none of their low-budget predecessors’ human charm
-      https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman
-  5h  [Ars Technica] Astronaut, others' letters to Arthur C. Clarke need your help digitizing
-      https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/
-  5h  [Space.com] The Geminid meteor shower peaks Dec. 13-14 with up to 150 meteors per hour: Here's how to see it
-      https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-peaks-dec-13-14-with-up-to-150-meteors-per-hour-heres-how-to-see-it
-  5h  [Gadgets360 (India)] Motorola Signature 27 vs Samsung Galaxy S26 Ultra vs Vivo X500 Pro: Price in India, Specifications and Features Compared
-      https://www.gadgets360.com/mobiles/features/motorola-signature-27-versus-samsung-galaxy-s26-ultra-versus-vivo-x500-pro-12440989
-  5h  [Inc42 (India)] Inside IPO-Bound Navi’s Cap Table: Sachin Bansal Holds 81% Stake Ahead Of Listing
-      https://inc42.com/buzz/inside-ipo-bound-navis-cap-table-sachin-bansal-holds-81-stake-ahead-of-listings/
-  6h  [Inc42 (India)] Now, Cybersecurity Breach Hits Nazara Owned Learning App Kiddopia; User Data Exposed
-      https://inc42.com/buzz/now-cybersecurity-breach-hits-nazara-owned-learning-app-kiddopia-user-data-exposed/
-  6h  [Inc42 (India)] InsuranceDekho Invokes Arbitration Against Go Digit, Seeks ₹204 Cr In Dues
-      https://inc42.com/buzz/insurancedekho-invokes-arbitration-against-go-digit-seeks-%e2%82%b9204-cr-in-dues/
-  6h  [Inc42 (India)] Founders, Feuds And Fallout: Startup Controversies That Defined 2026
-      https://inc42.com/buzz/founders-feuds-and-fallout-startup-controversies-that-defined-2026/
-  6h  [Phys.org] Cities are stepping up as a long-term solution to the Colorado River crisis remains murky
-      https://phys.org/news/2026-12-cities-term-solution-colorado-river.html
-  6h  [Phys.org] Wisdom, believed to be the world's oldest wild bird, spotted by biologist on Hawaiian island
-      https://phys.org/news/2026-12-wisdom-believed-world-oldest-wild.html
-  7h  [Inc42 (India)] FY26 Financial Tracker: Tracking The Financial Performance Of Indian Startups
-      https://inc42.com/features/fy26-financial-tracker-tracking-the-financial-performance-of-indian-startups/
-  7h  [Inc42 (India)] Meesho’s Year Of New Tricks
-      https://inc42.com/features/meeshos-year-of-new-tricks/
+  0h  [Phys.org] El Niño's heavy, wet snow can trigger dangerous avalanches—a snow scientist explains why, with safety tips for skiers
+      https://phys.org/news/2026-12-el-nio-heavy-trigger-dangerous.html
+  0h  [The Verge] Why I’m returning the hottest cameras of the year
+      https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins
+  1h  [Inc42 (India)] PRISM’s Ritesh Agarwal On Building A Global Brand, IPO Timing & More
+      https://inc42.com/features/prisms-ritesh-agarwal-on-building-a-global-brand-ipo-timing-more/
+  1h  [Inc42 (India)] Startup IPO Party Fizzles: Why 2026 Did Not Match The Highs Of 2025
+      https://inc42.com/features/startup-ipo-party-fizzles-why-2026-did-not-match-the-highs-of-2025/
+  1h  [ScienceDaily Tech] Time itself may have a tiny flaw that no clock can escape
+      https://www.sciencedaily.com/releases/2026/12/261212222916.htm
+  1h  [ScienceDaily] Global fossil fuel emissions are finally falling, but there’s a catch
+      https://www.sciencedaily.com/releases/2026/12/261208005303.htm
+  1h  [The Verge] Dune vs. Avengers is a fight for the soul of blockbuster movies
+      https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend
+  1h  [Space.com] 'Mars Attacks!' at 30: Why Tim Burton's box-office bomb is actually a blast
+      https://www.space.com/entertainment/space-movies-shows/mars-attacks-at-30-why-tim-burtons-box-office-bomb-is-actually-a-blast
+  2h  [ScienceDaily Tech] NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars
+      https://www.sciencedaily.com/releases/2026/12/261212012810.htm
+  2h  [ScienceDaily Tech] Astronomers discover a record-breaking pair of supermassive black holes
+      https://www.sciencedaily.com/releases/2026/12/261209235644.htm
+  2h  [Ars Technica] El Niños can trigger disease outbreaks. Can surveillance get ahead of it?
+      https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/
+  3h  [Gadgets360 (India)] Jio vs Airtel vs Vi vs BSNL 84-Day Recharge Plans: Price, Data and Validity Compared
+      https://www.gadgets360.com/telecom/features/jio-vs-airtel-vs-vi-vs-bsnl-84-day-recharge-plans-price-data-and-validity-comparison-12451368
+  3h  [Space.com] A distant star's dusty disk may hold a portrait of our solar system as a baby
+      https://www.space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby
+  4h  [Gadgets360 (India)] Samsung Galaxy A57 vs Nothing Phone 4a Pro: Which Is Faster and Lasts Longer?
+      https://www.gadgets360.com/mobiles/features/samsung-galaxy-a57-versus-nothing-phone-4a-pro-performance-battery-life-comparison-12451155
+  5h  [Gadgets360 (India)] Affiliate World Asia 2026 Wraps Up in Bangkok With AI, E-Commerce in Focus; Dubai Edition Set for February 2027
+      https://www.gadgets360.com/others/news/affiliate-world-asia-2026-bangkok-highlights-dubai-2027-dates-12457414
+  6h  [Gadgets360 (India)] UPI Lite vs Regular UPI: Transaction Limits, Payment Features and Differences Explained
+      https://www.gadgets360.com/apps/features/upi-lite-vs-regular-upi-transaction-limits-payment-features-differences-explained-12445772
+  7h  [Gadgets360 (India)] How to Check Mobile Data Balance and Plan Validity on Jio, Airtel, Vi and BSNL: A Step-by-Step Guide
+      https://www.gadgets360.com/how-to/features/how-to-check-mobile-data-balance-plan-validity-on-jio-airtel-vi-bsnl-step-by-step-guide-12445142
+  8h  [Gadgets360 (India)] How to Transfer Google Authenticator to a New Phone Without Losing Access to Your Accounts
+      https://www.gadgets360.com/how-to/features/transfer-google-authenticator-to-new-phone-step-by-step-guide-12446034
+  9h  [ScienceDaily] Creatine may help build muscle and strength even without exercise
+      https://www.sciencedaily.com/releases/2026/12/261212222006.htm
+  9h  [ScienceDaily] Fossilized vomit reveals the secret lives of Jurassic sea monsters
+      https://www.sciencedaily.com/releases/2026/12/261213004704.htm
+  9h  [Inc42 (India)] Can FirstClub Beat The Quick Commerce Money Trap?
+      https://inc42.com/features/can-firstclub-beat-the-quick-commerce-money-trap/
+  9h  [NASA] APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes
+      https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/
+ 11h  [Gadgets360 (India)] WhatsApp Scam Alert Explained: What It Is, How It Works, How to Enable It and More
+      https://www.gadgets360.com/apps/features/whatsapp-scam-alert-feature-explained-what-it-is-how-it-works-how-to-enable-12444916
+ 12h  [ScienceDaily] Scientists crack nature’s secret recipe for a lifesaving cancer drug
+      https://www.sciencedaily.com/releases/2026/12/261212075349.htm
+ 13h  [Phys.org] Disinformation is delaying climate action. How can universities help fight back?
+      https://phys.org/news/2026-12-disinformation-delaying-climate-action-universities.html
+ 13h  [ScienceDaily] A forgotten part of the female body may hold clues to infertility and cancer
+      https://www.sciencedaily.com/releases/2026/12/261212075347.htm
+ 14h  [Inc42 (India)] Indian Startup IPO Tracker 2026
+      https://inc42.com/features/indian-startup-ipo-tracker-2026/
+ 14h  [Phys.org] Doppelgänger frogs reveal separate evolutionary origins
+      https://phys.org/news/2026-12-doppelgnger-frogs-reveal-evolutionary.html
+ 15h  [Phys.org] New biosensor could save millions of birds and halt the animal-to-human spread of avian influenza
+      https://phys.org/news/2026-12-biosensor-millions-birds-halt-animal.html
+ 16h  [TechCrunch] Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party
+      https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/
