@@ -1,98 +1,97 @@
 {
-  "generated": "2026-12-14T07:10:00+05:30",
+  "generated": "2026-12-15T07:10:00+05:30",
   "by": "Morning research (Sonnet)",
   "myth": [
     {
-      "title": "Vivah Panchami: Ram-Sita ka vivah aaj kyun manaya jata hai?",
-      "hook": "Aaj Ram aur Sita ke vivah ka din hai — dhanush toot'ne ke baad kya hua tha?",
-      "why": "Calendar hit today · Mon 14 Dec per all sources found · Panchami tithi 4:47 PM 13 Dec to 7:15 PM 14 Dec (Delhi)",
+      "title": "Gita Jayanti 20 Dec: Mokshada Ekadashi ka rishta kya hai?",
+      "hook": "Gita ka janmdin aur Mokshada Ekadashi ek hi din — Kurukshetra mein us din kya hua tha?",
+      "why": "Calendar hit in 5 days · Sun 20 Dec per samvat.in, dharmayana.in, talktokrishna.com · Kurukshetra Gita Mahotsav 5–25 Dec",
       "facts": [
-        "Mon 14 Dec 2026: Vivah Panchami, Margashirsha Shukla Panchami; Delhi tithi ends about 7:15 PM",
-        "Tradition: Ram broke Shiva's bow Pinaka at Sita's swayamvar in Janakpur (Ramayana, Bala Kanda)",
-        "Janakpur is in present-day Nepal; tithi times differ by city, so check Drik Panchang"
-      ],
-      "window": "Calendar · post today 14 Dec",
-      "score": 9,
-      "sources": ["freepressjournal.in", "samvat.in", "swarnsiddhi.com"],
-      "imageQuery": "Vivah Panchami Janakpur Ram Sita"
-    },
-    {
-      "title": "Gita Jayanti + Mokshada Ekadashi: 20 Dec ko ek hi din",
-      "hook": "Gita ka janmdin aur Vaikunth Ekadashi ek hi din — Kurukshetra mein us din kya hua tha?",
-      "why": "Calendar hit in 6 days · Drik Panchang + other sites say Sun 20 Dec · tithi starts 10:09 PM 19 Dec (Delhi)",
-      "facts": [
-        "Sun 20 Dec 2026: Gita Jayanti = Mokshada (Vaikuntha) Ekadashi; Delhi tithi ends 8:14 PM",
-        "Some calendars say 19 Dec; check Drik Panchang for your city. Parana is 21 Dec morning",
-        "Tradition: Krishna taught the Gita to Arjuna at Kurukshetra (Mahabharata, Bhishma Parva)"
+        "Sun 20 Dec 2026: Gita Jayanti falls on Mokshada (Vaikuntha) Ekadashi, Margashirsha Shukla Ekadashi",
+        "Tradition: Krishna taught the Gita to Arjuna at Kurukshetra (Mahabharata, Bhishma Parva)",
+        "Kurukshetra's International Gita Mahotsav runs 5 to 25 Dec; check a local panchang for tithi timing"
       ],
       "window": "Calendar · post by 17–18 Dec",
-      "score": 7,
-      "sources": ["drikpanchang.com", "narayanseva.org", "hindumirror.com"],
+      "score": 8,
+      "sources": ["samvat.in", "dharmayana.in", "vrindavanmathuraguide.com"],
       "imageQuery": "Gita Jayanti Kurukshetra Krishna Arjuna"
     },
     {
-      "title": "Surya Dev ka putra Karna: Kunti ne mantra kyun aazmaya?",
-      "hook": "Surya Dev ke aashirwad se janme Karna ko maa ne Ganga mein kyun bahaya? Poori kahani suniye",
-      "why": "\"सूर्य देव\" 14 h in X India trends · 1 signal · bridge to a Mahabharata story",
+      "title": "Margazhi 16 Dec se: Tiruppavai aur Dhanurmasam ki kahani",
+      "hook": "Kal se ek mahina jab Vishnu ko subah-subah jagaya jata hai — Andal ne ye kyun shuru kiya?",
+      "why": "Calendar hit in 1 day · 16 Dec per mypanchang.com, sivapoojastore.com, hindutone.com · Dhanu Sankranti 10:29 AM IST",
       "facts": [
-        "Karna is the son of Surya and Kunti, born after Kunti invoked a mantra before her marriage",
-        "Kunti left the infant in a basket on the Ganges (Mahabharata, Adi Parva; retold in Vana Parva)",
-        "Sources differ on exact chapters and retellings, so name the Parva, not a verse number"
+        "Margazhi / Dhanurmasam starts Wed 16 Dec 2026 with Dhanu Sankranti, Sun enters Dhanu about 10:29 AM IST",
+        "The month runs to 14 Jan 2027 (Bhogi), per sources; Vaikunta Ekadasi falls on 20 Dec inside it",
+        "Tradition: Andal's Tiruppavai has 30 verses, one recited for each day of the month"
       ],
-      "window": "Event · 1–2 days (ride the trend)",
-      "score": 6,
-      "sources": ["wikipedia.org", "vedicvani.org", "kaalpanchang.com"],
-      "imageQuery": "Surya Dev Karna Kunti"
+      "window": "Calendar · post today or 16 Dec",
+      "score": 7,
+      "sources": ["mypanchang.com", "sivapoojastore.com", "hindutone.com"],
+      "imageQuery": "Margazhi Tiruppavai Andal"
+    },
+    {
+      "title": "Valmiki Ramayana ab manga mein: kaun si kahani se shuru?",
+      "hook": "Hyderabad ka ek creator Ramayana ko hand-drawn manga bana raha hai — par asli Valmiki Ramayana kya kehti hai?",
+      "why": "Daily Pioneer report (0 days old) · 1 signal · bridge to Valmiki Ramayana story",
+      "facts": [
+        "Reports say Ajay Krishna's 24-member Hyderabad team is redrawing Valmiki's Ramayana as manga",
+        "Reports say they draw one chapter a month and also plan a Mahabharata manga",
+        "Valmiki Ramayana opens with Bala Kanda: Ram's birth and Vishwamitra taking him to Mithila"
+      ],
+      "window": "Developing · 1–3 days",
+      "score": 5,
+      "sources": ["dailypioneer.com"],
+      "imageQuery": "Ramayana manga Hyderabad"
     }
   ],
   "tech": [
     {
-      "title": "OpenAI ke 12 math preprints: abc conjecture ka daava",
-      "hook": "OpenAI ne kaha abc conjecture hal ho gaya — par kisi ne check nahi kiya. Sach kya hai?",
-      "why": "HN 581 pts 20 h (abc paper) · HN 413 pts 16 h (Riemann paper) · no peer review yet",
+      "title": "DeepSeek V4.1-Flash-1214: open weights, MIT license",
+      "hook": "DeepSeek ne naya model open weights ke saath utaara — computer khud chalane wala agent. Kya naya hai?",
+      "why": "HN 765 pts 3 h · \"DeepSeek-V4\" in X India trends · VentureBeat + OpenRouter + DeepSeek docs cover",
       "facts": [
-        "OpenAI added 12 preprints to its openai/math GitHub on 12 Dec, claiming abc, Schanuel and Riemann results",
-        "OpenAI calls them raw research data and says it did not run the proof checkers",
-        "Reports say no peer review yet; Mochizuki's 2012 abc claim is still not accepted by most experts"
-      ],
-      "window": "Developing · 1–3 days",
-      "score": 7,
-      "sources": ["news.ycombinator.com", "aiweekly.co", "letsdatascience.com"],
-      "imageQuery": "OpenAI mathematics abc conjecture"
-    },
-    {
-      "title": "MediaTek Wi-Fi driver bug: router ka WPA3 bhi bypass?",
-      "hook": "Aapke router mein MediaTek chip hai? Ek driver bug se WPA2/WPA3 ki suraksha todi ja sakti hai",
-      "why": "HN 368 pts 21 h (openwall post) · covered by 5+ outlets · fixes mostly missing from shipped firmware",
-      "facts": [
-        "Researcher disclosed 8 flaws in MediaTek's mt_wifi AP driver on oss-security (openwall), 12 Dec",
-        "Flaws include WPA2/WPA3 auth bypass, SAE key recovery and pre-auth denial of service",
-        "Affected firmware seen on GL.iNet, ASUS, Xiaomi, TP-Link, Cudy; OpenWrt reportedly not affected"
+        "DeepSeek released V4.1-Flash-1214 on 14 Dec 2026, live on Web, App and API; API calls unchanged",
+        "VentureBeat reports open weights under the MIT License, with better long-horizon computer use",
+        "Pricing sources disagree (OpenRouter $0.018 vs VentureBeat $0.15 per million input); check DeepSeek's page"
       ],
       "window": "Breaking · post within 1–2 days",
-      "score": 7,
-      "sources": ["openwall.com", "news.ycombinator.com", "lavx.hu"],
-      "imageQuery": "MediaTek Wi-Fi router vulnerability"
+      "score": 9,
+      "sources": ["venturebeat.com", "api-docs.deepseek.com", "openrouter.ai"],
+      "imageQuery": "DeepSeek V4.1 Flash"
     },
     {
-      "title": "WhatsApp Scam Alert: unknown number ke scam se bachao",
-      "hook": "WhatsApp ab unknown number ki chat rok kar warning dega — ise on kaise karein?",
-      "why": "Gadgets360 explainer 11 h old · Help Net Security, Gulf News also cover · rolling out since 8 Dec",
+      "title": "Kotak Bank outage: 16 ghante UPI aur net banking band",
+      "hook": "Kotak ka UPI aur app 16 ghante se zyada band raha — bank ne 'suspicious cloud activity' kyun kaha?",
+      "why": "Inc42 update 1 h · Business Standard, The Week, Business Upturn cover · \"Microsoft Azure\" 10 h in X India trends",
       "facts": [
-        "Scam Alert checks chats only from numbers you have not saved and have not messaged before",
-        "An on-device ML model does the check; WhatsApp says chats never leave the phone",
-        "Turn on: Settings > Account > Scam Alert; English first, more languages in 2027, reports say"
+        "Kotak paused services after monitoring flagged suspicious activity in part of its cloud infrastructure",
+        "The Week reported the outage crossed 16 hours; the bank later said net banking, apps and UPI are restored",
+        "Bank says no data or money loss found so far; it has not linked this to the Azure outage of 13 Dec"
       ],
-      "window": "Developing · 2–3 days",
-      "score": 7,
-      "sources": ["gadgets360.com", "helpnetsecurity.com", "gulfnews.com"],
-      "imageQuery": "WhatsApp Scam Alert"
+      "window": "Breaking · post within 1–2 days",
+      "score": 8,
+      "sources": ["business-standard.com", "theweek.in", "inc42.com"],
+      "imageQuery": "Kotak Mahindra Bank outage"
+    },
+    {
+      "title": "Starlink ke 1,000 satellites jaan-boojhkar neeche kyun?",
+      "hook": "SpaceX apne hi 1,000 Starlink satellites jalane wala hai — aakhir wajah kya hai?",
+      "why": "Space.com feed 2 h · Techtimes, Newsbytes, Gadget Review also cover · about 9% of the fleet, per reports",
+      "facts": [
+        "SpaceX plans to deorbit about 1,000 Starlink satellites, roughly 9% of about 11,000 active, reports say",
+        "Reason given: a new safety rule requiring every satellite to keep continuous contact with the ground",
+        "SpaceX has given no completion timeline; satellites are meant to burn up over open ocean"
+      ],
+      "window": "Developing · 2–4 days",
+      "score": 6,
+      "sources": ["space.com", "techtimes.com", "newsbytesapp.com"],
+      "imageQuery": "Starlink satellites deorbit"
     }
   ],
   "future": [
-    { "date": "14 Dec", "title": "Vivah Panchami (Ram-Sita wedding)", "note": "Tithi ends about 7:15 PM Delhi time" },
-    { "date": "16 Dec", "title": "Dhanu Sankranti / Margazhi begins", "note": "Dhanurmasam runs to Makar Sankranti · daily-series idea" },
-    { "date": "20 Dec", "title": "Gita Jayanti + Mokshada Ekadashi", "note": "Some calendars say 19 Dec" },
-    { "date": "23 Dec", "title": "Datta Jayanti", "note": "Margashirsha Purnima; some calendars say 24 Dec" }
+    { "date": "16 Dec", "title": "Dhanu Sankranti / Margazhi begins", "note": "Runs to 14 Jan 2027 · daily Tiruppavai series idea" },
+    { "date": "20 Dec", "title": "Gita Jayanti + Mokshada Ekadashi", "note": "Kurukshetra Gita Mahotsav runs 5–25 Dec" },
+    { "date": "23 Dec", "title": "Datta Jayanti", "note": "Margashirsha Purnima; tithi runs into early 24 Dec" }
   ]
 }
