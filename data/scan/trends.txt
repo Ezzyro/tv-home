@@ -1,68 +1,69 @@
 
 ### Google daily search trends (IN) - 10 items
-- अभिनेता  [1000+ searches]  14 Dec 2026 07:10
-- தீர்ப்பு  [200+ searches]  14 Dec 2026 07:10
-    news: “டி.எஸ்.பி.க்களின் விதிமீறிய பதவி உயர்வு ரத்து” - உயர் நீதிமன்றம் அதிரடி தீர்ப்பு!
-    news: கிறிஸ்தவம்தான் உண்மையான மதம் என்று கூறிய பாதிரியாா் மீது குற்ற நடவடிக்கை? ஆராயும் உச்சநீதிமன்றம்
-- realme 17 ultra  [200+ searches]  14 Dec 2026 07:10
-    news: Realme unveils ‘Own Your Game’ brand slogan, sharpens focus on mobile gaming
-    news: Why Realme is making its Indian distribution partners anxious
-- tamil movies  [200+ searches]  14 Dec 2026 07:10  <-- niche
-    news: Rajinikanth Turns 76: A Look At His 'No Five Whites' Diet And Workout Routine
-    news: Passion, dedication are the foundation of Rajinikanth’s stardom: M.K. Stalin
-- social security  [200+ searches]  14 Dec 2026 07:00
-    news: 3 Moves You Can Make in 2027 That Could Boost Your Social Security Checks
-    news: Social Security Disability Benefits and Work Limits to Increase January 1
-- അമിത് ഷാ  [200+ searches]  14 Dec 2026 06:50
-    news: 30 വർഷം അവകാശവാദം വീണ്ടും ഉന്നയിച്ച് അമിത് ഷാ, രാജ്യത്ത് മുഴങ്ങുക ശ്രീരാമന്‍റെ നാമം; 'ഇന്ത്യ' സഖ്യകക്ഷികൾക്ക് 
-    news: മുഹമ്മദലി ജിന്നയെ അഭിവാദ്യം ചെയ്ത് കോണ്‍ഗ്രസ് നേതാവ്; യുപിയിൽ ആയുധമാക്കി ബിജെപി
-- தமிழக வெற்றிக் கழகம்  [2000+ searches]  14 Dec 2026 06:40
-    news: தொகுதி மறுவரையறைக்கு எதிராக இந்தியா கூட்டணிக் கட்சிகள் கருத்தரங்கு! தவெக பங்கேற்காதது ஏன்?
-    news: ADMK Attack India Alliance Meeting | காலி சேர் கூட்டத்தை ஏன் தவெக புறக்கணித்தது? - அதிமுக விமர்சனம்
-- dubai capitals vs abu dhabi knight riders match scorecard  [1000+ searches]  14 Dec 2026 06:40
-    news: Abu Dhabi Knight Riders vs Dubai Capitals, 30th Match, International League T20 2026 Live Cricket Stream, live
-    news: ILT20 2026 match predictions: Abu Dhabi Knight Riders vs Dubai Capitals – Match 30, December 14
-- gate  [500+ searches]  14 Dec 2026 06:40
-    news: FSSAI finds India Gate basmati rice sample ‘unsafe’, orders KRBL to recall batch
-    news: FSSAI flags popular retail chain's rice flour as unsafe over excess pesticide residue
-- india women vs england women odi  [500+ searches]  14 Dec 2026 06:30
-    news: IND-A vs ENG-A 1st one-day: India A Women loses series opener by 44 runs
-    news: India A Women vs England A Women at Mumbai, 8 Dec 2026
+- kerala lottery results sthree sakthi  [10000+ searches]  15 Dec 2026 11:50
+    news: Kerala Lottery results Sthree Sakthi SS-550 weekly lottery Tuesday (December 15, 2026) winner list and how to 
+    news: Kerala lottery Sthree Sakthi SS-549 result today 08/12/2026: ₹1 cr first prize for SS 905504 | Check complete 
+- antequera vs villarreal  [200+ searches]  15 Dec 2026 11:50
+    news: Copa del Rey: Antequera y Villarreal, sígalo en directo
+    news: Alcover se mide a su pasado: “No tenemos ningún miedo”
+- gold rate today 15 december 2026  [100+ searches]  15 Dec 2026 11:50
+    news: Gold Price: सोने की कीमत में 2027 में आएगा तगड़ा उछाल, 1.50 लाख के पार पहुंचेगी कीमत
+    news: चांदी सस्ती हुई तो सहालग में बढ़ी खरीदारी, डिजाइनर ब्रेसलेट और स्टाइलिश ज्वैलरी का क्रेज
+- apple india  [100+ searches]  15 Dec 2026 11:50
+    news: Quota-based duty concessions to US on apples under trade deal, farmers fully protected: Goyal
+    news: Apple growers seek ₹100 per kg MIP to protect domestic industry
+- real zaragoza vs fc barcelona lineups  [500+ searches]  15 Dec 2026 11:30
+    news: BARÇA LIVE | Zaragoza v Barça
+    news: Real Zaragoza vs. Barcelona Predictions: David and Goliath Battle in Copa del Rey
+- h&m  [500+ searches]  15 Dec 2026 11:30  <-- niche
+    news: Holiday party dress from H&M is trending for it’s adorable sequins, plunge back and affordable price
+    news: China remains a key market for growth and innovation says H&M’s global CMO
+- hm  [200+ searches]  15 Dec 2026 11:30  <-- niche
+    news: BJP asks Karnataka Governor to withhold four Bills passed during Winter Session at Belagavi
+    news: Civil liberties versus state regulation?
+- 16 dec  [100+ searches]  15 Dec 2026 11:20
+    news: Original 1971 Instrument of Surrender by Pakistan displayed at Army House ahead of Vijay Diwas
+    news: Cycling expedition held in Punjab's Fazilka to honour soldiers | Tap to know more | Inshorts
+- chris hemsworth  [100+ searches]  15 Dec 2026 11:20
+    news: Chris Evans and Chris Hemsworth Reveal Their Special 'Avengers: Doomsday' Privileges on Set
+    news: Chris Hemsworth reveals how Marvel veterans earn perks on ‘Avengers: Doomsday’
+- mumbai temperature  [100+ searches]  15 Dec 2026 11:20  <-- niche
+    news: Mumbai records season's lowest temperature | Mumbai to see max temperature of 31°C on Tuesday | Inshorts
+    news: After 12-day rise in minimum temperatures, chill returns to parts of Pune | Hindustan Times
 
 ### X (Twitter) India - top now, and staying power over the last 24 hourly lists
-Right now: #भ्रमवादी_पार्टी | #KingTrailer | #Monster | DIVA UDITI BACK IN BB20 | Pranpatra | #FreeEyeCampDay3 | #ShaktiShalini | Eid 2027 | EST PRESENTER OF ROJUKISS | STSJ | Sikandar Raza | Postponed | DeepSeek-V4 | विजय संकल्प सम्मेलन | Neeraj Atri
+Right now: QAZI SLAYED MEDIA ROUND | PAID MEDIA AGAINST SCOUT | SCOUT OUTSHINES THE HATE | BB20 BELONGS TO ARISHFA | छत्तीसगढ़ विधानसभा | #ReplaceMovieNameWithAunty | #RESPECTNAMJOON | एकता कपूर | #NAMJOONDESERVESRESPECT | Nahid Rana | #BastiBoleManishMishra | #JithuMadhavan | Ekta Kapoor | Liam Livingstone | BB MEDIA FAVOURITE GULLU
 Strongest over the day (hours in the list):
-- Miami  [21 h]
-- श्री गुरु तेग बहादुर  [17 h]
-- राष्ट्रीय ऊर्जा संरक्षण  [14 h]
-- WhatsApp  [12 h]
-- Tim Cook  [15 h]
-- #IndiGo  [11 h]
-- #GrowthWith_CapriGlobal  [10 h]
-- Sri Lanka  [9 h]
-- Gambhir  [10 h]
-- Gill  [10 h]
-- #Meta  [8 h]
-- Microsoft Azure  [10 h]
-- धार्मिक स्वतंत्रता  [10 h]
-- सिख पंथ  [11 h]
-- Siraj  [10 h]
-- Maguire  [8 h]
-- #KingTrailer  [13 h]
-- KING TRAILER DAY  [6 h]
-- सिख धर्म  [9 h]  <-- niche
-- TORCHBEARER THRIGUN FOR TROPHY  [10 h]
-- Zirkzee  [7 h]
-- #INDvSL  [6 h]
-- Holistic Health  [7 h]  <-- niche
-- Pavan Rathnayake  [10 h]
-- Rohit  [7 h]
-- STSJ  [7 h]
-- HAR VOTE SCOUT KE NAAM  [9 h]
-- Wellness Tips  [7 h]
-- #FacebookDown  [6 h]
-- HBD Rishikesh Upadhyay  [6 h]
+- #IndiaUSTradeDeal  [17 h]
+- Skydive  [26 h]
+- सरदार वल्लभभाई पटेल  [17 h]
+- अमेरिका ट्रेड  [17 h]
+- Anil Kapoor  [15 h]
+- Trump  [13 h]
+- India and the US  [13 h]
+- छत्तीसगढ़ विधानसभा  [11 h]
+- अमेरिका व्यापार  [16 h]
+- 17% US  [14 h]
+- GRABFOOD AND WILLIAMEST  [11 h]
+- मुख्यमंत्री श्री  [11 h]
+- अमेरिकी बाजार  [14 h]
+- India and the United States  [12 h]
+- राष्ट्रीय एकता  [11 h]
+- #SardarVallabhbhaiPatel  [7 h]
+- आधुनिक भारत  [10 h]
+- Suhana  [8 h]
+- Abhishek Bachchan  [8 h]
+- महान स्वतंत्रता सेनानी  [10 h]
+- #CapriGlobalGrowth  [6 h]
+- अनिल कपूर  [11 h]
+- #Chhattisgarh  [6 h]
+- Release Innocent  [8 h]
+- सरदार पटेल  [14 h]
+- Ghar Wapsi  [7 h]
+- स्वतंत्र भारत  [10 h]
+- Liam Livingstone  [6 h]
+- HATERS KA BAAP KING  [7 h]
+- Sydney Sixers  [11 h]
 
 ### On-niche right now (check each before using)
-- सिख धर्म
-- Holistic Health
+- none flagged; read the lists for events to connect to

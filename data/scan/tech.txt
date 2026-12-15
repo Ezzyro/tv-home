@@ -1,103 +1,104 @@
 ### Hacker News front page (points · comments · age)
-  909 pts  141 c   4h  GitHub Sponsors is still not paying thousands of dollars to open source devs
-      https://tadhglewis.dev/github-sponsors-not-paid/  https://news.ycombinator.com/item?id=50888574
-  765 pts  382 c   3h  DeepSeek-v4.1-Flash-1214
-      https://api-docs.deepseek.com/zh-cn/updates/  https://news.ycombinator.com/item?id=50889013
-  636 pts  309 c  20h  Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release
-      https://gravitylinux.org/blog/m4-release/  https://news.ycombinator.com/item?id=50880229
-  569 pts  150 c  16h  I’m leaving Canonical and planning to support open source software in Namibia
-      https://vurt.org/articles/leaving-canonical/  https://news.ycombinator.com/item?id=50882876
-  438 pts  481 c  26h  Ask HN: Best podcasts of 2026?
-        https://news.ycombinator.com/item?id=50876124
-  427 pts  189 c   4d  The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth
-      https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth  https://news.ycombinator.com/item?id=50839932
-  352 pts 1152 c  20h  Ask HN: What are you working on? (December 2026)
-        https://news.ycombinator.com/item?id=50880426
-  229 pts  112 c   5h  Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log
-      https://github.com/google-antigravity/antigravity-cli/issues/1641  https://news.ycombinator.com/item?id=50888073
-  129 pts   75 c   3h  HashiCorp HCP Terraform is still down after the weekend
-      https://status.hashicorp.com  https://news.ycombinator.com/item?id=50889233
-  106 pts   20 c   8d  Slatedb, Etcd in Rust
-      https://github.com/slatedb/slatedb  https://news.ycombinator.com/item?id=50788156
-   87 pts   28 c   4d  Cryptography for normies – A brief primer on keys, tactics, and threats
-      https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai  https://news.ycombinator.com/item?id=50843049
-   67 pts   20 c   4h  Advent of NT4
-      https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html  https://news.ycombinator.com/item?id=50888384
-   56 pts   77 c   1h  Ask HN: How do you deal with AI anxiety?
-        https://news.ycombinator.com/item?id=50890747
-   48 pts   23 c   3d  New Written Message from Helen Keller Found in Montana
-      https://www.ktvq.com/news/jaw-dropping-message-from-helen-keller-among-findings-at-roundup-library  https://news.ycombinator.com/item?id=50848756
-   48 pts   11 c   6d  Strudel Flow: a flow-based musical sequencer
-      https://xyflow.com/strudel-flow  https://news.ycombinator.com/item?id=50806872
-   48 pts    3 c   3d  Soddy's Hexlet
-      https://www.futilitycloset.com/2026/11/23/soddys-hexlet/  https://news.ycombinator.com/item?id=50852820
-   37 pts   29 c   3h  Radio ga ga replaces screens with analog dials and e-ink display for AI audio
-      https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/  https://news.ycombinator.com/item?id=50888828
-   36 pts   13 c   3h  Show HN: Clackety – Mechanical keyboard sounds for the web
-      https://clackety.hunvreus.workers.dev/  https://news.ycombinator.com/item?id=50888820
-   21 pts    3 c   6d  Live Imitation: Robot Learning in Minutes
-      https://aneeshers.github.io/live-imitation/  https://news.ycombinator.com/item?id=50816768
-   15 pts   10 c   2h  Has the tech industry just gone mad?
-      https://slissner.com/posts/has-the-tech-industry-just-gone-mad/  https://news.ycombinator.com/item?id=50889591
+ 1129 pts  531 c   4h  Researcher releases iOS zero-day after no response from Apple
+      https://github.com/lostfnm/hotd0g  https://news.ycombinator.com/item?id=50906571
+  448 pts  301 c   9h  Principles of Loop Engineering
+      https://jonathannen.com/principles-of-loop-engineering/  https://news.ycombinator.com/item?id=50903585
+  376 pts  288 c   5h  Ask HN: How do I stop getting dumber
+        https://news.ycombinator.com/item?id=50906074
+  181 pts   39 c   5h  Go Contributions in the LLM Era
+      https://go.dev/blog/llm-era  https://news.ycombinator.com/item?id=50905666
+  151 pts   50 c   3d  Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island
+      https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4  https://news.ycombinator.com/item?id=50870037
+  141 pts   94 c   4h  Spanish court has ordered Proton to comply with LaLiga's request and block sites
+      https://twitter.com/ProtonVPN/status/2132843995231666445  https://news.ycombinator.com/item?id=50906352
+  125 pts   23 c   5h  ZRuby: A Ruby Implementation in Zig
+      https://github.com/tenderlove/zruby  https://news.ycombinator.com/item?id=50906148
+  117 pts   70 c  35h  Polish Diacritics: How To?
+      https://www.twardoch.com/download/polishhowto/index.html  https://news.ycombinator.com/item?id=50887502
+  117 pts   27 c   1h  OpenPilot 1.0
+      https://blog.comma.ai/openpilot1.0/  https://news.ycombinator.com/item?id=50909348
+  109 pts   81 c   3d  Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect
+      https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html  https://news.ycombinator.com/item?id=50872035
+  103 pts   39 c   4h  The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB
+      https://jo3-l.dev/posts/chonky-sdk/  https://news.ycombinator.com/item?id=50906767
+  101 pts   69 c   4h  ChatGPT: Chat, Work and Codex now share usage limits
+      https://help.openai.com/en/articles/6825453-chatgpt-release-notes  https://news.ycombinator.com/item?id=50906936
+   89 pts   23 c   3h  Fibmalloc, the new fastest general-purpose memory allocator
+      https://github.com/rfgplk/fibmalloc  https://news.ycombinator.com/item?id=50907779
+   83 pts   11 c   5h  This Weight Does Not Spark Joy
+      https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/  https://news.ycombinator.com/item?id=50905672
+   79 pts   56 c   2h  Ask HN: Are you using your co-workers vibecoded tools?
+        https://news.ycombinator.com/item?id=50908326
+   72 pts   40 c   5h  Perplexity: The Browser in the Agent API
+      https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api  https://news.ycombinator.com/item?id=50905922
+   66 pts   34 c   4h  Sprites 2
+      https://docs.fly.io/sprites/sprites-2/overview  https://news.ycombinator.com/item?id=50906969
+   64 pts    8 c   3d  "Christmascene": A Christmas tree illuminated by quantum physics
+      https://www.admin.ch/en/newnsb/zxLuwCDmpUy5  https://news.ycombinator.com/item?id=50866753
+   56 pts   17 c   5h  Beal's Conjecture has been solved by OpenAI [pdf]
+      https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf  https://news.ycombinator.com/item?id=50905945
+   38 pts   25 c   3d  SoundSource 6.3 and New macOS Permissions
+      https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/  https://news.ycombinator.com/item?id=50870561
 
 ### News feeds (newest first)
-  0h  [Phys.org] Why Christmas vegetables need new genes
-      https://phys.org/news/2026-12-christmas-vegetables-genes.html
-  0h  [Phys.org] Making faces: How vitamin A signaling guides facial development
-      https://phys.org/news/2026-12-vitamin-facial.html
-  0h  [Phys.org] From rom-coms to psychological thrillers, movie choices reflect personality traits
-      https://phys.org/news/2026-12-rom-coms-psychological-thrillers-movie.html
-  1h  [Phys.org] Why the icebergs holding back Greenland's glaciers can suddenly break apart
-      https://phys.org/news/2026-12-icebergs-greenland-glaciers-suddenly.html
-  1h  [Phys.org] What helps soldiers act humanely in war?
-      https://phys.org/news/2026-12-soldiers-humanely-war.html
-  1h  [The Verge] Stack Overflow’s boss insists it isn’t dying
-      https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex
-  1h  [The Verge] First Love is the most charming synth I’ve played in a long time
-      https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on
-  1h  [Space.com] Sprawling panorama reveals Curiosity's big year on Mars | Space photo of the day for Dec. 14, 2026
-      https://www.space.com/space-exploration/mars-rovers/sprawling-panorama-reveals-curiositys-big-year-on-mars-space-photo-of-the-day-for-dec-14-2026
-  1h  [Ars Technica] The Soviet space program was born there—now it's part of NASA's new Moon program
-      https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/
-  1h  [Inc42 (India)] Nexus Venture Partners Sells Delhivery Shares Worth ₹254 Cr
-      https://inc42.com/buzz/nexus-venture-partners-sells-delhivery-shares-worth-%e2%82%b9254-cr/
-  1h  [Inc42 (India)] ED Alleges FDI Violations By Tiger Global, Accel In Myntra Case
-      https://inc42.com/buzz/ed-alleges-fdi-violations-by-tiger-global-accel-in-myntra-case/
-  1h  [NASA] NASA Data to Discovery Challenge
-      https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/
-  1h  [Phys.org] Fermented pineapple waste helps diseased tomato leaves use sunlight as efficiently as healthy ones
-      https://phys.org/news/2026-12-fermented-pineapple-diseased-tomato-sunlight.html
-  1h  [Phys.org] Older adults struggle to use basic digital services, even though the law mandates accessibility
-      https://phys.org/news/2026-12-older-adults-struggle-basic-digital.html
-  1h  [Phys.org] How artificial intelligence reveals distinct narrative patterns in protest-related debates
-      https://phys.org/news/2026-12-artificial-intelligence-reveals-distinct-narrative.html
-  1h  [Phys.org] Ancient virus-fighting system reveals a surprising connection between bacteria and humans
-      https://phys.org/news/2026-12-ancient-virus-reveals-bacteria-humans.html
-  1h  [Inc42 (India)] PayU India Makes Up 71% Of Prosus’ $5.1 Bn Unlisted India Portfolio
-      https://inc42.com/buzz/payu-india-makes-up-71-of-prosus-5-1-bn-unlisted-india-portfolio/
-  1h  [Inc42 (India)] How AnduraX Is Building A Logistics Network Between Earth And Space
-      https://inc42.com/startups/how-andurax-is-building-a-logistics-network-between-earth-and-space/
-  1h  [Inc42 (India)] [Update] Kotak Mahindra Bank Restores Services After Suspicious Cloud Activity
-      https://inc42.com/buzz/kotak-mahindra-bank-outage-hits-upi-payments-digital-banking/
-  1h  [Inc42 (India)] PRISM IPO: Issue Subscribed 80% On Day 2, Retail Quota Oversubscribed
-      https://inc42.com/buzz/prism-ipo-issue-subscribed-61-on-day-2-so-far-retail-quota-oversubscribed/
-  2h  [Phys.org] How milliseconds become decades: New model explains epigenetic aging
-      https://phys.org/news/2026-12-milliseconds-decades-epigenetic-aging.html
-  2h  [Phys.org] Commentary calls for new standards so that curation follows collections when they are transferred
-      https://phys.org/news/2026-12-commentary-standards-curation.html
-  2h  [Space.com] SpaceX is bringing 1,000 of its Starlink satellites back down to Earth
-      https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth
-  2h  [Space.com] Canon EOS R1 review: Is the Canon EOS R1 everything astrophotographers dream of?
-      https://www.space.com/stargazing/skywatching-kit/canon-eos-r1-review-is-the-canon-eos-r1-everything-astrophotographers-dream-of
-  2h  [Phys.org] One of the strongest El Niños on record is about to peak: What science can tell us
-      https://phys.org/news/2026-12-strongest-el-nios-peak-science.html
-  2h  [Inc42 (India)] A Faster Route To Scale: Antler-Backed OneCap’s Founder On Selling To Melento
-      https://inc42.com/buzz/a-faster-route-to-scale-antler-backed-onecaps-founder-on-selling-to-melento/
-  2h  [Inc42 (India)] OpenAI’s APAC MD Kiran Mani Quits Within Six Months Of Joining
-      https://inc42.com/buzz/openai-apac-md-kiran-mani-quits-within-six-months-of-joining/
-  2h  [Phys.org] Genome project unlocks Australian flowering plant secrets
-      https://phys.org/news/2026-12-genome-australian-secrets.html
-  2h  [Inc42 (India)] [Update] Atomberg IPO: Issue Subscribed 16.79X On Day 2, NIIs Lead Demand
-      https://inc42.com/buzz/atomberg-ipo-issue-oversubscribed-9x-on-day-2-so-far/
-  2h  [Gadgets360 (India)] Australian Crypto App Bamboo Suspends Withdrawals Over Concerns Surrounding Customer Funds
-      https://www.gadgets360.com/cryptocurrency/news/australian-crypto-app-bamboo-suspends-withdrawals-concerns-aud-28-3-million-funds-12462443
+  0h  [Phys.org] A papyrus from ancient Egypt holds a clue to how black ink evolved
+      https://phys.org/news/2026-12-papyrus-ancient-egypt-clue-black.html
+  0h  [Phys.org] A new map of EU research separates AI specialization from publication volume
+      https://phys.org/news/2026-12-eu-ai-specialization-volume.html
+  0h  [Phys.org] Research indicates fly larvae diet is better for poultry and the planet
+      https://phys.org/news/2026-12-fly-larvae-diet-poultry-planet.html
+  0h  [Phys.org] Underwater currents carry an estimated 120 metric tons of microplastics through Congo Canyon each year
+      https://phys.org/news/2026-12-underwater-currents-metric-tons-microplastics.html
+  0h  [Space.com] 'Fallout' season 3 teaser trailer shows off the series' iconic giant robot, Liberty Prime (video)
+      https://www.space.com/entertainment/space-movies-shows/fallout-season-3-teaser-trailer-shows-off-the-series-iconic-giant-robot-liberty-prime-video
+  0h  [TechCrunch] AI agents are running into a busywork problem
+      https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/
+  0h  [Ars Technica] Texas lawmakers beg Trump for "Operation Warp Speed approach" to screwworm surge
+      https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/
+  1h  [Phys.org] Reading spin waves with simple circuits improves computing while cutting measurements
+      https://phys.org/news/2026-12-simple-circuits.html
+  1h  [Phys.org] Squid and cuttlefish share a hidden family of venom genes, and scientists have now seen where it works
+      https://phys.org/news/2026-12-squid-cuttlefish-hidden-family-venom.html
+  1h  [Phys.org] Study finds that gig-worker insurance benefit generated unintended gains for competitors
+      https://phys.org/news/2026-12-gig-worker-benefit-generated-unintended.html
+  1h  [Space.com] On this day in space! Dec. 15, 1612: An astronomer observes the Andromeda Galaxy with a telescope for the 1st time
+      https://www.space.com/space-exploration/on-this-day-in-space-december-15-2026
+  1h  [The Verge] Grand Theft Auto VI on PS5 is discounted for the first time
+      https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale
+  1h  [Phys.org] Desktop gyroscope brings Einstein's special relativity into the engineering classroom
+      https://phys.org/news/2026-12-desktop-gyroscope-einstein-special-classroom.html
+  1h  [Phys.org] Genetic 'spot the difference' approach reveals the sugars that shape health and disease
+      https://phys.org/news/2026-12-genetic-difference-approach-reveals-sugars.html
+  1h  [The Verge] Bluesky gets an edit button
+      https://www.theverge.com/tech/1056900/bluesky-post-edit-button
+  1h  [Phys.org] Low-income Americans exposed to more potentially harmful food additives
+      https://phys.org/news/2026-12-income-americans-exposed-potentially-food.html
+  1h  [The Verge] Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low
+      https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale
+  1h  [Phys.org] Big brown bats use indirect echoes to detect objects hidden around corners
+      https://phys.org/news/2026-12-big-brown-indirect-echoes-hidden.html
+  1h  [The Verge] Of course the Avengers sat down with Kai Cenat
+      https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers
+  1h  [The Verge] AI is getting smarter — and better at hiding what it’s up to
+      https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research
+  1h  [Space.com] 'Avengers: Doomsday': What is Battleworld?
+      https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-what-is-battleworld
+  1h  [TechCrunch] Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog
+      https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/
+  1h  [Ars Technica] Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers
+      https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/
+  1h  [The Verge] Muse AI now has a Windows app
+      https://www.theverge.com/games/1056824/meta-muse-windows-app
+  1h  [TechCrunch] As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund
+      https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/
+  2h  [Phys.org] Beyond parenting: How genes and the wider family contribute to educational inequality
+      https://phys.org/news/2026-12-parenting-genes-wider-family-contribute.html
+  2h  [Phys.org] Kansas pasture hit hardest by wildfire grew 25% more forage than unburned ground by 2024
+      https://phys.org/news/2026-12-kansas-pasture-hardest-wildfire-grew.html
+  2h  [Inc42 (India)] Yatra To Delist From Nasdaq After ixigo Acquisition
+      https://inc42.com/buzz/yatra-to-delist-from-nasdaq-after-ixigo-acquisition/
+  2h  [Phys.org] Team harnesses tiny chipmaking defects to build 4-bit memory cells
+      https://phys.org/news/2026-12-team-harnesses-tiny-chipmaking-defects.html
+  2h  [Phys.org] Generations of IQ tests reveal no single trend: Scores rise, fall or hold steady by skill
+      https://phys.org/news/2026-12-generations-iq-reveal-trend-scores.html
+(feeds that failed: NASA)
