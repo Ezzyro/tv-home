@@ -1,10 +1,10 @@
 {
- "updated": 1797298462,
+ "updated": 1797341711,
  "youtube": [
   {
    "handle": "@TheGuyThatExplainsstuff",
    "subs": 111,
-   "views": 53662,
+   "views": 53668,
    "videos": 28,
    "spark": [
     {
@@ -82,12 +82,12 @@
      {
       "id": "RoL8-ROoD5Y",
       "published": "2026-11-28T20:37:24+00:00",
-      "views": 256
+      "views": 257
      }
     ]
    },
    "subsToday": 0,
-   "viewsToday": 0
+   "viewsToday": 6
   }
  ],
  "ideas": {
@@ -206,7 +206,7 @@
      "newsbytesapp.com"
     ],
     "imageQuery": "Starlink satellites deorbit",
-    "image": null
+    "image": "https://www.bing.com/th?id=ONUT.KnKXTEXliFSTZFCMptLrhw&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    }
   ],
   "future": [
