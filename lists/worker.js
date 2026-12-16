@@ -3,6 +3,7 @@
 //   GET  /list                 the TV reads both lists   (header  X-Key: <TV_KEY>)
 //   POST /toggle {list,id}     the TV ticks an item off or back on
 //   POST /clear  {list?}       the TV clears the ticked items
+//   GET  /cmd                  the Mac dashboard picks up queued commands ("move this to my laptop")
 // All state lives in one Durable Object, so a write is visible to the TV instantly.
 import { DurableObject } from "cloudflare:workers";
 
@@ -49,6 +50,16 @@ export class Lists extends DurableObject {
     return n;
   }
   async read() { return this.load(); }
+  async pushCmd(c) {
+    const q = ((await this.ctx.storage.get("cmds")) || []).filter((x) => Date.now() - x.at < 60000);
+    q.push({ id: crypto.randomUUID().slice(0, 8), at: Date.now(), ...c });
+    await this.ctx.storage.put("cmds", q.slice(-5));
+  }
+  async takeCmds() {
+    const q = ((await this.ctx.storage.get("cmds")) || []).filter((x) => Date.now() - x.at < 60000);
+    if (q.length || (await this.ctx.storage.get("cmds"))) await this.ctx.storage.put("cmds", []);
+    return q;
+  }
 }
 
 // ---- Alexa ----
@@ -99,6 +110,11 @@ async function alexa(req, env, store) {
       const n = await store.clear();
       return json(say(n ? `Cleared ${n} finished item${n > 1 ? "s" : ""}.` : "Nothing to clear."));
     }
+    case "MoveToLaptopIntent": {
+      const off = /off|band|bandh/i.test(slot(req, "tvoff"));
+      await store.pushCmd({ do: "handoff", tvOff: off });
+      return json(say(off ? "Okay, moving it to your laptop and turning the TV off." : "Okay, moving it to your laptop."));
+    }
     case "AMAZON.HelpIntent":
       return json(say("You can say: add milk and bread. Add a task, edit the script. What's on my shopping list. Or, I bought milk.", false, "What would you like?"));
     case "AMAZON.FallbackIntent":
@@ -120,6 +136,7 @@ export default {
     const key = request.headers.get("X-Key") || url.searchParams.get("k");
     if (!env.TV_KEY || key !== env.TV_KEY) return json({ error: "no" }, 401);
     if (request.method === "GET" && url.pathname === "/list") return json(await store.read());
+    if (request.method === "GET" && url.pathname === "/cmd") return json({ cmds: await store.takeCmds() });
     if (request.method === "POST") {
       let b = {}; try { b = await request.json(); } catch {}
       if (url.pathname === "/toggle" && LISTS.includes(b.list)) return json({ item: await store.toggle(b.list, b.id, b.done), db: await store.read() });
