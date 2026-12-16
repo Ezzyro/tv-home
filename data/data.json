@@ -1,10 +1,10 @@
 {
- "updated": 1797384831,
+ "updated": 1797403872,
  "youtube": [
   {
    "handle": "@TheGuyThatExplainsstuff",
    "subs": 111,
-   "views": 53670,
+   "views": 53701,
    "videos": 29,
    "spark": [
     {
@@ -48,51 +48,9 @@
      "views": 53670
     }
    ],
-   "latest": {
-    "id": "6swFiKEEFPc",
-    "title": "Pita ki shaadi ke liye gaddi chhod di! | Bhishma ki Pratigya | Mahabharath Part 2 #shorts",
-    "published": "2026-12-15T19:53:15+00:00",
-    "views": 60,
-    "recent": [
-     {
-      "id": "6swFiKEEFPc",
-      "published": "2026-12-15T19:53:15+00:00",
-      "views": 60
-     },
-     {
-      "id": "gDddOii7cV8",
-      "published": "2026-12-03T16:12:35+00:00",
-      "views": 29
-     },
-     {
-      "id": "Ml0RvDhAzUU",
-      "published": "2026-12-01T15:21:23+00:00",
-      "views": 2187
-     },
-     {
-      "id": "AH7hQHyTnQA",
-      "published": "2026-11-30T15:01:01+00:00",
-      "views": 53
-     },
-     {
-      "id": "e4P0pxmuIqs",
-      "published": "2026-11-30T14:30:12+00:00",
-      "views": 42
-     },
-     {
-      "id": "c3uuDj7CWgA",
-      "published": "2026-11-29T14:30:18+00:00",
-      "views": 389
-     },
-     {
-      "id": "1jRMH3fzMx8",
-      "published": "2026-11-29T08:03:11+00:00",
-      "views": 1437
-     }
-    ]
-   },
+   "latest": null,
    "subsToday": 0,
-   "viewsToday": 0
+   "viewsToday": 31
   }
  ],
  "ideas": {
@@ -116,7 +74,7 @@
      "hindumirror.com"
     ],
     "imageQuery": "Gita Mahotsav Kurukshetra Brahma Sarovar",
-    "image": null
+    "image": "https://www.bing.com/th?id=ONUT.5HLrdrrq_5URKlqEC6LhBA&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    },
    {
     "title": "Margazhi 16 Dec se: Tiruppavai aur Dhanurmasam ki kahani",
@@ -154,7 +112,7 @@
      "hindumirror.com"
     ],
     "imageQuery": "Dattatreya Jayanti",
-    "image": null
+    "image": "https://www.bing.com/th?id=ONUT.NntFF7-VGaqbkzrYAozA4A&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    }
   ],
   "tech": [
@@ -174,7 +132,7 @@
      "news.ycombinator.com"
     ],
     "imageQuery": "iPhone iOS zero-day exploit",
-    "image": null
+    "image": "https://www.bing.com/th?id=ONUT.4318JAJifPvP_LoRYwApzw&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    },
    {
     "title": "AI agents chhupana seekh rahe hain? METR ki study",
@@ -193,7 +151,7 @@
      "cryptobriefing.com"
     ],
     "imageQuery": "METR AI agents safety monitors",
-    "image": null
+    "image": "https://www.bing.com/th?id=ONUT.Bj3ldBLPVAGwI5APdoYB3g&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    },
    {
     "title": "OpenAI ka Beal's conjecture proof: sach ya daava?",
@@ -212,7 +170,7 @@
      "github.com/openai/math"
     ],
     "imageQuery": "OpenAI math proof Beal conjecture",
-    "image": null
+    "image": "https://www.bing.com/th?id=ONUT.xVanvqtkIsqrXuxI4MVQ6A&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    }
   ],
   "future": [
