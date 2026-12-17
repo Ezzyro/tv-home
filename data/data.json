@@ -1,5 +1,5 @@
 {
- "updated": 1797526822,
+ "updated": 1797541200,
  "youtube": [
   {
    "handle": "@TheGuyThatExplainsstuff",
@@ -51,18 +51,23 @@
      "d": "2026-12-17",
      "subs": 112,
      "views": 53893
+    },
+    {
+     "d": "2026-12-18",
+     "subs": 112,
+     "views": 53996
     }
    ],
    "latest": {
     "id": "6swFiKEEFPc",
     "title": "Pita ki shaadi ke liye gaddi chhod di! | Bhishma ki Pratigya | Mahabharath Part 2 #shorts",
     "published": "2026-12-15T19:53:15+00:00",
-    "views": 342,
+    "views": 382,
     "recent": [
      {
       "id": "6swFiKEEFPc",
       "published": "2026-12-15T19:53:15+00:00",
-      "views": 342
+      "views": 382
      },
      {
       "id": "gDddOii7cV8",
@@ -97,7 +102,7 @@
     ]
    },
    "subsToday": 0,
-   "viewsToday": 103
+   "viewsToday": 0
   }
  ],
  "ideas": {
