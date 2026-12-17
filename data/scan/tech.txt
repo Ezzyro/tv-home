@@ -1,103 +1,104 @@
 ### Hacker News front page (points · comments · age)
- 2275 pts 1130 c  20h  Researcher releases iOS zero-day after no response from Apple
-      https://github.com/lostfnm/hotd0g  https://news.ycombinator.com/item?id=50906571
-  926 pts  324 c  17h  OpenPilot 1.0
-      https://blog.comma.ai/openpilot1.0/  https://news.ycombinator.com/item?id=50909348
-  877 pts  299 c  12h  We call upon Congress to protect open source and open-weight A.I.
-      https://openintelligence.foundation/protect-open-models/  https://news.ycombinator.com/item?id=50913048
-  763 pts  204 c  12h  Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]
-      https://www.youtube.com/watch?v=1Lka-hNXP74  https://news.ycombinator.com/item?id=50912948
-  457 pts  138 c  14h  Gemini Decision 2
-      https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/  https://news.ycombinator.com/item?id=50911482
-  454 pts  164 c  21h  Go Contributions in the LLM Era
-      https://go.dev/blog/llm-era  https://news.ycombinator.com/item?id=50905666
-  399 pts  319 c   7h  I figured out how to handle cell phones in my classroom
-      https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved  https://news.ycombinator.com/item?id=50915069
-  375 pts  107 c  15h  Privacy and Security Notice: Health100 Personal Health Records Privacy Policy
-      https://www.health100.com/phr_privacy_policy  https://news.ycombinator.com/item?id=50910525
-  367 pts  292 c  18h  Ask HN: Are you using your co-workers vibecoded tools?
-        https://news.ycombinator.com/item?id=50908326
-  283 pts  316 c  14h  AI was cheap until we couldn't work without it
-      https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/  https://news.ycombinator.com/item?id=50911359
-  278 pts   44 c  21h  ZRuby: A Ruby Implementation in Zig
-      https://github.com/tenderlove/zruby  https://news.ycombinator.com/item?id=50906148
-  264 pts  182 c   9h  AI attack tools are making margin calls on tech debt
-      https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/  https://news.ycombinator.com/item?id=50914441
-  229 pts  119 c  20h  The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB
-      https://jo3-l.dev/posts/chonky-sdk/  https://news.ycombinator.com/item?id=50906767
-  157 pts   93 c   1h  10 years after "stop training radiologists", AI fails 81-93% of full CT reports
-      https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/  https://news.ycombinator.com/item?id=50917761
-  147 pts   75 c  11h  Way faster lossless compression with LLMs
-      https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/  https://news.ycombinator.com/item?id=50913660
-  139 pts   91 c  12h  Hospital closures cut patient mortality by shifting patients to better hospitals
-      https://www.aeaweb.org/articles?id=10.1257/aer.20231366  https://news.ycombinator.com/item?id=50912733
-  132 pts   42 c   8h  Elliptic Curve Discrete Logarithms in L[1/2] Time
-      https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026  https://news.ycombinator.com/item?id=50914594
-   95 pts   45 c   3h  North Korea behind 83% of global crypto theft in 2026, report says
-      https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/  https://news.ycombinator.com/item?id=50916849
-   86 pts   12 c   2h  Volumetric clouds in WebGL 2, rendered in real time in the browser
-      https://cloud-lab-lovis.vercel.app  https://news.ycombinator.com/item?id=50917360
-   83 pts   17 c   4d  Al Leong, 'Most Killed Man in Hollywood,' Dies at 74
-      https://www.usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007/  https://news.ycombinator.com/item?id=50869955
+ 2852 pts  695 c  12h  The end of Anna's Archive
+      https://annas-archive.gl/  https://news.ycombinator.com/item?id=50924202
+ 1154 pts  456 c   7h  Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving
+        https://news.ycombinator.com/item?id=50927980
+  994 pts  274 c  11h  Own Your Phone
+      https://www.ownyourphone.org/  https://news.ycombinator.com/item?id=50925154
+  678 pts  312 c  15h  Gemini Titanium
+      https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/  https://news.ycombinator.com/item?id=50921547
+  487 pts  121 c  16h  Opensky – Open-source alternative to OpenAI Skydive
+      https://github.com/saadkamal/opensky  https://news.ycombinator.com/item?id=50920909
+  482 pts  359 c  15h  Allstate has been attacked almost continuously by AI tools
+      https://www.allstate.com/serviceupdate  https://news.ycombinator.com/item?id=50921788
+  462 pts  218 c  17h  Micron and Apple expand partnership with American-made memory
+      https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/  https://news.ycombinator.com/item?id=50920167
+  457 pts  196 c  15h  AI undermines decades of research on effective problem solving
+      https://www.fast.ai/posts/2026-12-09-problem-finding/  https://news.ycombinator.com/item?id=50921804
+  412 pts  119 c  12h  Tapping Don't Allow did not stop an app from accessing camera in iOS
+      https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/  https://news.ycombinator.com/item?id=50924548
+  330 pts   85 c  12h  Redis confirms breach: 8.4 MB of backups from 26 customer databases taken
+      https://redis.io/blog/security-incident-redis-development-systems-122026/  https://news.ycombinator.com/item?id=50923985
+  319 pts   43 c   9h  Windscribe Is Leaving Canada
+      https://windscribe.com/blog/windscribe-is-leaving-canada/  https://news.ycombinator.com/item?id=50926931
+  308 pts  110 c   7h  Linux privilege escalation on every kernel from v4.20
+      https://seclists.org/oss-sec/2026/q4/1214  https://news.ycombinator.com/item?id=50928210
+  285 pts  111 c  11h  Gemini Live 1 and Gemini Live Duplex 1
+      https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/  https://news.ycombinator.com/item?id=50925298
+  246 pts   53 c   8h  Show HN: I'm 80 and built a wisdom playground with AI
+      https://wisdomtable.ai/  https://news.ycombinator.com/item?id=50927560
+  214 pts  126 c  11h  Upcoming Critical PHP Security Release
+      https://www.php.net/archive/2026.php  https://news.ycombinator.com/item?id=50925121
+  195 pts  143 c   3h  Condemn Alpöge and Anthropic's anti-scientific behavior
+      https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/  https://news.ycombinator.com/item?id=50930674
+  177 pts   60 c  15h  What's using all my System Data on iOS?
+      https://sebastian.io/blog/tracking-ios-storage-system-data  https://news.ycombinator.com/item?id=50921498
+  172 pts   77 c  11h  Muse Ember 1.1
+      https://dev.meta.ai/models/muse-ember  https://news.ycombinator.com/item?id=50925648
+  163 pts   79 c  11h  Xorg-Server 26.1.0
+      https://lists.x.org/archives/xorg-announce/2026-December/003775.html  https://news.ycombinator.com/item?id=50925118
+  160 pts   44 c  13h  SDR32 – A Modern RTL-SDR Alternative
+      https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative  https://news.ycombinator.com/item?id=50923155
 
 ### News feeds (newest first)
-  0h  [Phys.org] A crystal-based nuclear clock exhibits sustained 30-hour operation
-      https://phys.org/news/2026-12-crystal-based-nuclear-clock-sustained.html
-  0h  [Phys.org] California's landmark plastics law could prevent millions of tons of waste
-      https://phys.org/news/2026-12-california-landmark-plastics-law-millions.html
-  0h  [The Verge] Detroit can’t hide from Chinese cars forever
-      https://www.theverge.com/transportation/1057014/congress-ban-chinese-cars-ev-protectionism-privacy
-  0h  [The Verge] AI shopping is glitchy, messy, and maybe great for business
-      https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism
-  1h  [Phys.org] Airbnb data may help predict evictions, researchers find
-      https://phys.org/news/2026-12-airbnb-evictions.html
-  1h  [Gadgets360 (India)] Top Gadget Deals on Amazon India: Sonos Speaker, TP-Link Wi-Fi Extender, Shure Earphones, Smartwatches and More
-      https://www.gadgets360.com/others/features/top-gadget-deals-on-amazon-india-sonos-speaker-tp-link-wi-fi-extender-shure-earphones-smartwatches-and-more-12433799
-  1h  [Space.com] NASA's Roman Space Telescope could solve a mystery that the JWST couldn't: the universe's mysterious Little Red Dots
-      https://www.space.com/astronomy/james-webb-space-telescope/nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst-couldnt-the-universes-mysterious-little-red-dots
-  1h  [Gadgets360 (India)] O.M: Operation Mole OTT Release Date: When and Where to Watch Dhanush, Mammootty's Spy Action Thriller Online
-      https://www.gadgets360.com/entertainment/news/om-operation-mole-ott-release-date-when-and-where-to-watch-online-dhanush-netflix-12472519
-  1h  [Inc42 (India)] GenWorks Health Nets ₹65 Cr To Scale Healthcare Solutions Platform
-      https://inc42.com/buzz/genworks-health-nets-%e2%82%b965-cr-to-scale-healthcare-solutions-platform/
-  2h  [Gadgets360 (India)] Aakasamlo Oka Tara OTT Release Date: When and Where to Watch Dulquer Salmaan's Romantic Drama Film Online?
-      https://www.gadgets360.com/entertainment/news/aakasamlo-oka-tara-ott-release-date-cast-plot-when-where-to-watch-dulquer-salmaan-romantic-drama-film-online-12472421
-  2h  [Gadgets360 (India)] Triple-A Obtains Full Regulatory Licence in Dubai to Expand Stablecoin Payments
-      https://www.gadgets360.com/cryptocurrency/news/triple-a-obtains-full-regulatory-licence-in-dubai-to-expand-stablecoin-payments-crypto-regulation-uae-crypto-law-vara-vasps-12472411
-  2h  [Gadgets360 (India)] Xiaomi 18T Gets BIS Certification, Tipped to Feature MediaTek Dimensity 8600 Chipset
-      https://www.gadgets360.com/mobiles/news/xiaomi-18t-bis-certification-model-number-specifications-leak-12472392
-  2h  [Gadgets360 (India)] ENE Repeat OTT Release Date: When and Where to Watch Vishwak Sen's Telugu Buddy Comedy Online
-      https://www.gadgets360.com/entertainment/news/ene-repeat-ott-release-date-when-and-where-to-watch-online-netflix-12472352
-  2h  [Gadgets360 (India)] Google Introduces Lyria 4 With AI-Powered Song Planning, Granular Music Editing and Multilingual Vocals
-      https://www.gadgets360.com/ai/news/google-introduces-lyria-4-features-ai-powered-song-planning-music-editing-multilingual-vocals-12472203
-  2h  [Phys.org] Shared weak spots in pneumococcus strains could make existing antibiotics more effective
-      https://phys.org/news/2026-12-weak-pneumococcus-strains-antibiotics-effective.html
-  2h  [Phys.org] Embryos have a genetic cleanup crew, but environmental pH can disrupt its work
-      https://phys.org/news/2026-12-embryos-genetic-cleanup-crew-environmental.html
-  2h  [Phys.org] Chemical clue leads custom AI model to new family of superconductors
-      https://phys.org/news/2026-12-chemical-clue-custom-ai-family.html
-  2h  [Phys.org] When shape becomes signal: New study reveals how related proteins rewire their hidden communication networks
-      https://phys.org/news/2026-12-reveals-proteins-rewire-hidden-communication.html
-  2h  [MIT Tech Review] Introducing AI @ Work
-      https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/
-  2h  [Inc42 (India)] Bima Sugam Goes Live, Commences Motor Insurance Transactions In Beta
-      https://inc42.com/buzz/bima-sugam-goes-live-commences-motor-insurance-transactions-in-beta/
-  3h  [Phys.org] AI is changing life on college campuses, adding to concerns about student mental health
-      https://phys.org/news/2026-12-ai-life-college-campuses-adding.html
-  3h  [Gadgets360 (India)] HMD Solo 2 Could Launch Soon as Official-Looking Design Renders Surface Online
-      https://www.gadgets360.com/mobiles/news/hmd-solo-2-launch-tipped-design-colourway-specifications-features-12472030
-  3h  [Gadgets360 (India)] Meta Muse AI Agent Launched in India With Zomato, BookMyShow, MakeMyTrip Integrations
-      https://www.gadgets360.com/ai/news/meta-muse-ai-agent-launched-in-india-with-zomato-bookmyshow-makemytrip-more-12471988
-  3h  [Gadgets360 (India)] Motorola Signature 27 Goes on Sale in India; Available for as Low as Rs. 99,999 With Offers
-      https://www.gadgets360.com/mobiles/news/motorola-signature-27-sale-in-india-begins-price-offers-availability-12471816
-  3h  [Gadgets360 (India)] Nvidia Shield TV 2 Reportedly Spotted in YouTube Code; Could Launch Soon With 4GB RAM
-      https://www.gadgets360.com/smart-home/news/nvidia-shield-tv-2-launch-soon-android-code-youtube-reports-12471812
-  3h  [Phys.org] Pilot-scale ecological testbeds could pave way to deploying engineered microbes in the real world
-      https://phys.org/news/2026-12-scale-ecological-testbeds-pave-deploying.html
-  4h  [Gadgets360 (India)] NPCI's MyUPI AI-Powered Platform Now Available Exclusively Through Select UPI Apps: Check Full List
-      https://www.gadgets360.com/apps/news/npci-myupi-platform-now-available-in-supported-upi-apps-list-12471628
-  4h  [Gadgets360 (India)] HTC AI Pendant Spotted on FCC Website; Design, Offline Translation and Voice Cloning Features Leaked
-      https://www.gadgets360.com/ai/news/htc-ai-pendant-launch-tipped-certification-database-colour-options-design-features-12471643
-  4h  [Inc42 (India)] Aktoria Robotics Raises $6 Mn To Scale Robot Data Collection
-      https://inc42.com/buzz/aktoria-robotics-raises-6-mn-to-scale-robot-data-collection/
-  4h  [Gadgets360 (India)] Ethereum's Glamsterdam Upgrade Reaches Final Testing Stage With January Launch in Sight
-      https://www.gadgets360.com/cryptocurrency/news/ethereum-glamsterdam-upgrade-final-testing-stage-january-launch-crypto-adoption-updates-eth-foundation-12471481
+  0h  [Space.com] SpaceX launches classified mission to orbit for the U.S. Space Force (photos)
+      https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission
+  1h  [Inc42 (India)] Mamaearth Parent Honasa Consumer Hits All-Time High After ₹1,636 Cr Block Deal
+      https://inc42.com/buzz/mamaearth-parent-honasa-consumer-hits-all-time-high-after-%e2%82%b91636-cr-block-deal/
+  2h  [Gadgets360 (India)] OpenAI's GPT-6.3 Astra Guessed Phone PINs Without Seeing the Screen, Test Shows
+      https://www.gadgets360.com/ai/news/openai-gpt-6-3-astra-raises-privacy-concerns-after-phone-pin-test-12476223
+  2h  [NASA] APOD: 2026 December 17 – Geminids Between Winter Walnut Trees
+      https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/
+  2h  [Gadgets360 (India)] Samsung Galaxy S27 Ultra's Camera Bump Measurements Revealed in New Leak
+      https://www.gadgets360.com/mobiles/news/samsung-galaxy-s27-ultra-camera-bump-dimensions-leak-12476144
+  2h  [Inc42 (India)] D2C Jewellery Brand Jewelbox Raises $3.9 Mn To Scale Store Network
+      https://inc42.com/buzz/d2c-jewellery-brand-jewelbox-raises-3-9-mn-to-scale-store-network/
+  2h  [NASA] Terra’s Parting Shot
+      https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/
+  2h  [TechCrunch] How Higgsfield built a fast-growing business around AI video
+      https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/
+  2h  [Phys.org] As US wildfires become more destructive, research helps to protect and repair water systems
+      https://phys.org/news/2026-12-wildfires-destructive.html
+  2h  [Inc42 (India)] Fibe Parent Social Worth Technologies Lists At 2.18% Discount On BSE
+      https://inc42.com/buzz/fibe-parent-social-worth-technologies-lists-at-2-18-discount-on-bse/
+  3h  [Phys.org] Improving the consistency of lipid nanoparticles for RNA-based medicines
+      https://phys.org/news/2026-12-lipid-nanoparticles-rna-based-medicines.html
+  3h  [Phys.org] The link between protein synthesis errors and hereditary diseases is stronger than previously thought
+      https://phys.org/news/2026-12-link-protein-synthesis-errors-hereditary.html
+  3h  [Phys.org] What's killing Pacific Northwest's tree of life? Discovery helps explain the decline of yellow cedar
+      https://phys.org/news/2026-12-pacific-northwest-tree-life-discovery.html
+  3h  [Gadgets360 (India)] Redmi Note 17 5G Aura Edition India Price, Key Specs Leaked
+      https://www.gadgets360.com/mobiles/news/redmi-note-17-5g-aura-edition-watch-6-lite-price-in-india-key-specifications-leak-12475848
+  4h  [Gadgets360 (India)] OTT Releases This Week (Dec 14 - Dec 19): Ramayana, Call Me Bae Season 2, Chor Nikal Ke Bhaga 2, and More
+      https://www.gadgets360.com/entertainment/features/ott-releases-this-week-dec-14-dec-19-ramayana-call-me-bae-season-2-chor-nikal-ke-bhaga-2-and-more-12473049
+  4h  [Phys.org] AI helps map 180 million acres of Western Canada to test farming practices
+      https://phys.org/news/2026-12-ai-million-acres-western-canada.html
+  4h  [Phys.org] Scientists reveal supramolecular basis for how light energy may spill between photosystems
+      https://phys.org/news/2026-12-scientists-reveal-supramolecular-basis-energy.html
+  4h  [Phys.org] For guidance on fermenting vegetables, take YouTube advice with a grain of salt
+      https://phys.org/news/2026-12-guidance-fermenting-vegetables-youtube-advice.html
+  5h  [Inc42 (India)] Rapido’s Foodtech War, EV Market’s Next Frontier & More
+      https://inc42.com/buzz/rapidos-foodtech-war-ev-markets-next-frontier-more/
+  5h  [Phys.org] Green innovation setbacks can lead to export success, research finds
+      https://phys.org/news/2026-12-green-setbacks-export-success.html
+  5h  [Phys.org] Graduate student survey shows how AI is becoming part of epidemiology training
+      https://phys.org/news/2026-12-student-survey-ai-epidemiology.html
+  5h  [Phys.org] How environmental concern has reshaped tourism research over three decades
+      https://phys.org/news/2026-12-environmental-reshaped-tourism-decades.html
+  6h  [TechCrunch] Apple’s Vision Pro “feels like a dead product” to its own retail staff
+      https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/
+  6h  [Phys.org] Scientists reveal how Myo9b autoinhibition regulates RhoA activity and cell migration
+      https://phys.org/news/2026-12-scientists-reveal-myo9b-autoinhibition-rhoa.html
+  6h  [TechCrunch] Meta’s Muse can now make images and videos, so brace for holiday AI slop
+      https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/
+  6h  [Phys.org] Prison assaults and self-harm fall on wings run by specially trained and recruited officers
+      https://phys.org/news/2026-12-prison-assaults-fall-wings-specially.html
+  6h  [Phys.org] Before you wish on a star, check out December's supermoon
+      https://phys.org/news/2026-12-star-december-supermoon.html
+  6h  [Phys.org] Adding just one electron to copper ions creates a versatile catalyst that remains stable even in water
+      https://phys.org/news/2026-12-adding-electron-copper-ions-versatile.html
+  7h  [TechCrunch] Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive
+      https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/
+  7h  [Phys.org] Company's 'weakest lens' can hold back its market value, study finds
+      https://phys.org/news/2026-12-company-weakest-lens.html
+(feeds that failed: PIB Science (India))

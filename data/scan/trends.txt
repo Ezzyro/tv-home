@@ -1,69 +1,67 @@
 
 ### Google daily search trends (IN) - 10 items
-- fc barcelona joao cancelo  [10000+ searches]  16 Dec 2026 04:00
-    news: When and where to watch Zaragoza v FC Barcelona
-    news: Real Zaragoza 0-3 Barcelona (16 Dec, 2026) Game Analysis
-- ఇండియన్ ప్రీమియర్ లీగ్  [2000+ searches]  16 Dec 2026 04:00
-    news: బెన్‌ స్టోక్స్‌కు రూ.14 కోట్లు |
-    news: ఐపీఎల్ 2027 మినీ వేలాన్ని నడిపించే మల్లికా సాగర్ ఎవరంటే?
-- jack edwards cricketer  [200+ searches]  16 Dec 2026 04:00
-    news: Red-hot Edwards and Philippe steer Sydney Sixers to comfortable win over Brisbane Heat
-    news: Cricket world in awe over stunning moment only ever seen twice before in BBL history
-- nahid rana  [50000+ searches]  16 Dec 2026 03:50
-    news: IPL 2027 Auction: Squads As They Happen
-    news: IPL Auction 2027 Live Streaming: When and where to watch the auction live on TV and online in India
-- वाशिंगटन सुंदर  [500+ searches]  16 Dec 2026 03:50
-    news: विश्व कप से पहले मैच जीतना और सर्वश्रेष्ठ क्रिकेट खेलना जरूरी: वाशिंगटन सुंदर
-    news: IND vs SL 2nd ODI LIVE: रोहित शर्मा के बाद ईशान-सुंदर भी लौटे पवेलियन, भारत का लाइव स्कोर 350 के पार
-- രോഹിത് ശര്മ  [500+ searches]  16 Dec 2026 03:50
-    news: 150 കടന്ന് രോഹിത് ശർമയുടെ കുതിപ്പ്, ക്യാപ്റ്റൻ ശുഭ്മൻ ഗില്‍ അർധ സെഞ്ചറി നേടി പുറത്ത്, വേഗം മടങ്ങി കോലി
-    news: ശ്രീലങ്കക്കെതിരെ ലോക റെക്കോർഡ്; ചരിത്രം കുറിച്ച് ഹിറ്റ്മാൻ
-- കെ.കെ. രമ  [500+ searches]  16 Dec 2026 03:50
-    news: ഞാൻ സജിനിയെ വിളിച്ചിരുന്നു, കെ.കെ.രമയുടെ സന്ദർശനത്തിൽ രാഷ്ട്രീയ അർത്ഥമില്ലെന്ന് അറിയിച്ചിട്ടുണ്ട്- പി.ജയരാജൻ |
-    news: കൊല്ലപ്പെട്ട സിപിഎം നേതാവ് സി വി ധന്‍രാജിന്റെ ഭാര്യയെ സന്ദര്‍ശിച്ച് കെ കെ രമ എംഎല്‍എ
-- ஏர் இந்தியா  [200+ searches]  16 Dec 2026 03:50
-    news: நாட்டிலேயே முதல்முறையாக ஏர்பஸ் ஏ350-1000 விமானத்தை வாங்கிய ஏர் இந்தியா! சிறப்புகள் என்னென்ன?
-    news: 90 நிமிடம்... தாஜ்மஹால் மீது 3,850 அடி உயரத்தில் பறந்து அசத்திய ஏர் இந்தியாவின் முதல் ஏர்பஸ் A350-1000 விமானம்
-- डंपिंग  [200+ searches]  16 Dec 2026 03:50
-    news: ड्रैगन की चाल पर भारत की लगाम! चीनी कॉपर केबल पर लगी $86/Km की एंटी-डंपिंग ड्यूटी, 5 साल तक वसूला जाएगा शुल्क
-    news: Antidumping Duty : भारत ने दिया चीन को झटका, कॉपर डेटा केबल पर 5 साल लगेगा एंटी डंपिंग शुल्क
-- jakhar  [200+ searches]  16 Dec 2026 03:50  <-- niche
-    news: Gujarat gurdwara row: AAP Govt moves resolution in Punjab Assembly against demolition of Sikh shrine
-    news: Sikh community takes out protest rally in Jammu over Gurudwara demolition in Gujarat
+- बिहार सरकार  [200+ searches]  16 Dec 2026 22:50
+    news: आर्थिक परिषद में सर्वेश कुमार विशेष आमंत्रित सदस्य मनोनीत
+    news: कौन हैं बिहार आर्थिक सलाहकार परिषद की अध्यक्ष प्राची मिश्रा?
+- avengers doomsday film critique  [200+ searches]  16 Dec 2026 22:50
+    news: C’est quoi l’Infinity Vision, la seule technologie qui permet de voir Avengers Doomsday en intégralité ?
+    news: 5 films vietnamiens qui sont « sous oxygène »
+- తెలంగాణ ప్రభుత్వం  [200+ searches]  16 Dec 2026 22:50
+    news: Hyderabad Metro Rail: మెట్రో ప్రభుత్వ పరం
+    news: ఎల్ అండ్ టీ నుంచి హెచ్ఎంఆర్ఎల్ చేతికి హైదరాబాద్ మెట్రో
+- samuk  [200+ searches]  16 Dec 2026 22:50
+    news: Akshay Kumar's Samuk First Look Introduces A Terrifying Alia, Fans Call It An Indian Predator
+    news: Akshay Kumar’s ‘Samuk’ introduces a mysterious monstrous creature in strange new world
+- गौतम गंभीर  [1000+ searches]  16 Dec 2026 22:40
+    news: VIDEO: कोच गंभीर ने बढ़ाया हाथ, लेकिन बिना रुके आगे बढ़ गए सिराज! क्या टीम इंडिया के ड्रेसिंग रूम में सबकुछ सह
+    news: Fact Check: रोहित शर्मा ने नहीं मिलाया गौतम गंभीर से हाथ, जानें क्या है वायरल वीडियो
+- anna archive  [200+ searches]  16 Dec 2026 22:30
+    news: Anna’s Archive shuts down following suspected enforcement action
+    news: Piracy database Anna’s Archive says it is locked out of servers and likely to “end”
+- qwen 4  [500+ searches]  16 Dec 2026 22:20
+    news: 刚刚，谷歌全新模型Gemini Titanium上线
+    news: Fortinet公布Gemini Titanium测试的出色结果：FTNT能否突破$181.9？
+- टाटा स्टील  [200+ searches]  16 Dec 2026 22:20
+    news: शेयर बाजार में लगातार तीसरे दिन गिरावट, सेंसेक्स 923 अंक टूटा
+    news: शेयर मार्केट फिर लाल, सेंसेक्स 83000 के नीचे, 5 मिनट में ₹1 लाख करोड़ डूबे | Tap to know more | Inshorts
+- சம்பளம்  [2000+ searches]  16 Dec 2026 22:10
+- silver prices india december 17  [500+ searches]  16 Dec 2026 22:10
+    news: Gold extends slide to 5th session, falls Rs 500; silver remains steady
+    news: Gold Rate Today, December 17: Check 24K, 22K And 18K Gold Prices In Mumbai, Delhi, Chennai, Bengaluru And Hyde
 
 ### X (Twitter) India - top now, and staying power over the last 24 hourly lists
-Right now: #RohitSharma | #IPLAuction2027 | #VineetMittal | Siddharth Joon | #CriminalCongress | #INDvSL | Sonny Baker | Dan Lawrence | Tom Curran | YUNG THE COMPLETE PLAYER | Samant Jakhar | Pathirana | रोहित शर्मा | Mumbai Indians | Chinnaswamy
+Right now: #SAMUK | #AvengersDoomsday | #CapriGlobalGrowthStory | संजय निषाद | #IndiaEUTradeDeal | #TulsiPujanDiwas | निषाद पार्टी | श्री हरि विष्णु | निषाद समाज | Akshay Kumar | काकोरी ट्रेन | राधा केली कुंज आश्रम | Environmental Protection | Benefits Of Tulsi | यूरोपीय संघ
 Strongest over the day (hours in the list):
-- छत्तीसगढ़ विधानसभा  [18 h]
-- #VijayDiwas  [13 h]
-- Liam Livingstone  [17 h]
-- QAZI SLAYED MEDIA ROUND  [11 h]
-- एकता कपूर  [16 h]
-- भारतीय सेना  [12 h]
-- PAID MEDIA AGAINST SCOUT  [9 h]
-- GRABFOOD AND WILLIAMEST  [14 h]
-- Ben Stokes  [16 h]
-- श्री गणेश  [10 h]  <-- niche
-- BB20 BELONGS TO ARISHFA  [9 h]
-- गणपति बप्पा  [9 h]
-- Aslan  [12 h]
-- #NBFC_CapriGlobal_InGrowth  [7 h]
-- Anil Kapoor  [9 h]
-- #BastiBoleManishMishra  [7 h]
-- Cancelo  [8 h]
+- Brussels  [25 h]
+- Watch Sa News YtChannel  [17 h]
+- सुरक्षा अभियान  [19 h]
+- #असली_गौ_रक्षक_SantRampalJi  [12 h]  <-- niche
+- #IndiaEUTradeDeal  [13 h]
+- #AvengersDoomsday  [13 h]
+- #IPLAuction2027  [10 h]
+- Siddharth Joon  [13 h]
+- यूरोपीय संघ  [18 h]
+- विशाल शेड  [15 h]
+- Mother of All Deals  [17 h]
+- India and the European Union  [12 h]
+- SCOUT VS ENTIRE PAID MEDIA  [9 h]
+- Sonny Baker  [11 h]
+- श्री हरि विष्णु  [8 h]
+- Nahid Rana  [11 h]
+- Mumbai Indians  [9 h]
+- #CongratulationsDrReddy  [7 h]
+- Gemini Titanium  [8 h]
+- Dan Lawrence  [11 h]
+- श्री लक्ष्मी नारायण  [8 h]
 - Pathirana  [7 h]
-- भारतीय सशस्त्र  [8 h]
-- #IPLAuction2027  [9 h]
-- #1971Genocide  [6 h]
-- #RESPECTNAMJOON  [7 h]
-- Mumbai Indians  [7 h]
-- Rebel Star  [9 h]
-- Rotten Tomatoes  [8 h]
-- #IndiaUSTradeDeal  [5 h]
-- Skydive  [9 h]
-- #KINGTRAILER  [5 h]
-- #ReplaceMovieNameWithAunty  [6 h]
-- SCOUT OUTSHINES THE HATE  [5 h]
+- कमल किशोर शर्मा  [13 h]
+- #VijayIsExposed  [6 h]
+- #STAKExDRAKE  [6 h]
+- Chandigarh  [11 h]
+- रोहित शर्मा  [11 h]
+- #JusticeReturnsToJnK  [6 h]
+- Belgium  [9 h]
+- Ben Stokes  [8 h]
 
 ### On-niche right now (check each before using)
-- श्री गणेश
+- #असली_गौ_रक्षक_SantRampalJi
