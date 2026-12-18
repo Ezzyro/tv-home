@@ -1,98 +1,98 @@
 {
-  "generated": "2026-12-17T07:10:00+05:30",
+  "generated": "2026-12-18T07:15:00+05:30",
   "by": "Morning research (Sonnet)",
   "myth": [
     {
-      "title": "Gita Jayanti 20 Dec: Kurukshetra ka Gita Mahotsav",
-      "hook": "Gita ka janmdin aur Mokshada Ekadashi ek hi din — Kurukshetra mein is baar kya ho raha hai?",
-      "why": "Calendar hit in 3 days · Gita Mahotsav Kurukshetra 5–25 Dec, opened 14 Dec · most calendars say Sun 20 Dec",
+      "title": "Gita Jayanti 20 Dec: sirf 2 din baaki, Gita kab boli gayi?",
+      "hook": "Gita ka janmdin Mokshada Ekadashi par hai — Krishna ne Arjun ko yeh kab aur kyun sunayi?",
+      "why": "Calendar hit in 2 days · Gita Mahotsav Kurukshetra runs to 25 Dec · several sites agree on Sun 20 Dec · signal: date now 2 days away",
       "facts": [
-        "Most calendars: Gita Jayanti = Mokshada Ekadashi, Sun 20 Dec 2026 (one calendar says 27 Dec; likely an error)",
-        "Tradition: Krishna taught the Gita to Arjuna at Kurukshetra (Mahabharata, Bhishma Parva)",
-        "11th International Gita Mahotsav runs 5–25 Dec at Brahma Sarovar; Jyotisar Tirtha hosts events too"
+        "Gita Jayanti = Mokshada Ekadashi, Sun 20 Dec 2026; New Delhi tithi runs 10:09 PM 19 Dec to 8:14 PM 20 Dec",
+        "Some calendars may list 19 Dec for other cities; check Drik Panchang for your city",
+        "Tradition: Krishna taught the Gita to Arjuna at Kurukshetra (Mahabharata, Bhishma Parva)"
       ],
-      "window": "Calendar · post by 17–18 Dec",
+      "window": "Calendar · post by 18–19 Dec",
       "score": 9,
-      "sources": ["tribuneindia.com", "earlytimes.in", "internationalgitamahotsav.in"],
-      "imageQuery": "Gita Mahotsav Kurukshetra Brahma Sarovar"
+      "sources": ["hindufestivalhub.com", "hindumirror.com", "internationalgitamahotsav.in"],
+      "imageQuery": "Gita Jayanti Kurukshetra"
     },
     {
-      "title": "Sankashti Chaturthi 26 Dec: Ganpati ka vrat kyun?",
-      "hook": "\"Shri Ganesh\" aur \"Ganpati Bappa\" phir trend mein — saal ka aakhri Sankashti vrat kab aur kyun?",
-      "why": "\"श्री गणेश\" 10 h + \"गणपति बप्पा\" 9 h in X India trends · Sankashti Chaturthi in 9 days · Drik Panchang",
+      "title": "Tulsi Pujan Diwas 25 Dec: Vrinda aur Vishnu ki kahani",
+      "hook": "Tulsi sirf paudha nahi — Puranon mein Vrinda ka shraap aur Vishnu ka Shaligram roop kyun juda hai?",
+      "why": "\"Tulsi Pujan Diwas\" + \"Benefits Of Tulsi\" + \"श्री हरि विष्णु\" 8 h in X India trends · observance in 7 days",
       "facts": [
-        "Drik Panchang (New Delhi): Akhuratha Sankashti Chaturthi on Sat 26 Dec 2026, moonrise about 8:19 PM",
-        "Chaturthi tithi begins 8:04 PM on 26 Dec and runs to 5:12 PM on 27 Dec, per Drik Panchang",
-        "Date depends on city moonrise: Delhi 26 Dec, but one source says Kolkata 27 Dec"
+        "Tulsi Pujan Diwas falls on Fri 25 Dec 2026, a fixed-date observance, per Wikipedia and other sites",
+        "Padma, Skanda and Shiva Puranas tell of Vrinda and Jalandhara; versions differ on how Tulsi came to be",
+        "Tulsi Vivah is the older tithi-based ritual (Kartik); the 25 Dec observance's origin claims are disputed"
       ],
-      "window": "Calendar · post by 24–25 Dec",
-      "score": 7,
-      "sources": ["drikpanchang.com", "dharmasthan.in", "devpunya.com"],
-      "imageQuery": "Ganesh Sankashti Chaturthi"
+      "window": "Calendar · post by 22–24 Dec",
+      "score": 8,
+      "sources": ["en.wikipedia.org", "vedantu.com", "eternalraga.com"],
+      "imageQuery": "Tulsi plant puja"
     },
     {
-      "title": "Datta Jayanti 23 Dec: Dattatreya ke 24 guru kaun the?",
-      "hook": "Ek avadhut ne kabootar, ajgar aur dharti ko bhi guru bana liya — 24 gurus ki kahani kya hai?",
-      "why": "Calendar hit in 6 days · 23 Dec per dharmayana.in, hindumirror.com, kaalapanchang.com · Margashirsha Purnima",
+      "title": "Ramayana: Part One OTT par, par kahani asli kya hai?",
+      "hook": "Ramayana: Part One ghar aa gayi — par Valmiki Ramayana mein Ram ka vanvaas kyun hua tha?",
+      "why": "Ramayana in Gadgets360 OTT list this week · Republic World: JioHotstar 17 Dec as paid add-on · one source only",
       "facts": [
-        "Datta Jayanti: Wed 23 Dec 2026, Margashirsha Purnima; tithi 10:47 AM 23 Dec to 6:57 AM 24 Dec, per one source",
-        "Some regional calendars (Kolkata, Chennai) give the morning of 24 Dec; check Drik Panchang for your city",
-        "Bhagavata Purana, Skandha 11: an avadhuta tells King Yadu of his nature gurus; tradition says Dattatreya"
+        "Reports say Ramayana: Part One (Ranbir Kapoor, Sai Pallavi, Yash) streams on JioHotstar from 17 Dec 2026",
+        "Reports say it is a paid add-on, not in the standard plan; listing runs 3h22m, 7 min longer than theatrical",
+        "Story source: Valmiki Ramayana, Ayodhya Kanda tells of Rama's exile; subscription timing is unconfirmed"
       ],
-      "window": "Calendar · post by 21–22 Dec",
+      "window": "Developing · post by 19–20 Dec",
       "score": 6,
-      "sources": ["dharmayana.in", "hindumirror.com", "kaalapanchang.com"],
-      "imageQuery": "Dattatreya Jayanti"
+      "sources": ["republicworld.com", "gadgets360.com"],
+      "imageQuery": "Ramayana Part One Ranbir Kapoor"
     }
   ],
   "tech": [
     {
-      "title": "Hotd0g iOS zero-day: Apple 140 din chup, ab public",
-      "hook": "Ek researcher ne unpatched iPhone exploit public kar diya — Apple ne 140 din mein kya kiya?",
-      "why": "HN 2275 pts 20 h (was 1129 pts yesterday) · reported to Apple 24 Jul 2026, per researcher · no Apple reply in coverage",
+      "title": "Anna's Archive band: servers lock, 'end' ka ailaan",
+      "hook": "Duniya ki sabse badi shadow library achanak offline — kya sach mein hamesha ke liye khatam?",
+      "why": "HN 2852 pts 12 h · Google India \"anna archive\" 200+ searches · MediaNama, Cybernews, Gizmodo cover it",
       "facts": [
-        "Researcher 'lostfnm' released the 'Hotd0g' iOS sandbox escape on GitHub after reporting it to Apple on 24 Jul",
-        "It needs a malicious app already installed; reports say no remote or zero-click use and no in-the-wild attacks",
-        "Reports say iOS 27.3 security notes do not mention it; affected versions are the researcher's claim"
+        "Anna's Archive went offline on 16 Dec 2026 after its team lost access to its servers",
+        "Operators suspect an enforcement action, but no authority has claimed responsibility, per reports",
+        "Team says most data is backed up by volunteers; any unsigned claim to speak for it is fraud"
+      ],
+      "window": "Breaking · post within 1–2 days",
+      "score": 9,
+      "sources": ["medianama.com", "cyberinsider.com", "gizmodo.com"],
+      "imageQuery": "Anna's Archive shutdown"
+    },
+    {
+      "title": "Gemini Titanium: Google ka cyber AI jo sabko nahi milega",
+      "hook": "Google ne aisa AI banaya jo 100+ zero-day dhoondh nikalta hai — par use becha nahi jayega. Kyun?",
+      "why": "HN 678 pts 15 h · \"Gemini Titanium\" 8 h in X India trends · TechCrunch, CyberScoop, Google blog",
+      "facts": [
+        "Google announced Gemini Titanium on 16 Dec 2026, limited to vetted partners via 'Fairwind Beacon'",
+        "Google says it found 140 unknown Chromium bugs; a 48-hour outside test reportedly found 100+ zero-days",
+        "Most benchmark claims come from Google and partners; reports note no independent reproduction yet"
       ],
       "window": "Breaking · post within 1–2 days",
       "score": 8,
-      "sources": ["techzine.eu", "cyberinsider.com", "news.ycombinator.com"],
-      "imageQuery": "iPhone iOS zero-day exploit"
+      "sources": ["blog.google", "techcrunch.com", "cyberscoop.com"],
+      "imageQuery": "Google Gemini Titanium"
     },
     {
-      "title": "Rtings ne pakda: TV firmware mein test ka naam!",
-      "hook": "TV ko pata chal jata hai ki review ho raha hai? LG ke firmware mein Rtings ka naam mila!",
-      "why": "HN 763 pts 12 h · covered by TechSpot, Notebookcheck, mlq.ai · LG, Samsung, TCL, Hisense firmware referenced Rtings",
+      "title": "GPT-6.3 Astra ne PIN guess kiya? 5 mein se 4 clips",
+      "hook": "Kya AI sirf video dekhkar aapke phone ka PIN guess kar sakta hai? Ek chhota test kya kehta hai?",
+      "why": "Gadgets360 2 h · mlq.ai, TweakTown, IBTimes cover · small 5-clip test, no OpenAI statement found",
       "facts": [
-        "Rtings says firmware in LG, Samsung, TCL and Hisense TVs referenced its name and tests",
-        "LG's judder fix reportedly vanished when Rtings changed the test's black background to dark gray",
-        "LG says the code was not built just for Rtings; Hisense denies targeted optimizations; Samsung's fix held up"
+        "A viral test by Intelligence put the right PIN in the top 10 guesses in 4 of 5 clips, per reports",
+        "Clips showed the phone's back and hand only; reports say no phone security was bypassed",
+        "It is a tiny sample with unclear method; I found no OpenAI statement confirming the result"
       ],
-      "window": "Developing · 1–3 days",
-      "score": 7,
-      "sources": ["techspot.com", "notebookcheck.net", "mlq.ai"],
-      "imageQuery": "Rtings TV testing LG"
-    },
-    {
-      "title": "Meta Muse India mein: Zomato, BookMyShow ke saath AI agent",
-      "hook": "Meta ka naya AI agent India aaya — khana, movie aur trip, sab ek chat mein?",
-      "why": "Gadgets360 3 h · Business Standard, TNW cover · launched 16 Dec 2026 on iOS · about 20 partners · WhatsApp 500M+ users",
-      "facts": [
-        "Meta launched Muse in India on 16 Dec 2026, on iOS first; Android is due later, per reports",
-        "Reports list Zomato, BookMyShow, MakeMyTrip, Swiggy and ixigo among about 20 partner brands",
-        "Paid plan prices differ by outlet (from Rs 1,099 vs Rs 1,599 a month); check Meta before quoting"
-      ],
-      "window": "Breaking · post within 1–2 days",
+      "window": "Developing · post within 1–3 days",
       "score": 6,
-      "sources": ["business-standard.com", "thenextweb.com", "gadgets360.com"],
-      "imageQuery": "Meta Muse AI agent India"
+      "sources": ["gadgets360.com", "mlq.ai", "tweaktown.com"],
+      "imageQuery": "OpenAI GPT-6.3 Astra"
     }
   ],
   "future": [
     { "date": "20 Dec", "title": "Gita Jayanti + Mokshada Ekadashi", "note": "Gita Mahotsav at Kurukshetra runs to 25 Dec" },
     { "date": "23 Dec", "title": "Datta Jayanti", "note": "Margashirsha Purnima; some calendars say 24 Dec morning" },
-    { "date": "26 Dec", "title": "Sankashti Chaturthi", "note": "Year's last; moonrise about 8:19 PM Delhi, 27 Dec in Kolkata" },
-    { "date": "Jan 2027", "title": "Ethereum Glamsterdam upgrade", "note": "Reports say final testing, January launch in sight" }
+    { "date": "25 Dec", "title": "Tulsi Pujan Diwas", "note": "Fixed-date observance; Tulsi Vivah is the older Kartik ritual" },
+    { "date": "26 Dec", "title": "Sankashti Chaturthi", "note": "Year's last; Delhi moonrise about 8:19 PM, Kolkata may be 27 Dec" }
   ]
 }
