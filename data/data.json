@@ -1,5 +1,5 @@
 {
- "updated": 1797644051,
+ "updated": 1797659419,
  "youtube": [
   {
    "handle": "@TheGuyThatExplainsstuff",
@@ -63,49 +63,7 @@
      "views": 54074
     }
    ],
-   "latest": {
-    "id": "d9SmsknnOlQ",
-    "title": "Bhishma ko maarne ke liye khud ko jala diya! | Amba ki kahani | Mahabharath Part 3 #shorts",
-    "published": "2026-12-18T23:22:47+00:00",
-    "views": 4,
-    "recent": [
-     {
-      "id": "d9SmsknnOlQ",
-      "published": "2026-12-18T23:22:47+00:00",
-      "views": 4
-     },
-     {
-      "id": "6swFiKEEFPc",
-      "published": "2026-12-15T19:53:15+00:00",
-      "views": 388
-     },
-     {
-      "id": "gDddOii7cV8",
-      "published": "2026-12-03T16:12:35+00:00",
-      "views": 32
-     },
-     {
-      "id": "Ml0RvDhAzUU",
-      "published": "2026-12-01T15:21:23+00:00",
-      "views": 2187
-     },
-     {
-      "id": "AH7hQHyTnQA",
-      "published": "2026-11-30T15:01:01+00:00",
-      "views": 53
-     },
-     {
-      "id": "e4P0pxmuIqs",
-      "published": "2026-11-30T14:30:12+00:00",
-      "views": 42
-     },
-     {
-      "id": "c3uuDj7CWgA",
-      "published": "2026-11-29T14:30:18+00:00",
-      "views": 389
-     }
-    ]
-   },
+   "latest": null,
    "subsToday": 0,
    "viewsToday": 0
   }
