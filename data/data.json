@@ -1,5 +1,5 @@
 {
- "updated": 1797641173,
+ "updated": 1797644051,
  "youtube": [
   {
    "handle": "@TheGuyThatExplainsstuff",
@@ -111,61 +111,62 @@
   }
  ],
  "ideas": {
-  "generated": "2026-12-18T07:15:00+05:30",
+  "generated": "2026-12-19T07:10:00+05:30",
   "by": "Morning research (Sonnet)",
   "myth": [
    {
-    "title": "Gita Jayanti 20 Dec: sirf 2 din baaki, Gita kab boli gayi?",
-    "hook": "Gita ka janmdin Mokshada Ekadashi par hai — Krishna ne Arjun ko yeh kab aur kyun sunayi?",
-    "why": "Calendar hit in 2 days · Gita Mahotsav Kurukshetra runs to 25 Dec · several sites agree on Sun 20 Dec · signal: date now 2 days away",
+    "title": "Gita Jayanti 20 Dec: Kurukshetra mein Gita kab boli gayi?",
+    "hook": "Kal Gita ka janmdin hai — Arjun ne dhanush kyun rakh diya aur Krishna ne kya kaha?",
+    "why": "Calendar hit in 1 day (Sun 20 Dec) · several sites agree · Gita Mahotsav Kurukshetra 5–25 Dec · yesterday's pick, date now 1 day away",
     "facts": [
-     "Gita Jayanti = Mokshada Ekadashi, Sun 20 Dec 2026; New Delhi tithi runs 10:09 PM 19 Dec to 8:14 PM 20 Dec",
-     "Some calendars may list 19 Dec for other cities; check Drik Panchang for your city",
-     "Tradition: Krishna taught the Gita to Arjuna at Kurukshetra (Mahabharata, Bhishma Parva)"
+     "Gita Jayanti = Mokshada Ekadashi, Sun 20 Dec 2026; Delhi tithi 10:09 PM 19 Dec to 8:14 PM 20 Dec",
+     "Some regional calendars say 19 Dec; check Drik Panchang for your city",
+     "11th International Gita Mahotsav runs 5–25 Dec 2026 at Brahma Sarovar, Kurukshetra"
     ],
-    "window": "Calendar · post by 18–19 Dec",
+    "window": "Calendar · post by 19–20 Dec",
     "score": 9,
     "sources": [
+     "drikpanchang.com",
      "hindufestivalhub.com",
-     "hindumirror.com",
-     "internationalgitamahotsav.in"
+     "hindumirror.com"
     ],
     "imageQuery": "Gita Jayanti Kurukshetra",
     "image": "https://www.bing.com/th?id=ONUT.kfDmrtHrESR8ZMjn_FbgpA&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    },
    {
-    "title": "Tulsi Pujan Diwas 25 Dec: Vrinda aur Vishnu ki kahani",
-    "hook": "Tulsi sirf paudha nahi — Puranon mein Vrinda ka shraap aur Vishnu ka Shaligram roop kyun juda hai?",
-    "why": "\"Tulsi Pujan Diwas\" + \"Benefits Of Tulsi\" + \"श्री हरि विष्णु\" 8 h in X India trends · observance in 7 days",
+    "title": "Datta Jayanti 23 Dec: Dattatreya ke 24 guru kaun the?",
+    "hook": "Ek hi sant ne 24 guru banaye — kisi se paani, kisi se kabootar se seekha. Kaun the woh?",
+    "why": "Calendar hit in 4 days (Wed 23 Dec) · Drik Panchang + 3 other sites agree · Margashirsha Purnima period",
     "facts": [
-     "Tulsi Pujan Diwas falls on Fri 25 Dec 2026, a fixed-date observance, per Wikipedia and other sites",
-     "Padma, Skanda and Shiva Puranas tell of Vrinda and Jalandhara; versions differ on how Tulsi came to be",
-     "Tulsi Vivah is the older tithi-based ritual (Kartik); the 25 Dec observance's origin claims are disputed"
+     "Datta Jayanti: Wed 23 Dec 2026; Drik Panchang Purnima tithi 10:47 AM 23 Dec to 6:57 AM 24 Dec",
+     "Dattatreya is a Puranic figure; Datta Jayanti falls in Margashirsha Purnima, per Wikipedia and others",
+     "Local observance can differ by a day; check your city's panchang"
     ],
-    "window": "Calendar · post by 22–24 Dec",
+    "window": "Calendar · post by 21–22 Dec",
     "score": 8,
     "sources": [
-     "en.wikipedia.org",
-     "vedantu.com",
-     "eternalraga.com"
+     "drikpanchang.com",
+     "kaalapanchang.com",
+     "hindumirror.com"
     ],
-    "imageQuery": "Tulsi plant puja",
-    "image": "https://www.bing.com/th?id=ORMS.a4f9f5635448d1bfb664d1e73dc012eb&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+    "imageQuery": "Dattatreya Jayanti",
+    "image": "https://www.bing.com/th?id=ONUT.NntFF7-VGaqbkzrYAozA4A&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    },
    {
-    "title": "Ramayana: Part One OTT par, par kahani asli kya hai?",
-    "hook": "Ramayana: Part One ghar aa gayi — par Valmiki Ramayana mein Ram ka vanvaas kyun hua tha?",
-    "why": "Ramayana in Gadgets360 OTT list this week · Republic World: JioHotstar 17 Dec as paid add-on · one source only",
+    "title": "Ramayana Part One extended cut JioHotstar par: asli kahani?",
+    "hook": "Ranbir ki Ramayana ab JioHotstar par aa gayi — par Valmiki Ramayana mein Ram vanvaas kyun gaye?",
+    "why": "Ramayana Part One OTT 17 Dec on JioHotstar · BusinessToday, The Week, ETV Bharat agree · extended cut, paid rental",
     "facts": [
-     "Reports say Ramayana: Part One (Ranbir Kapoor, Sai Pallavi, Yash) streams on JioHotstar from 17 Dec 2026",
-     "Reports say it is a paid add-on, not in the standard plan; listing runs 3h22m, 7 min longer than theatrical",
-     "Story source: Valmiki Ramayana, Ayodhya Kanda tells of Rama's exile; subscription timing is unconfirmed"
+     "Reports say extended cut of Ramayana: Part One streams on JioHotstar from 17 Dec 2026 as a paid rental",
+     "Theatrical release was 5 Nov 2026; Part Two is slated for Diwali 2027, per reports",
+     "Story source: Valmiki Ramayana, Ayodhya Kanda tells of Rama's exile"
     ],
-    "window": "Developing · post by 19–20 Dec",
-    "score": 6,
+    "window": "Developing · post by 19–21 Dec",
+    "score": 7,
     "sources": [
-     "republicworld.com",
-     "gadgets360.com"
+     "businesstoday.in",
+     "theweek.in",
+     "etvbharat.com"
     ],
     "imageQuery": "Ramayana Part One Ranbir Kapoor",
     "image": "https://www.bing.com/th?id=ONUT.qoLiQ1Lz49zYg6JQrZHwSQ&pid=News&w=900&h=1200&c=7&rs=1&p=0"
@@ -173,61 +174,61 @@
   ],
   "tech": [
    {
-    "title": "Anna's Archive band: servers lock, 'end' ka ailaan",
-    "hook": "Duniya ki sabse badi shadow library achanak offline — kya sach mein hamesha ke liye khatam?",
-    "why": "HN 2852 pts 12 h · Google India \"anna archive\" 200+ searches · MediaNama, Cybernews, Gizmodo cover it",
+    "title": "Mistral 5 Nano aur Flash: open AI, Haiku 5.5 se takkar?",
+    "hook": "Mistral ne do open-weight AI models utare — ek ek GPU par chal jaata hai. Kya yeh Chinese AI ko rok payega?",
+    "why": "HN 1191 pts 12 h · TechCrunch, SiliconANGLE, Mistral blog cover it · launched 17 Dec · benchmarks are Mistral's own claims",
     "facts": [
-     "Anna's Archive went offline on 16 Dec 2026 after its team lost access to its servers",
-     "Operators suspect an enforcement action, but no authority has claimed responsibility, per reports",
-     "Team says most data is backed up by volunteers; any unsigned claim to speak for it is fraud"
+     "Mistral 5 Nano and Flash launched in preview on 17 Dec 2026; open weights under Mistral's own licence",
+     "Nano has 95B total, 7B active parameters; Flash has 422B total, 24B active, per reports",
+     "Mistral says Flash beats Claude Haiku 5.5; these claims are not independently verified"
     ],
     "window": "Breaking · post within 1–2 days",
     "score": 9,
     "sources": [
-     "medianama.com",
-     "cyberinsider.com",
-     "gizmodo.com"
+     "mistral.ai",
+     "techcrunch.com",
+     "siliconangle.com"
     ],
-    "imageQuery": "Anna's Archive shutdown",
-    "image": "https://www.bing.com/th?id=ONUT.M9UQd9ui8TALqOyd_nv4LQ&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+    "imageQuery": "Mistral AI Mistral 5",
+    "image": "https://www.bing.com/th?id=ORMS.e680e1320a00f549b046af33ea69f8aa&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    },
    {
-    "title": "Gemini Titanium: Google ka cyber AI jo sabko nahi milega",
-    "hook": "Google ne aisa AI banaya jo 100+ zero-day dhoondh nikalta hai — par use becha nahi jayega. Kyun?",
-    "why": "HN 678 pts 15 h · \"Gemini Titanium\" 8 h in X India trends · TechCrunch, CyberScoop, Google blog",
+    "title": "Google Search ab 30 results ke baad login maangta hai",
+    "hook": "Google par page 4 kholo toh login maangta hai — kya yeh scraping rokne ke liye hai ya kuch aur?",
+    "why": "HN 445 pts 30 h · Android Authority, BusinessToday, Search Engine Roundtable cover it · Google gave a statement",
     "facts": [
-     "Google announced Gemini Titanium on 16 Dec 2026, limited to vetted partners via 'Fairwind Beacon'",
-     "Google says it found 140 unknown Chromium bugs; a 48-hour outside test reportedly found 100+ zero-days",
-     "Most benchmark claims come from Google and partners; reports note no independent reproduction yet"
+     "Signed-out desktop users see a sign-in prompt from page 4, i.e. results 31 onward, per reports",
+     "Google says it regularly takes steps to protect services from spam and abuse",
+     "Tests suggest it is desktop-only; mobile browsers did not show it, per The Verge and Android Authority"
     ],
     "window": "Breaking · post within 1–2 days",
     "score": 8,
     "sources": [
-     "blog.google",
-     "techcrunch.com",
-     "cyberscoop.com"
+     "seroundtable.com",
+     "androidauthority.com",
+     "businesstoday.in"
     ],
-    "imageQuery": "Google Gemini Titanium",
-    "image": "https://www.bing.com/th?id=ONUT.HkSEVH5ISvrW0CKtQFzKkw&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+    "imageQuery": "Google Search sign in",
+    "image": "https://www.bing.com/th?id=ONUT.uRBw8j15TwSD0O4k0BxvPg&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    },
    {
-    "title": "GPT-6.3 Astra ne PIN guess kiya? 5 mein se 4 clips",
-    "hook": "Kya AI sirf video dekhkar aapke phone ka PIN guess kar sakta hai? Ek chhota test kya kehta hai?",
-    "why": "Gadgets360 2 h · mlq.ai, TweakTown, IBTimes cover · small 5-clip test, no OpenAI statement found",
+    "title": "1Password autofill ne leak kiye naam, email, card digits",
+    "hook": "Ek webpage bina click ke aapka naam aur email jaan sakta tha — woh bhi password manager se. Kaise?",
+    "why": "HN 414 pts 13 h · many outlets cover Terra Security report · patch partial · no standalone 1Password advisory found",
     "facts": [
-     "A viral test by Intelligence put the right PIN in the top 10 guesses in 4 of 5 clips, per reports",
-     "Clips showed the phone's back and hand only; reports say no phone security was bypassed",
-     "It is a tiny sample with unclear method; I found no OpenAI statement confirming the result"
+     "Terra Security disclosed on 17 Dec 2026 that autofill menu exposed saved names, emails and card digits",
+     "Reports say card digits and names are patched; emails still leak on default settings",
+     "Fix: turn off 'Show emails and usernames in autofill suggestions' in Autofill & save settings"
     ],
-    "window": "Developing · post within 1–3 days",
-    "score": 6,
+    "window": "Breaking · post within 1–2 days",
+    "score": 7,
     "sources": [
-     "gadgets360.com",
-     "mlq.ai",
-     "tweaktown.com"
+     "terra.security",
+     "dev.to",
+     "adaptd.ai"
     ],
-    "imageQuery": "OpenAI GPT-6.3 Astra",
-    "image": "https://www.bing.com/th?id=ONUT._3JHfsqJmeV-BHnwvPNJ5Q&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+    "imageQuery": "1Password autofill leak",
+    "image": "https://www.bing.com/th?id=ONUT.vVVKQIIgzbqCHc_Q7Zo3ug&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    }
   ],
   "future": [
@@ -239,7 +240,7 @@
    {
     "date": "23 Dec",
     "title": "Datta Jayanti",
-    "note": "Margashirsha Purnima; some calendars say 24 Dec morning"
+    "note": "Drik Panchang lists Wed 23 Dec; local observance can differ"
    },
    {
     "date": "25 Dec",
@@ -249,7 +250,7 @@
    {
     "date": "26 Dec",
     "title": "Sankashti Chaturthi",
-    "note": "Year's last; Delhi moonrise about 8:19 PM, Kolkata may be 27 Dec"
+    "note": "One calendar lists 26 Dec; check Drik Panchang for your city"
    }
   ]
  }
