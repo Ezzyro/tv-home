@@ -1,11 +1,11 @@
 {
- "updated": 1797628513,
+ "updated": 1797641173,
  "youtube": [
   {
    "handle": "@TheGuyThatExplainsstuff",
    "subs": 112,
    "views": 54074,
-   "videos": 29,
+   "videos": 30,
    "spark": [
     {
      "d": "2026-12-09",
@@ -64,11 +64,16 @@
     }
    ],
    "latest": {
-    "id": "6swFiKEEFPc",
-    "title": "Pita ki shaadi ke liye gaddi chhod di! | Bhishma ki Pratigya | Mahabharath Part 2 #shorts",
-    "published": "2026-12-15T19:53:15+00:00",
-    "views": 388,
+    "id": "d9SmsknnOlQ",
+    "title": "Bhishma ko maarne ke liye khud ko jala diya! | Amba ki kahani | Mahabharath Part 3 #shorts",
+    "published": "2026-12-18T23:22:47+00:00",
+    "views": 4,
     "recent": [
+     {
+      "id": "d9SmsknnOlQ",
+      "published": "2026-12-18T23:22:47+00:00",
+      "views": 4
+     },
      {
       "id": "6swFiKEEFPc",
       "published": "2026-12-15T19:53:15+00:00",
@@ -77,7 +82,7 @@
      {
       "id": "gDddOii7cV8",
       "published": "2026-12-03T16:12:35+00:00",
-      "views": 31
+      "views": 32
      },
      {
       "id": "Ml0RvDhAzUU",
@@ -98,11 +103,6 @@
       "id": "c3uuDj7CWgA",
       "published": "2026-11-29T14:30:18+00:00",
       "views": 389
-     },
-     {
-      "id": "1jRMH3fzMx8",
-      "published": "2026-11-29T08:03:11+00:00",
-      "views": 1437
      }
     ]
    },
