@@ -1,103 +1,104 @@
 ### Hacker News front page (points · comments · age)
- 2419 pts  493 c  36h  Internet Friends
-      https://xkcd.com/3338/  https://news.ycombinator.com/item?id=50924121
- 1786 pts  511 c  34h  Own Your Phone
-      https://www.ownyourphone.org/  https://news.ycombinator.com/item?id=50925154
- 1413 pts  393 c  16h  Bill C-22's passage is a generational mistake
-      https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake  https://news.ycombinator.com/item?id=50936183
- 1191 pts  318 c  12h  Mistral 5 Nano and Flash
-      https://mistral.ai/news/mistral-5/  https://news.ycombinator.com/item?id=50940325
-  888 pts  516 c  15h  Goodbye Electron: Native desktop and web on Rune
-      https://opencode.ai/changelog/v2.6.0  https://news.ycombinator.com/item?id=50936753
-  677 pts  267 c  16h  Ask HN: Google disabled my company's billing mail out of the blue
-        https://news.ycombinator.com/item?id=50936177
-  561 pts  220 c  26h  Unshredding the Epstein Files
-      https://thijs.net/posts/epstein-files-unshredded  https://news.ycombinator.com/item?id=50930817
-  554 pts  325 c  13h  Claude Conjectures
-      https://www.anthropic.com/conjectures  https://news.ycombinator.com/item?id=50938868
-  506 pts  347 c  25h  Reflections on xkcd's “Internet Friends”
-      https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/  https://news.ycombinator.com/item?id=50931374
-  445 pts  244 c  30h  Google Search now forcing login after 30 results
-      https://www.seroundtable.com/google-search-login-30-results-42783.html  https://news.ycombinator.com/item?id=50928360
-  414 pts  203 c  13h  1Password autofill leaked name, email and partial card numbers
-      https://www.terra.security/blog/1leak-1password-autofill-leak  https://news.ycombinator.com/item?id=50939439
-  332 pts  100 c  10h  Keycloak authentication bypass/account takeover vulnerability
-      https://nvd.nist.gov/vuln/detail/cve-2026-127227  https://news.ycombinator.com/item?id=50942394
-  326 pts  348 c  18h  UK House of Lords to be scrapped in Burnham's 10-year plan
-      https://www.bbc.co.uk/news/live/c6n4e8gd77yrt  https://news.ycombinator.com/item?id=50934614
-  240 pts   35 c  10h  Magnolia, a free post-quantum CA operated in Europe
-      https://blog.magnolia-ca.eu/hello/  https://news.ycombinator.com/item?id=50942178
-  235 pts  100 c  16h  CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection
-      https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp  https://news.ycombinator.com/item?id=50936130
-  214 pts   57 c  33h  Evolving a Coding Font for Astigmatism
-      https://healeycodes.com/evolving-a-coding-font-for-astigmatism  https://news.ycombinator.com/item?id=50926093
-  202 pts   92 c  24h  Gmail "Send as" for third-party accounts is staying
-      https://support.google.com/mail/answer/17101213?hl=en  https://news.ycombinator.com/item?id=50931799
-  191 pts   76 c  13h  Go 1.28 Release Candidate is released
-      https://go.dev/doc/go1.28  https://news.ycombinator.com/item?id=50938897
-  162 pts   24 c  16h  BX3D Engine for NES
-      https://www.bxfoundry.com/bx3d/  https://news.ycombinator.com/item?id=50935913
-  128 pts   44 c  11h  Mojo v1.3.0
-      https://mojolang.org/releases/v1.3.0/  https://news.ycombinator.com/item?id=50940786
+ 1004 pts  293 c  12h  Anna's Archive Torrent Swarm Triage
+      https://project-elyx.github.io/ATor/  https://news.ycombinator.com/item?id=50955002
+  655 pts  540 c  14h  Gemini Helium
+      https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/  https://news.ycombinator.com/item?id=50953587
+  621 pts  371 c  14h  Anthropic's Rattle Language
+      https://github.com/anthropics/rattle  https://news.ycombinator.com/item?id=50953345
+  438 pts  137 c   9h  Muse Glimmer 1.5
+      https://dev.meta.ai/models/muse-glimmer  https://news.ycombinator.com/item?id=50957517
+  424 pts  193 c  14h  GPT‑Live‑1.2 with full-duplex video
+      https://openai.com/index/introducing-gpt-live-1-2/  https://news.ycombinator.com/item?id=50953208
+  423 pts   79 c  12h  British tax agency was hacked and never told 8.5M people their data was stolen
+      https://therecord.media/british-tax-agency-hacked-and-never-told-victims  https://news.ycombinator.com/item?id=50955223
+  394 pts   92 c   7h  Three bugs in Anthropic's verified Rattle parser
+      https://modulovalue.com/blog/bugs-in-a-verified-parser/  https://news.ycombinator.com/item?id=50958822
+  322 pts  303 c   8h  GTA VI Now Playable at 30 FPS on Linux
+      https://portwatch-vi.xyz/  https://news.ycombinator.com/item?id=50957790
+  302 pts  256 c   4h  Expanding our safeguards on AI research
+      https://www.anthropic.com/news/expanding-safeguards-ai-research  https://news.ycombinator.com/item?id=50960304
+  293 pts  186 c   9h  New versions of CockroachDB are going to be closed source
+      https://www.cockroachlabs.com/blog/source-code-protection/  https://news.ycombinator.com/item?id=50957123
+  275 pts  119 c  16h  The Future of Libjpeg-Turbo
+      https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959  https://news.ycombinator.com/item?id=50951802
+  259 pts   85 c  10h  Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)
+      https://github.com/V3sr/chonk.cpp  https://news.ycombinator.com/item?id=50956530
+  259 pts   18 c  12h  Swarmholler: Search Anna's Archive and other book and paper catalogs offline
+      https://github.com/emberian/swarmholler  https://news.ycombinator.com/item?id=50954980
+  236 pts   92 c   8h  Immich v4.0
+      https://immich.app/blog/v4.0.0-release  https://news.ycombinator.com/item?id=50957839
+  226 pts   90 c   9h  Redis confirms GitHub breach: Hijacked accounts hit signing key
+      https://knoxcall.com/blog/article/redis-github-breach-package-signing-key  https://news.ycombinator.com/item?id=50957204
+  226 pts   36 c  10h  Bongo Cat
+      https://bongo.cat/  https://news.ycombinator.com/item?id=50956647
+  194 pts   40 c  15h  Run Gemma 4 faster on desktop with new LiteRT accelerators
+      https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/  https://news.ycombinator.com/item?id=50952346
+  135 pts   80 c   5h  Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook
+      https://weirdware.io/aurora/cyberpunk-performance.html  https://news.ycombinator.com/item?id=50960211
+  125 pts   94 c  13h  Academic Conferences Are Overloaded. Peer Review Is Broken
+      https://rohan.padhye.org/posts/peer-review-is-broken.html  https://news.ycombinator.com/item?id=50953837
+  121 pts   37 c   3h  Ask HN: How can one help improve open models?
+        https://news.ycombinator.com/item?id=50960937
 
 ### News feeds (newest first)
-  1h  [Inc42 (India)] Moody’s Cuts Ola Consumer’s Rating To Lowest Grade After $66 Mn Loan Default
-      https://inc42.com/buzz/moodys-cuts-ola-consumers-rating-to-lowest-grade-after-66-mn-loan-default/
-  1h  [Gadgets360 (India)] OpenAI's First Hardware Device Tipped to Launch in H1 2027; Screenless Design, ChatGPT Integration Expected
-      https://www.gadgets360.com/ai/news/openai-screenless-ai-speaker-expected-launch-timeline-features-report-12481343
-  1h  [Gadgets360 (India)] OnePlus Turbo 7 Pro Launched With Snapdragon 8 Gen 5 SoC, 185Hz Display: Price, Specifications
-      https://www.gadgets360.com/mobiles/news/oneplus-turbo-7-pro-price-launch-sale-date-features-specifications-12481429
-  1h  [Inc42 (India)] ‘Not For Sale’: Cashfree Rejects Reports Of Paytm Acquisition Talks
-      https://inc42.com/buzz/not-for-sale-cashfree-rejects-reports-of-paytm-acquisition-talks/
-  1h  [NASA] APOD: 2026 December 18 – Candidate GRB Lens Pair
-      https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/
-  1h  [Gadgets360 (India)] Google Nest Cam With Floodlight (Wired, 2nd Gen) Tipped to Launch With 2K Video Support, Gemini Features
-      https://www.gadgets360.com/smart-home/news/google-wired-nest-cam-with-floodlight-code-development-report-12481260
-  1h  [NASA] A Gold View of the Blue Planet
-      https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/
-  1h  [Inc42 (India)] Sugar.fit Raises $17 Mn From Bertelsmann To Expand Diabetes, Obesity Care
-      https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/
-  2h  [Inc42 (India)] Atomberg Lists At 31% Premium Over IPO Price on NSE
-      https://inc42.com/buzz/atomberg-lists-at-31-premium-over-ipo-price-on-nse/
-  2h  [Inc42 (India)] OYO Parent PRISM Makes Stock Market Debut At 3.85% Premium To IPO Price
-      https://inc42.com/buzz/oyo-parent-prism-makes-stock-market-debut-at-3-85-premium-to-ipo-price/
-  2h  [Phys.org] Researcher takes second-ever eDNA sample at the North Pole
-      https://phys.org/news/2026-12-edna-sample-north-pole.html
-  3h  [Phys.org] GLP‑1 drugs are forcing retailers to overhaul return policies for clothes
-      https://phys.org/news/2026-12-glp1-drugs-retailers-overhaul-policies.html
-  3h  [Gadgets360 (India)] OnePlus Turbo 7 Launches With a Massive 10,000mAh Battery: Price, Specs
-      https://www.gadgets360.com/mobiles/news/oneplus-turbo-7-price-launch-specifications-features-12480929
-  3h  [Phys.org] In the art of apologizing, timing matters
-      https://phys.org/news/2026-12-art.html
-  3h  [Phys.org] There's no way to 'de‑extinct' lost species—and it distracts from the urgency of saving living ones
-      https://phys.org/news/2026-12-deextinct-lost-species-distracts-urgency.html
-  4h  [Phys.org] What actually prevents school gun violence? Public health research points beyond door locks and security cameras
-      https://phys.org/news/2026-12-school-gun-violence-health-door.html
-  4h  [Inc42 (India)] Indian Gaming In 2027, ixigo Checks Into Yatra & More
-      https://inc42.com/buzz/indian-gaming-in-2027-ixigo-checks-into-yatra-more/
-  4h  [Phys.org] AI and celestial mechanics turn brief asteroid sightings into initial orbit estimates
-      https://phys.org/news/2026-12-ai-celestial-mechanics-asteroid-sightings.html
-  4h  [The Verge] Meta’s massive AI data center is putting Congress’ new permitting law to the test
-      https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law
-  4h  [Phys.org] Mining to meet tech and data centers' insatiable need for critical minerals is fueling river pollution around the world
-      https://phys.org/news/2026-12-tech-centers-insatiable-critical-minerals.html
-  5h  [Phys.org] Could hungry Martian microbes be breathing in the Red Planet's thin air?
-      https://phys.org/news/2026-12-hungry-martian-microbes-red-planet.html
-  5h  [TechCrunch] Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it
-      https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/
-  5h  [Phys.org] Crowdfunding hype vs. expert opinion: Who really spots the winning startups?
-      https://phys.org/news/2026-12-crowdfunding-hype-expert-opinion-startups.html
-  5h  [TechCrunch] India’s deep tech ambitions collide with its VCs’ risk appetite
-      https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/
-  5h  [Phys.org] How does trust arise? Modeling social decisions with limited data
-      https://phys.org/news/2026-12-social-decisions-limited.html
-  5h  [Phys.org] Cruelty toward wild animals exposes power struggles and political motives
-      https://phys.org/news/2026-12-cruelty-wild-animals-exposes-power.html
-  6h  [Phys.org] 'Exomoons' thought to orbit planets beyond the solar system could be places to look for alien life
-      https://phys.org/news/2026-12-exomoons-thought-orbit-planets-solar.html
-  6h  [Phys.org] Some Twitch chats resemble Joyce's streams of consciousness
-      https://phys.org/news/2026-12-twitch-chats-resemble-joyce-streams.html
-  6h  [Phys.org] FDA approves first blood test to detect over 50 cancers—but caveats about its effectiveness remain
-      https://phys.org/news/2026-12-fda-blood-cancers-caveats-effectiveness.html
-  6h  [Phys.org] Conversational AI tool makes it easier to learn what proteins do
-      https://phys.org/news/2026-12-conversational-ai-tool-easier-proteins.html
+  2h  [Gadgets360 (India)] Year-End Special 2026: My 5 Best Tech Purchases of the Year
+      https://www.gadgets360.com/smart-home/features/best-tech-purchases-of-2026-lg-microwave-oneplus-nord-buds-4-cult-massage-gun-12462526
+  2h  [ScienceDaily] Honeybee semen contains a secret weapon against a deadly parasite
+      https://www.sciencedaily.com/releases/2026/12/261217005639.htm
+  3h  [Inc42 (India)] From Skillmatics To Country Delight — Indian Startups Raised Over $253 Mn This Week
+      https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/
+  3h  [Phys.org] Most small near-Earth asteroids are spinning wildly fast
+      https://phys.org/news/2026-12-small-earth-asteroids-wildly-fast.html
+  3h  [TechCrunch] Cybersecurity leaders are not alright
+      https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/
+  3h  [ScienceDaily] How powerful forces near Japan helped rip Baja California away from Mexico
+      https://www.sciencedaily.com/releases/2026/12/261214215233.htm
+  4h  [Gadgets360 (India)] Year-End Special 2026: The 5 Best Games I Played This Year
+      https://www.gadgets360.com/games/guide/year-end-special-2026-best-games-of-the-year-12483972
+  4h  [Inc42 (India)] Semicon 2.0: MeitY Issues Guidelines For Chip Design Incentives
+      https://inc42.com/buzz/semicon-2-0-meity-issues-guidelines-for-chip-design-incentives/
+  4h  [Phys.org] IRS Direct File helped taxpayers but ended due to industry opposition, shifting political priorities
+      https://phys.org/news/2026-12-irs-taxpayers-due-industry-opposition.html
+  5h  [Phys.org] How a bacterial motor captures proteins during membrane translocation
+      https://phys.org/news/2026-12-bacterial-motor-captures-proteins-membrane.html
+  5h  [TechCrunch] What Colossal didn’t say about its dire wolves
+      https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/
+  6h  [Phys.org] East Asia sees more heat waves followed by heavy rainfall
+      https://phys.org/news/2026-12-east-asia-heavy-rainfall.html
+  6h  [The Verge] Linux app support fixes one of the Googlebooks’ biggest problems
+      https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab
+  6h  [TechCrunch] a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse
+      https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/
+  7h  [Ars Technica] Chemists turn carbon dioxide from the air into recyclable plastic
+      https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/
+  7h  [Phys.org] Bat wings do double duty in flight, generating lift and regulating heat loss
+      https://phys.org/news/2026-12-wings-duty-flight-generating-loss.html
+  7h  [The Verge] ChatGPT’s Skydive voice control is now on Windows
+      https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control
+  7h  [Phys.org] El Niño flooding submerges Paraguayan village, displaces thousands nationwide
+      https://phys.org/news/2026-12-el-nio-submerges-paraguayan-village.html
+  7h  [Phys.org] What is fluctuation engineering? How light in the dark can reshape materials
+      https://phys.org/news/2026-12-fluctuation-dark-reshape-materials.html
+  7h  [Ars Technica] PBS station learned “important lessons” after losing access to 50TB of data
+      https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/
+  7h  [Phys.org] Kerr effect in interfacial water estimated to be several times as strong as in bulk water
+      https://phys.org/news/2026-12-kerr-effect-interfacial-strong-bulk.html
+  7h  [Phys.org] From auroras to ice: A possible pathway toward life's chemical beginnings
+      https://phys.org/news/2026-12-auroras-ice-pathway-life-chemical.html
+  7h  [The Verge] FTC and DOJ say that reverse acquihires need to go through antitrust review
+      https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust
+  8h  [TechCrunch] Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates
+      https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/
+  8h  [Phys.org] Forget 'The Odyssey'—follow the true story of 10,000 Greek mercenaries fighting for their lives across ancient Persia
+      https://phys.org/news/2026-12-odyssey-true-story-greek-mercenaries.html
+  8h  [Phys.org] UV laser pulses open a cobalt cage and let water in
+      https://phys.org/news/2026-12-uv-laser-pulses-cobalt-cage.html
+  8h  [TechCrunch] EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension
+      https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/
+  8h  [Phys.org] Shakespeare excerpts from 'Much Ado About Nothing' discovered in late 16th-century 'notebook'
+      https://phys.org/news/2026-12-shakespeare-excerpts-ado-late-16th.html
+  8h  [Phys.org] We excavated fireplaces deep in the Gulf of Carpentaria and found evidence of Indonesian seafarers from 275 years ago
+      https://phys.org/news/2026-12-excavated-fireplaces-deep-gulf-carpentaria.html
+  8h  [Space.com] 'Dune: Part Three' vs 'Dune: Messiah': The 5 biggest changes between the movie and the book
+      https://www.space.com/entertainment/space-movies-shows/dune-part-three-vs-dune-messiah-the-5-biggest-changes-between-the-movie-and-the-book
+(feeds that failed: NASA, PIB Science (India))

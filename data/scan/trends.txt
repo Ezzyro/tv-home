@@ -1,67 +1,70 @@
 
 ### Google daily search trends (IN) - 10 items
-- amritsar  [200+ searches]  17 Dec 2026 22:10
-    news: Amritsar blast: Massive explosion rocks Tarn Taran Road, two injured; shops and nearby buildings damaged
-    news: Massive blast tears through building in Amritsar’s Tarn Taran, 2 shops reduced to rubble
-- रॉबिन मिंज  [200+ searches]  17 Dec 2026 22:00
-    news: IPL 2027 नीलामी में नहीं बिके खिलाड़ियों की सूची: आर्यवीर सहवाग और डेवोन कॉनवे समेत कई बड़े नाम शामिल
-    news: IPL 2027 ऑक्शन का सबसे बड़ा शॉक, आर्यवीर सहवाग रहे अनसोल्ड, 30 लाख की बेस प्राइस पर भी नहीं मिला खरीदार
-- खेळाडू  [200+ searches]  17 Dec 2026 22:00
-    news: Matheesha Pathirana IPL Auction : IPL च्या लिलावात 28 कोटी मोजले, इतिहास बदलून टाकला पण मुंबई इंडियन्स
-    news: IPL 2027: रोहित पुन्हा कॅप्टन, ताफ्यात अर्शदीप-पथिरानाची एन्ट्री! सहाव्या जेतेपदासाठी कशी असेल मुंबई इंडियन्सच
-- நமச்சிவாயம்  [200+ searches]  17 Dec 2026 22:00
-    news: தனித்து ஆட்சி! புதுச்சேரியில் விரைவில் பா.ஜ.,: நமச்சிவாயம் அறிவிப்பால் பரபரப்பு
-    news: புதுச்சேரி பேரவைத் தலைவா் பதவியை பாஜகவுக்குத் தான் ஒதுக்கவேண்டும்: அமைச்சா் ஆ. நமச்சிவாயம்
-- ట్రాఫిక్  [200+ searches]  17 Dec 2026 21:50
-    news: Traffic police | రాంగ్ రూట్‌లో వచ్చిన వ్యక్తి బైక్ కీస్ లాక్కొని చిత‌క‌బాదిన ట్రాఫిక్ పోలీస్ : వీడియో
-    news: ఓఆర్ఆర్ ప్రయాణికులకు అలర్ట్.. మరీ నెమ్మదిగా వెళ్లినా ఫైన్!
-- real madrid football  [5000+ searches]  17 Dec 2026 21:50
-    news: Real Ávila 1-3 Real Madrid (18 Dec, 2026) Game Analysis
-    news: Mourinho: “The team performed well, in the sense of playing a serious match”
-- cat 2026  [200+ searches]  17 Dec 2026 21:50
-    news: CAT 2026 Final Answer Key Tomorrow; Three Questions Accepted After Objection Review
-    news: How CAT normalisation may affect men and women candidates differently
-- तस्करी  [200+ searches]  17 Dec 2026 21:50
-- scott mctominay  [200+ searches]  17 Dec 2026 21:50  <-- niche
-    news: McTominay red-carded for bloody brawl as Fiorentina oust Napoli from Coppa Italia
-    news: Napoli 1-1 Fiorentina (4-5 pen): Scott McTominay apologises after first-ever red card
-- കീറോണ് പൊള്ളാര്ഡ്  [200+ searches]  17 Dec 2026 21:50
-    news: ‘മുംബൈ എന്നും എന്റെ വീട്’: 16 വർഷത്തെ ബന്ധത്തിന് വിരാമമിട്ട് പൊള്ളാർഡ്; ഇനി പുതിയ ‘ഇന്നിങ്സ്’
-    news: മുംബൈ ഇന്ത്യന്‍സില്‍ നിന്ന് പാഡ് അഴിച്ച് ഇതിഹാസം!
+- விளையாட்டு  [200+ searches]  18 Dec 2026 21:50
+    news: 2030 காமன்வெல்த் போட்டி: அமித் ஷா தலைமையில் அமைச்சா்கள் குழு
+    news: காமன்வெல்த் விளையாட்டு குழுவின் தலைவராக அமித் ஷா நியமனம்
+- బ్యాంక్ సెలవు  [500+ searches]  18 Dec 2026 21:40  <-- niche
+    news: బ్యాంకులు బంద్‌! వరుస సెలవులు..
+    news: Bank holidays : బ్యాంకు కస్టమర్లకు అలర్ట్! వచ్చే వారంలో బ్యాంకులకు 4 రోజుల పాటు సెలవులు.. | Hindustan Times Te
+- மதுரை  [200+ searches]  18 Dec 2026 21:40
+    news: மதுரை நகை கொள்ளை வழக்கு - நிஷாந்தின் நீதிமன்றக் காவல் நீட்டிப்பு
+    news: தனிஷ்க் கொள்ளையில் "அந்த" பையில் என்ன இருந்தது? 34 நாள் சிறைக்குப் பின் நிஷாந்த் அப்பாவுக்கு ஜாமீன்!
+- jacky  [1000+ searches]  18 Dec 2026 21:30
+    news: ‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang
+    news: Hundreds attend funeral of Jacky Jie Cai Liang as family calls for love, not hate
+- india vs sri lanka (dec 19, 2026) international cricket council pre match breakdown and analysis  [2000+ searches]  18 Dec 2026 21:30
+    news: IND vs SL 2026/27, IND vs SL 3rd ODI Match Preview - Sri Lanka seek a slice of history in Ahmedabad decider
+    news: Improving Sri Lanka eye big scalp of under-pressure India | Cricket
+- అమరావతి  [200+ searches]  18 Dec 2026 21:30
+    news: అమరావతి పై మారిన వైసీపీ స్టాండ్, కొత్త సంకేతాలు...!?
+    news: Video : JAC Leader Reacts to Jagan Mentioning Amaravati | వామ్మో..జగన్ నోట అమరావతి పేరు వింటే
+- ലക്ഷദ്വീപ്  [200+ searches]  18 Dec 2026 21:30
+    news: ആന്ത്രോത്ത് ദ്വീപിൽ 90 ദിവസത്തേക്ക് നിരോധനാജ്ഞ പ്രഖ്യാപിച്ച് ലക്ഷദ്വീപ് ഭരണകൂടം; പ്രതിഷേധങ്ങൾക്ക് വിലക്ക് | ഭക
+    news: ലക്ഷദ്വീപിൽ പരിശോധന കർശനമാക്കി; ബേപ്പൂർ, മംഗളൂരു തുറമുഖങ്ങളിൽനിന്നുള്ള ചരക്കുനീക്കം പ്രതിസന്ധിയിൽ
+- isha ambani  [100+ searches]  18 Dec 2026 21:30
+    news: Isha Ambani makes a graceful ethnic fashion statement in ₹68,500 silk kurta set featuring intricate gota and m
+    news: The Year In Indian Celebrity Style: 2026’s Most Memorable Red Carpet Fashion Moments
+- ಕರ್ನಾಟಕ  [500+ searches]  18 Dec 2026 21:20
+    news: ಟಬುಗೆ ಮನೆ ಕೊಡಿಸಿದ್ದೆ, ಆಕೆಯ ಜೊತೆ ರಿಲೇಷನ್‌ಷಿಪ್‌ನಲ್ಲಿದ್ದೆ: ಮೊದಲ ಬಾರಿಗೆ ಒಪ್ಪಿಕೊಂಡ ನಟ ನಾಗಾರ್ಜುನ
+    news: 'ನಾನು ಆಕೆಗಾಗಿ ಒಂದು ಮನೆಯನ್ನು ಖರೀದಿಸಿದ್ದೆ': ನಟಿ ತಬು ಜೊತೆಗಿನ ಸಂಬಂಧ ಕುರಿತ ವದಂತಿಗಳ ಬಗ್ಗೆ ಮೌನ ಮುರಿದ ನಾಗಾರ್ಜುನ!
+- भविष्य  [200+ searches]  18 Dec 2026 21:20
+    news: बाल्यकाल के संस्कार ही जीवन के भविष्य की दिशा तय करते हैं
+    news: सरवाड़: ‘संस्कार, अनुशासन और एकाग्रता से संवरता है विद्यार्थियों का भविष्य’
 
 ### X (Twitter) India - top now, and staying power over the last 24 hourly lists
-Right now: #TradeDealHattrick | #CapriGlobalRisingNBFC | #DharmRaksha | गुरु घासीदास | #DeraSachaSauda | #GuruRandhawa | Nishkam Sewa | आसनसोल कोयला | सतनाम पंथ | US and the EU | दीपक बाली | भिखारी ठाकुर | पंजाबी सिंगर गुरु रंधावा | नितिन कोहली | अल्पसंख्यक अधिकार
+Right now: ठाकुर रोशन सिंह | #TheOriginator | राम प्रसाद बिस्मिल | #GoaLiberationDay | हनुमान बेनीवाल | गोवा मुक्ति | Wonder Drug | Tulsi Pujan Diwas | अशफाक उल्ला खां | शनि देव | Travis Head | #HJS_Rajat_Jayanti | #GodMorningSaturday | गुरु गोबिंद सिंह | #RamPrasadBismil
 Strongest over the day (hours in the list):
-- Thor  [25 h]
-- नरेश मीणा  [22 h]
-- Loki  [25 h]
-- संजय निषाद  [16 h]
-- VOTE FOR QAZI  [14 h]
-- TROPHY KA HAQDAAR SCOUT  [13 h]
-- निषाद समाज  [21 h]
-- #SAMUK  [11 h]
-- VOTE GULLU MAKE HISTORY  [13 h]
-- #IndiaEUTradeDeal  [11 h]
-- Epstein  [19 h]
-- YUNG NEEDS YOUR VOTE  [12 h]
-- MAKE SCOUT WIN WITH VOTE  [10 h]
-- KING ADVANCE DEHSHAT BEGINS  [12 h]
-- Marvel  [13 h]
-- TROPHY BELONGS TO YUNG  [12 h]
-- Steve Rogers  [21 h]
-- प्रियंका गांधी  [12 h]
-- #DoomsdayReleased  [7 h]
-- यूरोपीय संघ  [12 h]
-- #StyleStarQazi  [7 h]
-- Tony Stark  [17 h]
+- #शास्त्रार्थका_शंखनाद_क़िस्त23  [20 h]
+- मोहन भागवत  [25 h]
+- साधना टीवी  [20 h]
+- #AskSRK  [15 h]
+- HISTORIC BB JOURNEY OF QAZI  [14 h]
+- Gemini Helium  [18 h]
+- THE SCOUT OP SHOW  [13 h]
+- सत्य भक्ति  [16 h]
+- हनुमान बेनीवाल  [19 h]  <-- niche
+- Seedance 2.6  [15 h]
+- ONE BIG DREAM VOTE FOR GULLU  [12 h]
+- #KingAdvance  [8 h]
+- शनि देव  [9 h]
+- BIG DEBATE  [13 h]
+- गुरु घासीदास  [13 h]
+- ONE WOMAN SHOW ARISHFA  [8 h]
+- ठाकुर रोशन सिंह  [7 h]
+- मंत्री दीपक  [12 h]
+- #GVPrakash  [7 h]
+- HIFSA BACKBONE OF QAZI  [6 h]
+- गोवा मुक्ति  [7 h]
+- Tejas Mk1A  [15 h]
+- Hokkaido  [12 h]
+- राम प्रसाद बिस्मिल  [6 h]  <-- niche
+- वास्तविक मार्ग  [10 h]
 - #AvengersDoomsday  [7 h]
-- कीर्ति आजाद  [15 h]
-- Akshay Kumar  [10 h]
-- #DialoguebaazQazi  [8 h]
-- ARISHFA CONQUERS TOP5  [7 h]
-- #vivoV80FE  [7 h]
-- Senate  [11 h]
-- Secret Wars  [8 h]
+- Thor  [7 h]
+- गुरु रंधावा  [9 h]
+- Suhana  [8 h]
+- झारखंड सरकार  [11 h]
 
 ### On-niche right now (check each before using)
-- none flagged; read the lists for events to connect to
+- हनुमान बेनीवाल
+- राम प्रसाद बिस्मिल
