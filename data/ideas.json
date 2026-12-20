@@ -1,98 +1,98 @@
 {
-  "generated": "2026-12-19T07:10:00+05:30",
+  "generated": "2026-12-20T07:10:00+05:30",
   "by": "Morning research (Sonnet)",
   "myth": [
     {
-      "title": "Gita Jayanti 20 Dec: Kurukshetra mein Gita kab boli gayi?",
-      "hook": "Kal Gita ka janmdin hai — Arjun ne dhanush kyun rakh diya aur Krishna ne kya kaha?",
-      "why": "Calendar hit in 1 day (Sun 20 Dec) · several sites agree · Gita Mahotsav Kurukshetra 5–25 Dec · yesterday's pick, date now 1 day away",
-      "facts": [
-        "Gita Jayanti = Mokshada Ekadashi, Sun 20 Dec 2026; Delhi tithi 10:09 PM 19 Dec to 8:14 PM 20 Dec",
-        "Some regional calendars say 19 Dec; check Drik Panchang for your city",
-        "11th International Gita Mahotsav runs 5–25 Dec 2026 at Brahma Sarovar, Kurukshetra"
-      ],
-      "window": "Calendar · post by 19–20 Dec",
-      "score": 9,
-      "sources": ["drikpanchang.com", "hindufestivalhub.com", "hindumirror.com"],
-      "imageQuery": "Gita Jayanti Kurukshetra"
-    },
-    {
       "title": "Datta Jayanti 23 Dec: Dattatreya ke 24 guru kaun the?",
-      "hook": "Ek hi sant ne 24 guru banaye — kisi se paani, kisi se kabootar se seekha. Kaun the woh?",
-      "why": "Calendar hit in 4 days (Wed 23 Dec) · Drik Panchang + 3 other sites agree · Margashirsha Purnima period",
+      "hook": "Ek hi sant ne 24 guru banaye — kisi se python, kisi se bhanwre se seekha. Kaun the woh?",
+      "why": "Calendar hit in 3 days (Wed 23 Dec) · Drik Panchang, Hindu-blog, Bhakti Bharat agree · Margashirsha Purnima",
       "facts": [
-        "Datta Jayanti: Wed 23 Dec 2026; Drik Panchang Purnima tithi 10:47 AM 23 Dec to 6:57 AM 24 Dec",
-        "Dattatreya is a Puranic figure; Datta Jayanti falls in Margashirsha Purnima, per Wikipedia and others",
-        "Local observance can differ by a day; check your city's panchang"
+        "Datta Jayanti: Wed 23 Dec 2026, Margashirsha Purnima, per Drik Panchang and Hindu-blog",
+        "Bhagavata Purana 11.7-9: Dattatreya tells King Yadu about his 24 gurus",
+        "Gurus include earth, air, python, bee, a courtesan and a child; lists differ by translation"
       ],
-      "window": "Calendar · post by 21–22 Dec",
+      "window": "Calendar · post by 21-22 Dec",
       "score": 8,
-      "sources": ["drikpanchang.com", "kaalapanchang.com", "hindumirror.com"],
+      "sources": ["drikpanchang.com", "hindu-blog.com", "wikipedia.org"],
       "imageQuery": "Dattatreya Jayanti"
     },
     {
-      "title": "Ramayana Part One extended cut JioHotstar par: asli kahani?",
-      "hook": "Ranbir ki Ramayana ab JioHotstar par aa gayi — par Valmiki Ramayana mein Ram vanvaas kyun gaye?",
-      "why": "Ramayana Part One OTT 17 Dec on JioHotstar · BusinessToday, The Week, ETV Bharat agree · extended cut, paid rental",
+      "title": "Tulsi Pujan Diwas 25 Dec: Vrinda aur Jalandhar ki katha",
+      "hook": "Tulsi ke paudhe ki kahani ek asur ki patni Vrinda se judi hai — Puran mein asli katha kya hai?",
+      "why": "\"Tulsi Pujan Diwas\" in X India top list (scan 19 Dec) · calendar hit in 5 days · Bhakti Bharat, Navbharat agree",
       "facts": [
-        "Reports say extended cut of Ramayana: Part One streams on JioHotstar from 17 Dec 2026 as a paid rental",
-        "Theatrical release was 5 Nov 2026; Part Two is slated for Diwali 2027, per reports",
-        "Story source: Valmiki Ramayana, Ayodhya Kanda tells of Rama's exile"
+        "Tulsi Pujan Diwas: Fri 25 Dec 2026, a fixed-date observance, per Bhakti Bharat and Navbharat Live",
+        "The Vrinda-Jalandhara tale appears in the Skanda, Padma and Shiva Puranas, per Wikipedia",
+        "Tulsi Vivah is the older Kartik ritual; the 25 Dec observance is modern and separate"
       ],
-      "window": "Developing · post by 19–21 Dec",
+      "window": "Calendar · post by 23-24 Dec",
       "score": 7,
-      "sources": ["businesstoday.in", "theweek.in", "etvbharat.com"],
-      "imageQuery": "Ramayana Part One Ranbir Kapoor"
+      "sources": ["bhaktibharat.com", "navbharatlive.com", "wikipedia.org"],
+      "imageQuery": "Tulsi Pujan Diwas"
+    },
+    {
+      "title": "Shani Dev kaun? Surya aur Chhaya ke putra ki asli katha",
+      "hook": "Shani Dev ko log darte hain, par unki kahani ek maa ki chhaya se shuru hoti hai. Kya hai woh?",
+      "why": "\"शनि देव\" 9 h in X India trends (scan 19 Dec) · story bridge, not astrology · Puranic tellings differ",
+      "facts": [
+        "Shani is the son of Surya and Chhaya, Sanjna's shadow double, in Puranic tellings",
+        "Popular sources credit the Skanda Purana (Kashi Khanda) with the most-cited birth account",
+        "The 'baby's gaze stalls Surya's chariot' tale is folk lore; Puranas differ on details"
+      ],
+      "window": "Evergreen · post by 21-23 Dec",
+      "score": 6,
+      "sources": ["wikipedia.org", "hindu-blog.com", "exoticindiaart.com"],
+      "imageQuery": "Shani Dev"
     }
   ],
   "tech": [
     {
-      "title": "Mistral 5 Nano aur Flash: open AI, Haiku 5.5 se takkar?",
-      "hook": "Mistral ne do open-weight AI models utare — ek ek GPU par chal jaata hai. Kya yeh Chinese AI ko rok payega?",
-      "why": "HN 1191 pts 12 h · TechCrunch, SiliconANGLE, Mistral blog cover it · launched 17 Dec · benchmarks are Mistral's own claims",
+      "title": "Anthropic ka Rattle: bug-free code wali nayi language?",
+      "hook": "Anthropic ne Rust jaisi language banayi jisme code ka proof likhna padta hai. Yeh kaise kaam karti hai?",
+      "why": "HN 621 pts 14 h · follow-up bug post 394 pts 7 h (scan 19 Dec) · GitHub README read · research preview",
       "facts": [
-        "Mistral 5 Nano and Flash launched in preview on 17 Dec 2026; open weights under Mistral's own licence",
-        "Nano has 95B total, 7B active parameters; Flash has 422B total, 24B active, per reports",
-        "Mistral says Flash beats Claude Haiku 5.5; these claims are not independently verified"
+        "Rattle is a Rust-like language; functions carry requires/ensures contracts written in AnTT",
+        "README target: 10x faster debug builds than Rust, under 100 ms from edit to binary",
+        "README: research preview, not maintained, not security audited; source-to-MIR step is trusted"
       ],
-      "window": "Breaking · post within 1–2 days",
-      "score": 9,
-      "sources": ["mistral.ai", "techcrunch.com", "siliconangle.com"],
-      "imageQuery": "Mistral AI Mistral 5"
-    },
-    {
-      "title": "Google Search ab 30 results ke baad login maangta hai",
-      "hook": "Google par page 4 kholo toh login maangta hai — kya yeh scraping rokne ke liye hai ya kuch aur?",
-      "why": "HN 445 pts 30 h · Android Authority, BusinessToday, Search Engine Roundtable cover it · Google gave a statement",
-      "facts": [
-        "Signed-out desktop users see a sign-in prompt from page 4, i.e. results 31 onward, per reports",
-        "Google says it regularly takes steps to protect services from spam and abuse",
-        "Tests suggest it is desktop-only; mobile browsers did not show it, per The Verge and Android Authority"
-      ],
-      "window": "Breaking · post within 1–2 days",
+      "window": "Breaking · post within 1-2 days",
       "score": 8,
-      "sources": ["seroundtable.com", "androidauthority.com", "businesstoday.in"],
-      "imageQuery": "Google Search sign in"
+      "sources": ["github.com/anthropics/rattle", "news.ycombinator.com"],
+      "imageQuery": "Anthropic Rattle programming language"
     },
     {
-      "title": "1Password autofill ne leak kiye naam, email, card digits",
-      "hook": "Ek webpage bina click ke aapka naam aur email jaan sakta tha — woh bhi password manager se. Kaise?",
-      "why": "HN 414 pts 13 h · many outlets cover Terra Security report · patch partial · no standalone 1Password advisory found",
+      "title": "Seedance 2.6: ByteDance ka naya AI video model aa gaya",
+      "hook": "ByteDance ne Seedance 2.6 utara — video edit aur extend karna ab aur aasaan. CapCut par kab aayega?",
+      "why": "\"Seedance 2.6\" 15 h in X India trends (scan 19 Dec) · Technode, Pandaily cover it · CapCut/API date not confirmed",
       "facts": [
-        "Terra Security disclosed on 17 Dec 2026 that autofill menu exposed saved names, emails and card digits",
-        "Reports say card digits and names are patched; emails still leak on default settings",
-        "Fix: turn off 'Show emails and usernames in autofill suggestions' in Autofill & save settings"
+        "ByteDance announced Seedance 2.6 on 16 Dec 2026 at Volcano Engine FORCE, Shanghai",
+        "Two versions: flagship and a faster, cheaper Flash; focus on editing, extension and references",
+        "Reports say API was not yet open on 16 Dec; CapCut says 'coming soon', no date"
       ],
-      "window": "Breaking · post within 1–2 days",
+      "window": "Breaking · post within 1-2 days",
       "score": 7,
-      "sources": ["terra.security", "dev.to", "adaptd.ai"],
-      "imageQuery": "1Password autofill leak"
+      "sources": ["technode.com", "pandaily.com", "testingcatalog.com"],
+      "imageQuery": "ByteDance Seedance"
+    },
+    {
+      "title": "Tejas Mk1A: pehla squadron March 2027 tak, deri kyun?",
+      "hook": "Tejas Mk1A ka intezaar do saal se hai — pehla squadron ab kab milega aur engine ka kya chakkar hai?",
+      "why": "\"Tejas Mk1A\" 15 h in X India trends (scan 19 Dec) · ThePrint, BusinessToday report timelines · HAL targets differ",
+      "facts": [
+        "IAF chief says first Tejas Mk1A squadron is expected by end of March 2027, per ThePrint",
+        "ThePrint reports the first jets may be handed to the IAF in January 2027; HAL targets vary by source",
+        "First delivery was due March 2024; reports blame F404 engine supply and pending certifications"
+      ],
+      "window": "Developing · post within 2-3 days",
+      "score": 7,
+      "sources": ["theprint.in", "businesstoday.in"],
+      "imageQuery": "Tejas Mk1A HAL"
     }
   ],
   "future": [
     { "date": "20 Dec", "title": "Gita Jayanti + Mokshada Ekadashi", "note": "Gita Mahotsav at Kurukshetra runs to 25 Dec" },
     { "date": "23 Dec", "title": "Datta Jayanti", "note": "Drik Panchang lists Wed 23 Dec; local observance can differ" },
     { "date": "25 Dec", "title": "Tulsi Pujan Diwas", "note": "Fixed-date observance; Tulsi Vivah is the older Kartik ritual" },
-    { "date": "26 Dec", "title": "Sankashti Chaturthi", "note": "One calendar lists 26 Dec; check Drik Panchang for your city" }
+    { "date": "26 Dec", "title": "Sankashti Chaturthi", "note": "Akhuratha Sankashti per Drik Panchang; moonrise differs by city" }
   ]
 }
