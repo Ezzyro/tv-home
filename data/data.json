@@ -1,5 +1,5 @@
 {
- "updated": 1797789879,
+ "updated": 1797803364,
  "youtube": [
   {
    "handle": "@TheGuyThatExplainsstuff",
@@ -66,18 +66,23 @@
      "d": "2026-12-20",
      "subs": 112,
      "views": 54114
+    },
+    {
+     "d": "2026-12-21",
+     "subs": 112,
+     "views": 54099
     }
    ],
    "latest": {
     "id": "YVDrcPKNn6k",
     "title": "Bhishma ko sirf ek insaan rok sakta tha… aur wo ek ladki thi | Amba ki kahani #shorts",
     "published": "2026-12-19T18:08:22+00:00",
-    "views": 2,
+    "views": 3,
     "recent": [
      {
       "id": "YVDrcPKNn6k",
       "published": "2026-12-19T18:08:22+00:00",
-      "views": 2
+      "views": 3
      },
      {
       "id": "6swFiKEEFPc",
@@ -92,7 +97,7 @@
      {
       "id": "Ml0RvDhAzUU",
       "published": "2026-12-01T15:21:23+00:00",
-      "views": 2187
+      "views": 2188
      },
      {
       "id": "AH7hQHyTnQA",
@@ -112,7 +117,7 @@
     ]
    },
    "subsToday": 0,
-   "viewsToday": -15
+   "viewsToday": 0
   }
  ],
  "ideas": {
