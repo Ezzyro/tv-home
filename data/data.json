@@ -1,5 +1,5 @@
 {
- "updated": 1797814269,
+ "updated": 1797816854,
  "youtube": [
   {
    "handle": "@TheGuyThatExplainsstuff",
@@ -121,144 +121,144 @@
   }
  ],
  "ideas": {
-  "generated": "2026-12-20T07:10:00+05:30",
+  "generated": "2026-12-21T07:05:00+05:30",
   "by": "Morning research (Sonnet)",
   "myth": [
    {
-    "title": "Datta Jayanti 23 Dec: Dattatreya ke 24 guru kaun the?",
-    "hook": "Ek hi sant ne 24 guru banaye — kisi se python, kisi se bhanwre se seekha. Kaun the woh?",
-    "why": "Calendar hit in 3 days (Wed 23 Dec) · Drik Panchang, Hindu-blog, Bhakti Bharat agree · Margashirsha Purnima",
+    "title": "Gita Jayanti ke baad: Gita ke 18 adhyay kya sikhate hain?",
+    "hook": "Gita Mahabharat ke yuddh ke beech boli gayi thi. Bhagwan ne Arjun ko asal mein kya samjhaya?",
+    "why": "\"गीता जयंती\" 8 h + #GeetaJayanti + Geeta Gyan in X India (scan 20 Dec) · Gita Mahotsav runs to 25 Dec",
     "facts": [
-     "Datta Jayanti: Wed 23 Dec 2026, Margashirsha Purnima, per Drik Panchang and Hindu-blog",
-     "Bhagavata Purana 11.7-9: Dattatreya tells King Yadu about his 24 gurus",
-     "Gurus include earth, air, python, bee, a courtesan and a child; lists differ by translation"
+     "Gita Jayanti was Sun 20 Dec 2026, Margashirsha Shukla (Mokshada) Ekadashi, per several sources",
+     "11th International Gita Mahotsav runs in Kurukshetra 5-25 Dec 2026",
+     "The Gita sits in the Mahabharata's Bhishma Parva; the Gita has 18 chapters"
     ],
-    "window": "Calendar · post by 21-22 Dec",
+    "window": "Developing · post by 21-22 Dec",
     "score": 8,
     "sources": [
-     "drikpanchang.com",
-     "hindu-blog.com",
-     "wikipedia.org"
+     "rozanaspokesman.com",
+     "en.wikipedia.org",
+     "internationalgitamahotsav.in"
     ],
-    "imageQuery": "Dattatreya Jayanti",
-    "image": "https://www.bing.com/th?id=ONUT.NntFF7-VGaqbkzrYAozA4A&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+    "imageQuery": "Gita Mahotsav Kurukshetra",
+    "image": "https://www.bing.com/th?id=ONUT.gKzHrM1IqDfnqj_rB-aSNg&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    },
    {
-    "title": "Tulsi Pujan Diwas 25 Dec: Vrinda aur Jalandhar ki katha",
-    "hook": "Tulsi ke paudhe ki kahani ek asur ki patni Vrinda se judi hai — Puran mein asli katha kya hai?",
-    "why": "\"Tulsi Pujan Diwas\" in X India top list (scan 19 Dec) · calendar hit in 5 days · Bhakti Bharat, Navbharat agree",
+    "title": "Annapurna Jayanti 23 Dec: Shiv ji ne maanga bhiksha, kyun?",
+    "hook": "Kashi mein Shiv ji ko bhi Maa Annapurna se bhiksha maangni padi. Poori katha kya hai?",
+    "why": "Calendar hit in 2-3 days · 99pandit, Varanasi guides, drsurabhisolanki list it · Margashirsha Purnima",
     "facts": [
-     "Tulsi Pujan Diwas: Fri 25 Dec 2026, a fixed-date observance, per Bhakti Bharat and Navbharat Live",
-     "The Vrinda-Jalandhara tale appears in the Skanda, Padma and Shiva Puranas, per Wikipedia",
-     "Tulsi Vivah is the older Kartik ritual; the 25 Dec observance is modern and separate"
+     "Annapurna Jayanti: Wed 23 Dec 2026, Margashirsha Purnima, per most sources",
+     "Some calendars say 24 Dec; check Drik Panchang. Purnima tithi spans both days",
+     "Annapurna is worshipped as goddess of food at her temple in Varanasi (Kashi)"
     ],
-    "window": "Calendar · post by 23-24 Dec",
+    "window": "Calendar · post by 21-22 Dec",
     "score": 7,
     "sources": [
-     "bhaktibharat.com",
-     "navbharatlive.com",
-     "wikipedia.org"
+     "99pandit.com",
+     "hellobanaras.com",
+     "drsurabhisolanki.com"
     ],
-    "imageQuery": "Tulsi Pujan Diwas",
-    "image": "https://www.bing.com/th?id=ONUT.I_E1SyVbTnRNxRFVMGdYEw&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+    "imageQuery": "Annapurna temple Varanasi",
+    "image": "https://www.bing.com/th?id=ONUT.lIVD0Y6C_bmIkhRSfirmjw&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    },
    {
-    "title": "Shani Dev kaun? Surya aur Chhaya ke putra ki asli katha",
-    "hook": "Shani Dev ko log darte hain, par unki kahani ek maa ki chhaya se shuru hoti hai. Kya hai woh?",
-    "why": "\"शनि देव\" 9 h in X India trends (scan 19 Dec) · story bridge, not astrology · Puranic tellings differ",
+    "title": "Aditya Hridayam: Ram ko Agastya ne Surya stotra kyun diya?",
+    "hook": "Ravan se yuddh ke beech Ram thak gaye. Tab Agastya muni ne ek stotra diya. Kaun sa?",
+    "why": "\"सूर्य देव\" 9 h in X India trends (scan 20 Dec) · Sunday = Surya day · story bridge, not astrology",
     "facts": [
-     "Shani is the son of Surya and Chhaya, Sanjna's shadow double, in Puranic tellings",
-     "Popular sources credit the Skanda Purana (Kashi Khanda) with the most-cited birth account",
-     "The 'baby's gaze stalls Surya's chariot' tale is folk lore; Puranas differ on details"
+     "Aditya Hridayam is a hymn to Surya in the Valmiki Ramayana, Yuddha Kanda",
+     "Sage Agastya teaches it to Rama before the final fight with Ravana; it has 31 slokas",
+     "Sarga number differs by edition (107 in some, 105 in one source); the text is the same"
     ],
     "window": "Evergreen · post by 21-23 Dec",
     "score": 6,
     "sources": [
-     "wikipedia.org",
-     "hindu-blog.com",
-     "exoticindiaart.com"
+     "vedicfeed.com",
+     "adityahridayastotra.com"
     ],
-    "imageQuery": "Shani Dev",
-    "image": "https://www.bing.com/th?id=ONUT.R-uBL77m3Y_vKP4ionYJFQ&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+    "imageQuery": "Surya Dev sun god",
+    "image": "https://www.bing.com/th?id=ONUT.ISFRMKJR_T00oSGaLTUD3A&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    }
   ],
   "tech": [
    {
-    "title": "Anthropic ka Rattle: bug-free code wali nayi language?",
-    "hook": "Anthropic ne Rust jaisi language banayi jisme code ka proof likhna padta hai. Yeh kaise kaam karti hai?",
-    "why": "HN 621 pts 14 h · follow-up bug post 394 pts 7 h (scan 19 Dec) · GitHub README read · research preview",
+    "title": "Anthropic: agla Opus pretraining research block karega",
+    "hook": "Anthropic kehta hai agla Opus pretraining research block karega. Safety hai ya competition rokna?",
+    "why": "HN 2240 pts 16 h · 1303 pts 12 h (Opus 5.5 biology refusals) · TechCrunch covers it (scan 20 Dec)",
     "facts": [
-     "Rattle is a Rust-like language; functions carry requires/ensures contracts written in AnTT",
-     "README target: 10x faster debug builds than Rust, under 100 ms from edit to binary",
-     "README: research preview, not maintained, not security audited; source-to-MIR step is trusted"
+     "Reports say co-founder Sam McCandlish said the next Opus will block pretraining research",
+     "He said blocks won't be perfect and may flag some LLM-training work by mistake",
+     "Critics call it anti-competitive; a HN user reports Opus 5.5 refusing computational biology code"
     ],
     "window": "Breaking · post within 1-2 days",
+    "score": 9,
+    "sources": [
+     "techcrunch.com",
+     "news.ycombinator.com",
+     "the-scientist.com"
+    ],
+    "imageQuery": "Anthropic Claude Opus",
+    "image": "https://www.bing.com/th?id=ONUT.6TLHylU9aNiCxidauFZyNg&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+   },
+   {
+    "title": "Starship Flight 16: double catch ka plan, launch abort hua",
+    "hook": "SpaceX booster aur ship dono ko pakadne wala tha. Launch fuel leak se ruk gaya. Ab kya?",
+    "why": "Space.com 2 stories (1 h, 12 h) · CNBC, ABC cover abort · Flight 16 window 20-22 Dec (scan 20 Dec)",
+    "facts": [
+     "CNBC reports SpaceX aborted the 20 Dec Flight 16 attempt over a fuel leak",
+     "Plan: catch booster ~6.5 min after liftoff, ship ~22.5 h later, after 24 Starlink V3 sats",
+     "Reports say first Florida launch is Flight 17, eyed for late January 2027; retry date not confirmed"
+    ],
+    "window": "Developing · post within 1-2 days",
     "score": 8,
     "sources": [
-     "github.com/anthropics/rattle",
-     "news.ycombinator.com"
+     "cnbc.com",
+     "space.com",
+     "abcnews.com"
     ],
-    "imageQuery": "Anthropic Rattle programming language",
-    "image": "https://www.bing.com/th?id=ONUT.IHYbYM-DIvlm_KFrYAEC9w&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+    "imageQuery": "SpaceX Starship Flight 16",
+    "image": "https://www.bing.com/th?id=ONUT.6Fj_grLlwrlEbzpSvW896w&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    },
    {
-    "title": "Seedance 2.6: ByteDance ka naya AI video model aa gaya",
-    "hook": "ByteDance ne Seedance 2.6 utara — video edit aur extend karna ab aur aasaan. CapCut par kab aayega?",
-    "why": "\"Seedance 2.6\" 15 h in X India trends (scan 19 Dec) · Technode, Pandaily cover it · CapCut/API date not confirmed",
+    "title": "1Password breach: fake job interview se 24 minute ka hack",
+    "hook": "Ek fake job interview ne 1Password ko hila diya. Ab company Linux laptops hi hata rahi hai. Kyun?",
+    "why": "HN 329 pts 297 c 15 h · The Register + Slashdot cover it (scan 20 Dec) · root-cause report out",
     "facts": [
-     "ByteDance announced Seedance 2.6 on 16 Dec 2026 at Volcano Engine FORCE, Shanghai",
-     "Two versions: flagship and a faster, cheaper Flash; focus on editing, extension and references",
-     "Reports say API was not yet open on 16 Dec; CapCut says 'coming soon', no date"
-    ],
-    "window": "Breaking · post within 1-2 days",
-    "score": 7,
-    "sources": [
-     "technode.com",
-     "pandaily.com",
-     "testingcatalog.com"
-    ],
-    "imageQuery": "ByteDance Seedance",
-    "image": "https://www.bing.com/th?id=ONUT.KQHQiE4vrx0EYX6DcViK5A&pid=News&w=900&h=1200&c=7&rs=1&p=0"
-   },
-   {
-    "title": "Tejas Mk1A: pehla squadron March 2027 tak, deri kyun?",
-    "hook": "Tejas Mk1A ka intezaar do saal se hai — pehla squadron ab kab milega aur engine ka kya chakkar hai?",
-    "why": "\"Tejas Mk1A\" 15 h in X India trends (scan 19 Dec) · ThePrint, BusinessToday report timelines · HAL targets differ",
-    "facts": [
-     "IAF chief says first Tejas Mk1A squadron is expected by end of March 2027, per ThePrint",
-     "ThePrint reports the first jets may be handed to the IAF in January 2027; HAL targets vary by source",
-     "First delivery was due March 2024; reports blame F404 engine supply and pending certifications"
+     "Breach began with a fraudulent job interview targeting one developer, per 1Password",
+     "Attacker took a GitHub CLI OAuth token; malicious code was live in production for 24 minutes",
+     "1Password says encrypted vaults were not accessed; some account data of a subset leaked"
     ],
     "window": "Developing · post within 2-3 days",
     "score": 7,
     "sources": [
-     "theprint.in",
-     "businesstoday.in"
+     "theregister.com",
+     "slashdot.org"
     ],
-    "imageQuery": "Tejas Mk1A HAL",
-    "image": "https://www.bing.com/th?id=ONUT.tsJDZANkI-buHLhejA0H7w&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+    "imageQuery": "1Password breach",
+    "image": "https://www.bing.com/th?id=ONUT.fneRaODUTWJXn0bHBGws3A&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    }
   ],
   "future": [
    {
-    "date": "20 Dec",
-    "title": "Gita Jayanti + Mokshada Ekadashi",
-    "note": "Gita Mahotsav at Kurukshetra runs to 25 Dec"
-   },
-   {
     "date": "23 Dec",
-    "title": "Datta Jayanti",
-    "note": "Drik Panchang lists Wed 23 Dec; local observance can differ"
+    "title": "Datta Jayanti + Annapurna Jayanti",
+    "note": "Margashirsha Purnima; some calendars list Annapurna on 24 Dec"
    },
    {
     "date": "25 Dec",
     "title": "Tulsi Pujan Diwas",
-    "note": "Fixed-date observance; Tulsi Vivah is the older Kartik ritual"
+    "note": "Fixed-date observance; Gita Mahotsav at Kurukshetra ends the same day"
    },
    {
     "date": "26 Dec",
     "title": "Sankashti Chaturthi",
     "note": "Akhuratha Sankashti per Drik Panchang; moonrise differs by city"
+   },
+   {
+    "date": "Late Jan 2027",
+    "title": "Starship Flight 17 (first Florida launch)",
+    "note": "Reports say eyed for as early as late January"
    }
   ]
  }
