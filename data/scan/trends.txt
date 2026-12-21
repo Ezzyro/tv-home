@@ -1,70 +1,69 @@
 
 ### Google daily search trends (IN) - 10 items
-- కడప  [200+ searches]  19 Dec 2026 21:50
-    news: Kadapa: దోపిడీకి పెద్ద ‘ప్లానింగే’
-    news: రూ.కోట్ల వ్యయం.. అతకని అందం!
-- ಜ್ಯೋತಿಷ್ಯ  [200+ searches]  19 Dec 2026 21:50
-    news: ಬಾಬಾ ವಂಗಾ ಪ್ರಕಾರ ಮುಂದಿನ 7 ದಿನ ಈ 5 ರಾಶಿ ಮೇಲೆ ಹಣದ ಮಳೆ ; ಕೆಲಸದಲ್ಲಿ ಬಡ್ತಿ, ಅದೃಷ್ಟ
-    news: Weekly Lucky Zodiac Sign: ಡಿಸೆಂಬರ್ ನಾಲ್ಕನೇ ವಾರ ಮಿಥುನ ಸೇರಿ ಈ 5 ರಾಶಿಯವರಿಗೆ ಅತ್ಯಂತ ಶುಭ
-- kumar sangakkara  [1000+ searches]  19 Dec 2026 21:50
-    news: 'सदियों में एक बार आता है ऐसा टैलेंट', वसीम अकरम ने वैभव सूर्यवंशी को सराहा, भारतीय कोचों से की खास अपील
-    news: 15 साल के वैभव सूर्यवंशी ने मचाया ऐसा तहलका कि सचिन-कोहली भी छूटे पीछे! मैदान पर उतरते ही दोगुनी हो जाती है TR
-- ఇండియన్ ప్రీమియర్ లీగ్  [200+ searches]  19 Dec 2026 21:50
-    news: ‘ఆర్సీబీ మైండ్‌గేమ్‌తో కేకేఆర్ చెవిలో పువ్వు పెట్టింది’
-    news: తక్కువ బడ్జెట్‌తోనే అద్భుత షాపింగ్.. ఆర్సీబీ ఐపీఎల్ వేలంపై దినేశ్ కార్తిక్ హ్యాపీ..!
-- कामिनी खन्ना  [100+ searches]  19 Dec 2026 21:50
-    news: Govinda with sister Kamini Khanna: बेटे के डेब्यू से पहले बहन का बर्थडे मनाने पहुंचे गोविंदा, काटा केक, निभाया
-    news: गोविंदा: बेटे के डेब्यू की तैयारी के बीच किसका जन्मदिन मनाने पहुंचे 'चीची'? सामने आया सेलिब्रेशन का वीडियो
-- अंश  [1000+ searches]  19 Dec 2026 21:40
-- न्यूज़ीलैंड क्रिकेट टीम बनाम ऑस्ट्रेलिया राष्ट्रीय क्रिकेट टीम  [2000+ searches]  19 Dec 2026 21:30
-    news: Australia v New Zealand: second men’s Test, day four – live
-    news: Australia vs New Zealand LIVE: Second Test, day four, Adelaide - cricket score & radio commentary
-- भारतीय महिला राष्ट्रीय क्रिकेट टीम  [20000+ searches]  19 Dec 2026 21:20
-    news: INDW vs SAW: लगातार तीसरे शतक से चूकीं हरमनप्रीत कौर, सायली सतघरे ने बरपाया कहर, भारत का वनडे सीरीज पर कब्जा
-    news: दूसरे वनडे में भारत ने साउथ अफ्रीका को हराया: हरमनप्रीत 98 पर आउट, ऋचा के नाबाद 79 रन; सीरीज में 2-0 की अजे...
-- सीमेंट  [100+ searches]  19 Dec 2026 21:20  <-- niche
-    news: गोंडा में नकली सीमेंट फैक्ट्री का भंडाफोड़... 4 ब्रांड के नाम पर पैकिंग, 1030 बोरियां बरामद, गोदाम सील
-    news: Gonda News: फैक्टरी संचालक व गोदाम मालिक पर एफआईआर
-- quentin grimes  [100+ searches]  19 Dec 2026 21:20
-    news: Lakers' Quentin Grimes Sends Clear Message About Team's Blown Leads
-    news: Lakers Struggle to Protect Leads After Narrow Timberwolves Win
+- michael neser  [2000+ searches]  20 Dec 2026 22:50
+    news: What time is Australia vs. New Zealand - Boxing Day Test: MCG start time, squads, broadcast details
+    news: Australia New Zealand Cricket
+- सीमा सुरक्षा बल  [200+ searches]  20 Dec 2026 22:50
+    news: पाकिस्तान ने कहा किसान, भारत ने बताया घुसपैठिया- एक शख़्स की मौत पर दोनों देशों के बीच तकरार
+    news: BSF पर गोली चलाने वाला घुसपैठिया या पाकिस्तानी नागरिक? भारत ने पाक राजनयिक को किया तलब
+- aus vs nz test  [2000+ searches]  20 Dec 2026 22:40
+    news: Australia v New Zealand: second men’s Test, day five – live
+    news: Australia vs New Zealand LIVE: Second Test, day five, Adelaide - cricket score & radio commentary
+- വില  [1000+ searches]  20 Dec 2026 22:40
+    news: സ്വർണവില കുറഞ്ഞു; ബുധനാഴ്ച നിർണായകം, പലിശ കൂട്ടാൻ 84% സാധ്യത, സ്വർണം കൂടുതൽ ഇടിവിലേക്ക്?
+    news: സ്വർണവില വീണ്ടും തിരിച്ചിറങ്ങി; വെള്ളി വിലയിൽ മാറ്റമില്ല | Madhyamam
+- parliament winter session  [1000+ searches]  20 Dec 2026 22:40
+    news: Rahul Gandhi moves adjournment notice, seeks Parliament debate over Adivasi rights
+    news: PM addresses media ahead of the start of the Winter Session of Parliament
+- सीएम कमल योजना स्टेटस चेक ऑनलाइन  [5000+ searches]  20 Dec 2026 22:40
+    news: यूपी में CM कमल योजना में 20 दिसंबर को कितने फॉर्म भरे गए? सामने आ गई जानकारी
+    news: सीएम कमल योजना में बने 2.25 करोड़ रजिस्ट्रेशन के रिकॉर्ड, पीएम मोदी देंगे पहली किस्त
+- mers virus china  [1000+ searches]  20 Dec 2026 22:20
+    news: China confirms first Mers virus cases since 2015, including one death
+    news: Middle East Respiratory Syndrome returns to China after 11 years: 3 infected, 1 dead
+- thailand vs philippines  [500+ searches]  20 Dec 2026 22:20
+    news: Thailand vs Philippines, Final, Thailand T20I Tri-Series, 2026 Live Cricket Stream, live scores, ball-by-ball 
+    news: Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics
+- संजय लीला भंसाली  [500+ searches]  20 Dec 2026 22:20
+    news: 51 की उम्र में सिंगल कोरियोग्राफर, भंसाली संग होने वाली थी शादी...टूटा रिश्ता, लिया कभी शादी न करने का फैसला!
+    news: 'डोला रे डोला' से 'कजरारे' तक, बॉलीवुड को थिरकाने वाली वैभवी मर्चेंट किसकी हैं नातिन? 2 नेशनल अवॉर्ड जीतकर ...
+- hall ticket rrb ntpc admit card  [1000+ searches]  20 Dec 2026 22:20
+    news: RRB NTPC CEN 06/2026 CBT 1 Admit Card Out: Link to Download
+    news: Railway Recruitment Board Graduate city intimation slip 2026 out for CEN 06/2026; steps to download here
 
 ### X (Twitter) India - top now, and staying power over the last 24 hourly lists
-Right now: गीता जयंती | #GeetaJayanti | सशस्त्र सीमा | ROHIT WINNER OF BB10 TELUGU | #DareDevil | #IDFCFIRSTBank | Jeevan Ka Marg | Geeta Gyan | #VaikuntaEkadasi | सूर्य देव | #AjithKumar | दिव्य ज्ञान | VidhyalaySahayak | Bank of Maharashtra | PanchayatShikshak
+Right now: #WorldMeditationDay | #ParliamentWinterSession | #HBDYSJagan | #YogiKiPati | #LokSabha | Tulsi Mata | Indians and BJP | बिग बॉस | आचार्य महावीर प्रसाद द्विवेदी | Har Har Mahadev | vmin | Almighty | Azad Engineering | Adani Enterprises | पंडित सुंदरलाल शर्मा
 Strongest over the day (hours in the list):
-- सोनिया गांधी  [18 h]
-- #INDvSL  [14 h]
-- ICONIC WINNER QAZI  [14 h]
-- Ahmedabad  [19 h]
-- Bank of Maharashtra  [22 h]
-- हनुमान बेनीवाल  [15 h]  <-- niche
-- YUNG ICONIC JOURNEY BB20  [10 h]
-- #DareDevilFirstLook  [11 h]  <-- niche
-- 57th ODI  [13 h]
-- #ViratKohli  [8 h]
-- विराट कोहली  [18 h]
-- Joe Root  [13 h]
-- #महेशदत्त_शर्मा_को_न्याय_दो  [9 h]
-- एवेन्यू कोर्ट  [12 h]
-- सूर्य देव  [9 h]
-- VICTORY AWAITS SCOUT  [11 h]
-- श्री दुर्गा मंदिर  [10 h]  <-- niche
-- Solanke  [10 h]
-- CROWN BELONGS TO YUNG  [10 h]
-- ICONIC JOURNEY OF ARISHFA  [9 h]
-- गीता जयंती  [8 h]  <-- niche
-- ठाकुर रोशन सिंह  [9 h]
-- Burj Khalifa  [10 h]
-- Gill  [7 h]
-- सशस्त्र सीमा  [6 h]
-- #VaikuntaEkadasi  [6 h]
-- 3rd ODI  [14 h]
-- Player of the Series  [9 h]
-- करोल बाग  [8 h]
-- Donnarumma  [7 h]
+- #HBDYSJagan  [23 h]
+- #BiggBoss20  [15 h]
+- बिग बॉस  [17 h]
+- Rigged  [18 h]
+- Top 2  [19 h]
+- #QaziTouqeer  [13 h]
+- Arsenal  [13 h]
+- Manchester United  [14 h]
+- Rashford  [14 h]
+- #YungDSA  [12 h]
+- Salman  [13 h]
+- #BiggBoss20GrandFinale  [11 h]
+- MC Stan  [12 h]
+- Fixed  [13 h]
+- नवीन युग  [17 h]
+- Makers  [13 h]
+- GENERATIONAL WINNER QAZI  [8 h]
+- Mohsin Naqvi  [13 h]
+- Gabriel  [11 h]
+- Macchar  [12 h]
+- Kashmiri  [10 h]
+- BB BE FAIR WITH SCOUT  [7 h]
+- #WorldMeditationDay  [6 h]
+- #शास्त्रार्थका_शंखनाद_क़िस्त24  [6 h]
+- #GodMorningMonday  [7 h]
+- INDIA LOVES SCOUT OP  [7 h]
+- HISTORIC BB WINNER ELVISH  [9 h]
+- Knight Riders  [9 h]
+- Maguire  [8 h]
+- Biased  [8 h]
 
 ### On-niche right now (check each before using)
-- हनुमान बेनीवाल
-- #DareDevilFirstLook
-- श्री दुर्गा मंदिर
-- गीता जयंती
+- none flagged; read the lists for events to connect to
