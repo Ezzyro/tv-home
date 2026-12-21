@@ -1,5 +1,5 @@
 {
- "updated": 1797870478,
+ "updated": 1797894692,
  "youtube": [
   {
    "handle": "@TheGuyThatExplainsstuff",
@@ -71,6 +71,11 @@
      "d": "2026-12-21",
      "subs": 112,
      "views": 54099
+    },
+    {
+     "d": "2026-12-22",
+     "subs": 112,
+     "views": 54102
     }
    ],
    "latest": {
@@ -117,7 +122,7 @@
     ]
    },
    "subsToday": 0,
-   "viewsToday": 3
+   "viewsToday": 0
   }
  ],
  "ideas": {
