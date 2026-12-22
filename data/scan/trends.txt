@@ -1,69 +1,71 @@
 
 ### Google daily search trends (IN) - 10 items
-- michael neser  [2000+ searches]  20 Dec 2026 22:50
-    news: What time is Australia vs. New Zealand - Boxing Day Test: MCG start time, squads, broadcast details
-    news: Australia New Zealand Cricket
-- सीमा सुरक्षा बल  [200+ searches]  20 Dec 2026 22:50
-    news: पाकिस्तान ने कहा किसान, भारत ने बताया घुसपैठिया- एक शख़्स की मौत पर दोनों देशों के बीच तकरार
-    news: BSF पर गोली चलाने वाला घुसपैठिया या पाकिस्तानी नागरिक? भारत ने पाक राजनयिक को किया तलब
-- aus vs nz test  [2000+ searches]  20 Dec 2026 22:40
-    news: Australia v New Zealand: second men’s Test, day five – live
-    news: Australia vs New Zealand LIVE: Second Test, day five, Adelaide - cricket score & radio commentary
-- വില  [1000+ searches]  20 Dec 2026 22:40
-    news: സ്വർണവില കുറഞ്ഞു; ബുധനാഴ്ച നിർണായകം, പലിശ കൂട്ടാൻ 84% സാധ്യത, സ്വർണം കൂടുതൽ ഇടിവിലേക്ക്?
-    news: സ്വർണവില വീണ്ടും തിരിച്ചിറങ്ങി; വെള്ളി വിലയിൽ മാറ്റമില്ല | Madhyamam
-- parliament winter session  [1000+ searches]  20 Dec 2026 22:40
-    news: Rahul Gandhi moves adjournment notice, seeks Parliament debate over Adivasi rights
-    news: PM addresses media ahead of the start of the Winter Session of Parliament
-- सीएम कमल योजना स्टेटस चेक ऑनलाइन  [5000+ searches]  20 Dec 2026 22:40
-    news: यूपी में CM कमल योजना में 20 दिसंबर को कितने फॉर्म भरे गए? सामने आ गई जानकारी
-    news: सीएम कमल योजना में बने 2.25 करोड़ रजिस्ट्रेशन के रिकॉर्ड, पीएम मोदी देंगे पहली किस्त
-- mers virus china  [1000+ searches]  20 Dec 2026 22:20
-    news: China confirms first Mers virus cases since 2015, including one death
-    news: Middle East Respiratory Syndrome returns to China after 11 years: 3 infected, 1 dead
-- thailand vs philippines  [500+ searches]  20 Dec 2026 22:20
-    news: Thailand vs Philippines, Final, Thailand T20I Tri-Series, 2026 Live Cricket Stream, live scores, ball-by-ball 
-    news: Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics
-- संजय लीला भंसाली  [500+ searches]  20 Dec 2026 22:20
-    news: 51 की उम्र में सिंगल कोरियोग्राफर, भंसाली संग होने वाली थी शादी...टूटा रिश्ता, लिया कभी शादी न करने का फैसला!
-    news: 'डोला रे डोला' से 'कजरारे' तक, बॉलीवुड को थिरकाने वाली वैभवी मर्चेंट किसकी हैं नातिन? 2 नेशनल अवॉर्ड जीतकर ...
-- hall ticket rrb ntpc admit card  [1000+ searches]  20 Dec 2026 22:20
-    news: RRB NTPC CEN 06/2026 CBT 1 Admit Card Out: Link to Download
-    news: Railway Recruitment Board Graduate city intimation slip 2026 out for CEN 06/2026; steps to download here
+- వార్త  [500+ searches]  21 Dec 2026 23:10
+    news: BCCI-Rohit: జింబాబ్వేతో వన్డే సిరీస్‌.. రోహిత్‌ కెప్టెన్సీకి బీసీసీఐ నో చెప్పిందా?
+    news: Rohit Sharma: వెనుకడుగు వేయలేం.. రోహిత్ శర్మ వద్దు.. బీసీసీఐ కీలక నిర్ణయం!
+- கப்பல்  [200+ searches]  21 Dec 2026 23:10
+    news: நீர்மூழ்கிக் கப்பல் மீட்பு இந்தியா-அமெரிக்கா இடையே ஒப்பந்தம்
+    news: மூழ்கும் நீர்மூழ்கிக் கப்பல்கள்... வீரர்களை மீட்பது எப்படி? அமெரிக்காவுடன் இந்தியா போட்டுள்ள ஒப்பந்தம் ஏன் முக
+- thailand vs philippines  [200+ searches]  21 Dec 2026 22:50  <-- niche
+    news: THAI vs PHI, Only T20I, Philippines tour of Thailand, 2026 - Commentary
+    news: Full Scorecard of Thailand vs Philippines, Thailand Tri-Nation T20I Series 2026, Final - Score Report | ESPN.c
+- ശബരിമല  [200+ searches]  21 Dec 2026 22:40
+    news: 'ഭക്തർ വരണ്ട എന്നാണെങ്കിൽ ദേവസ്വം ബോർഡ് നേരത്തെ പറയണം'; ദേവസ്വം ബോർഡിനെതിരെ രൂക്ഷവിമർശനവുമായി പന്തളം കൊട്ടാരം
+    news: മകരവിളക്കിന് സ്പോട് ബുക്കിങ്ങില്ല; ഡിസംബർ 30 മുതൽ നിയന്ത്രണം: ഹൈക്കോടതി ദേവസ്വം ബെഞ്ച്
+- kospi  [1000+ searches]  21 Dec 2026 22:30
+    news: KOSPI hits highest intraday level since Dec 10 on AI chip demand | Tap to know more | Inshorts
+    news: Seoul shares end nearly 3% higher on eased AI woes
+- ஹெராயின்  [500+ searches]  21 Dec 2026 22:30  <-- niche
+    news: இலங்கைக்கு கடத்தவிருந்த ரூ. 18 கோடி போதைப்பொருள் பறிமுதல்: 3 போ் கைது
+    news: Drugs | Ramanathapuram | கைமாற தயாராக இருந்த போதை பொருட்கள்-அப்படியே தூக்கிய போலீசார்
+- मध्य प्रदेश सरकार  [200+ searches]  21 Dec 2026 22:30
+- mathematics day ramanujan  [5000+ searches]  21 Dec 2026 22:20  <-- niche
+    news: Ramanujan's Slate And Elbow: Why The World Is Still Figuring Out His Maths
+    news: Ramanujan’s brilliance timeless reminder of how curiosity can change world: Himanta
+- out  [200+ searches]  21 Dec 2026 22:10
+    news: Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury
+    news: Report: Mason Rudolph has "extensive" hamstring injury, could miss rest of regular season
+- ব্রাত্য বসু  [500+ searches]  21 Dec 2026 22:00
+    news: Btatya Basu | আপ্তসহায়ককে খুনের হুমকির অভিযোগ! কাঠগড়ায় ব্রাত্য বসু
+ #shorts  #zee24ghanta #bratyabasu #trinam
+    news: ব্রাত্যের বিরুদ্ধে মুখ খুলেই বিপাকে প্রাক্তন আপ্তসহায়ক, প্রাণসংশয়ের অভিযোগ নিয়ে পুলিশ ও আদালতের দ্বারস্থ
 
 ### X (Twitter) India - top now, and staying power over the last 24 hourly lists
-Right now: #WorldMeditationDay | #ParliamentWinterSession | #HBDYSJagan | #YogiKiPati | #LokSabha | Tulsi Mata | Indians and BJP | बिग बॉस | आचार्य महावीर प्रसाद द्विवेदी | Har Har Mahadev | vmin | Almighty | Azad Engineering | Adani Enterprises | पंडित सुंदरलाल शर्मा
+Right now: #NationalMathematicsDay | #YearOfNariShakti2026 | #PMCMInVaranasi | Srinivasa Ramanujan | श्रीनिवास रामानुजन | राष्ट्रीय गणित | नेत्र चिकित्सालय | Naseeruddin Shah | Opus 5.6 | #GodMorningTuesday | श्री मनीष यादव | #Dhanush | श्री हनुमान | नसीरुद्दीन शाह | Tulsi Pujan Diwas
 Strongest over the day (hours in the list):
-- #HBDYSJagan  [23 h]
-- #BiggBoss20  [15 h]
-- बिग बॉस  [17 h]
-- Rigged  [18 h]
-- Top 2  [19 h]
-- #QaziTouqeer  [13 h]
-- Arsenal  [13 h]
-- Manchester United  [14 h]
-- Rashford  [14 h]
-- #YungDSA  [12 h]
-- Salman  [13 h]
-- #BiggBoss20GrandFinale  [11 h]
-- MC Stan  [12 h]
-- Fixed  [13 h]
-- नवीन युग  [17 h]
-- Makers  [13 h]
-- GENERATIONAL WINNER QAZI  [8 h]
-- Mohsin Naqvi  [13 h]
-- Gabriel  [11 h]
-- Macchar  [12 h]
-- Kashmiri  [10 h]
-- BB BE FAIR WITH SCOUT  [7 h]
-- #WorldMeditationDay  [6 h]
-- #शास्त्रार्थका_शंखनाद_क़िस्त24  [6 h]
-- #GodMorningMonday  [7 h]
-- INDIA LOVES SCOUT OP  [7 h]
-- HISTORIC BB WINNER ELVISH  [9 h]
-- Knight Riders  [9 h]
-- Maguire  [8 h]
-- Biased  [8 h]
+- संगम विहार  [22 h]
+- INCREASE KING SHOWS  [18 h]
+- Opus 5.6  [14 h]
+- WILLIAMEST WESLEY HEROES  [17 h]
+- GPT-Ada  [15 h]
+- पूजा तिवारी  [17 h]  <-- niche
+- HAPPY BIRTHDAY ROHIT NAIDU  [14 h]
+- Nicholas Pooran  [18 h]
+- #KingIsBack  [11 h]
+- हरीश चौधरी  [15 h]
+- #3YearsOfSalaarMayhem  [9 h]
+- New Zealand  [13 h]
+- Voyager  [14 h]
+- श्रीनिवास रामानुजन  [9 h]  <-- niche
+- राष्ट्रीय गणित  [9 h]
+- #SFxWilliamEstWesley  [10 h]
+- #NationalMathematicsDay  [7 h]
+- #GodMorningTuesday  [7 h]
+- #SangamVihar  [8 h]
+- Australia  [12 h]
+- हरमीत सिंह संधू  [14 h]
+- राघव चड्ढा  [14 h]
+- #RapidoWaliWisdom  [6 h]  <-- niche
+- Welbeck  [7 h]
+- #HBDYSJagan  [6 h]
+- #Yellamma  [6 h]
+- #DADA  [6 h]
+- #QaziTouqeer  [7 h]
+- महान भारतीय  [7 h]
+- रेड लाइट  [11 h]
 
 ### On-niche right now (check each before using)
-- none flagged; read the lists for events to connect to
+- mathematics day ramanujan
+- पूजा तिवारी
+- श्रीनिवास रामानुजन
+- #RapidoWaliWisdom
