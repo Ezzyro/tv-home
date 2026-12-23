@@ -17,7 +17,7 @@ if (existsSync(envFile)) for (const line of readFileSync(envFile, "utf8").split(
   if (m && !(m[1] in process.env)) process.env[m[1]] = m[2].replace(/^["']|["']$/g, "");
 }
 
-const YT_HANDLES = (process.env.YT_HANDLES || "@TheGuyThatExplainsstuff").split(",").map((s) => s.trim()).filter(Boolean);
+const YT_HANDLES = (process.env.YT_HANDLES || "@TheGuyThatExplainsstuff,@theguythatexplainstech").split(",").map((s) => s.trim()).filter(Boolean);
 const UA = { "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36", "Accept-Language": "en" };
 const today = () => new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Kolkata" });
 
@@ -35,7 +35,7 @@ const readJson = async (f, d) => { try { return JSON.parse(await readFile(f, "ut
 
 async function channel(handle, history) {
   const page = await get("https://www.youtube.com/" + handle + "/about");
-  const subs = num((page.match(/([0-9.,]+[KM]?) subscribers/) || [])[1]);
+  const subs = num((page.match(/([0-9.,]+[KM]?) subscribers?/) || [])[1]);
   const views = num((page.match(/"viewCountText":"([^"]+)"/) || [])[1]);
   const videos = num((page.match(/"videoCountText":"([^"]+)"/) || [])[1]);
   if (subs == null) throw new Error("no subscriber count on page");
@@ -59,7 +59,7 @@ async function latest(channelId) {
       return { id: tag(e, "yt:videoId"), title: tag(e, "title"), published: tag(e, "published"), views: v ? +v : null };
     });
     if (!es.length) return null;
-    return { ...es[0], recent: es.map(({ id, published, views }) => ({ id, published, views })) };
+    return { ...es[0], recent: es };
   } catch (err) { console.log("latest", err.message); return null; }
 }
 

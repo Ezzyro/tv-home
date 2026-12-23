@@ -9,54 +9,57 @@
 </head>
 <body>
 <div id="stage" class="booting">
-  <!-- Living wallpaper: parallax shell > slow push-in > photo + light layers -->
-  <div id="sky">
-    <div id="kb">
-      <div id="wall"></div>
-      <img id="glow" class="lyr" src="glow.png" alt="">
-      <img id="ripple" class="lyr" src="glow.png" alt="">
-      <div class="core c1"></div><div class="core c2"></div>
-      <div id="horizon"></div>
+  <!-- v13: on Home the "camera" sits close, Krishna to the right. Idle: it pulls back to the whole Vishwaroop. -->
+  <div class="scene">
+    <div id="sky">
+      <div id="kb">
+        <div id="wall"></div>
+        <img id="glow" class="lyr" src="glow.png" alt="">
+        <img id="ripple" class="lyr" src="glow.png" alt="">
+        <div class="core c1"></div><div class="core c2"></div>
+        <div id="horizon"></div>
+      </div>
+      <div id="stars"></div>
+      <div id="embers"></div>
+      <div id="shoot"></div>
     </div>
-    <div id="stars"></div>
-    <div id="embers"></div>
-    <div id="shoot"></div>
   </div>
   <div id="tDawn" class="tint"></div><div id="tDusk" class="tint"></div><div id="tNight" class="tint"></div>
   <div id="wx"></div>
   <div id="shade"></div>
-  <div id="pool"></div>
   <div id="ambShade"></div>
-  <!-- v12: the clock sits behind Krishna's chakra arm; front.png is that part of him, drawn on top -->
-  <div id="clkLayer"><div class="clk"><span id="clock" class="roll"></span></div></div>
+
+  <!-- Idle screen: big clock behind the chakra arm (front.png), today's shloka below -->
+  <section id="ambient">
+    <div id="aDate"></div>
+    <div id="aClock" class="roll"></div>
+  </section>
   <div id="front"><div id="kb2"><img id="fg" src="front.png" alt=""></div></div>
+  <section id="shloka"></section>
 
   <div id="ui">
-    <nav id="nav"></nav>
-    <div id="rule"></div>
-    <section id="hello">
-      <div id="dl"><span id="date"></span><span id="ampm"></span></div>
-      <div id="clkSpace"></div>
-      <h1 id="greet">Good evening, Rohit</h1>
-    </section>
-    <section id="weather"></section>
-    <div id="rail"><section id="cards"></section></div>
-    <section id="info"></section>
+    <header id="head">
+      <div id="hello"><span id="greet"></span><span id="date"></span></div>
+      <div id="clkRow"><div id="clock" class="roll"></div><span id="ampm"></span></div>
+      <div id="weather"></div>
+      <div id="chip" class="fx"></div>
+    </header>
+    <div id="studio"></div>
+    <nav id="dock"></nav>
+    <main id="panels">
+      <section id="pPost" class="panelx fx"></section>
+      <section id="pTodo" class="panelx fx"></section>
+      <section id="pChan" class="panelx fx"></section>
+    </main>
   </div>
 
-  <section id="ambient">
-    <div id="aClock" class="roll"></div>
-    <div id="aDate"></div>
-    <div id="shloka"></div>
-  </section>
-
   <section id="brief"></section>
-
   <div id="sweep"></div>
+  <div id="detail"><div class="panel"></div><div class="wrap"></div></div>
   <div id="toast"></div>
-  <div id="detail"><div class="panel"></div></div>
 </div>
 <script src="config.js"></script>
+<script src="logos.js"></script>
 <script src="shlokas.js"></script>
 <script src="secrets.js"></script>
 <script src="app.js"></script>
