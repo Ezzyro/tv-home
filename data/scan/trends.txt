@@ -1,71 +1,71 @@
 
 ### Google daily search trends (IN) - 10 items
-- వార్త  [500+ searches]  21 Dec 2026 23:10
-    news: BCCI-Rohit: జింబాబ్వేతో వన్డే సిరీస్‌.. రోహిత్‌ కెప్టెన్సీకి బీసీసీఐ నో చెప్పిందా?
-    news: Rohit Sharma: వెనుకడుగు వేయలేం.. రోహిత్ శర్మ వద్దు.. బీసీసీఐ కీలక నిర్ణయం!
-- கப்பல்  [200+ searches]  21 Dec 2026 23:10
-    news: நீர்மூழ்கிக் கப்பல் மீட்பு இந்தியா-அமெரிக்கா இடையே ஒப்பந்தம்
-    news: மூழ்கும் நீர்மூழ்கிக் கப்பல்கள்... வீரர்களை மீட்பது எப்படி? அமெரிக்காவுடன் இந்தியா போட்டுள்ள ஒப்பந்தம் ஏன் முக
-- thailand vs philippines  [200+ searches]  21 Dec 2026 22:50  <-- niche
-    news: THAI vs PHI, Only T20I, Philippines tour of Thailand, 2026 - Commentary
-    news: Full Scorecard of Thailand vs Philippines, Thailand Tri-Nation T20I Series 2026, Final - Score Report | ESPN.c
-- ശബരിമല  [200+ searches]  21 Dec 2026 22:40
-    news: 'ഭക്തർ വരണ്ട എന്നാണെങ്കിൽ ദേവസ്വം ബോർഡ് നേരത്തെ പറയണം'; ദേവസ്വം ബോർഡിനെതിരെ രൂക്ഷവിമർശനവുമായി പന്തളം കൊട്ടാരം
-    news: മകരവിളക്കിന് സ്പോട് ബുക്കിങ്ങില്ല; ഡിസംബർ 30 മുതൽ നിയന്ത്രണം: ഹൈക്കോടതി ദേവസ്വം ബെഞ്ച്
-- kospi  [1000+ searches]  21 Dec 2026 22:30
+- நீர்  [500+ searches]  22 Dec 2026 22:50
+    news: சென்னையில் 2 மாதங்களுக்கான நீர் மட்டுமே இருப்பு: மேயர் பிரியா
+    news: Chennai | Lake | தரைமட்டம் சென்ற ஏரிகள் நீர்மட்டம் குடிநீருக்கே சென்னை
+- வருண் சக்கரவர்த்தி  [200+ searches]  22 Dec 2026 22:50
+    news: வருண் சக்கரவர்த்தி நம்பிக்கை குறைந்தது போல் தோன்றுகிறது.. சிஎஸ்கே பவுலிங் கோட்ச் கருத்து
+    news: இனி தயவு செய்து என்னை மிஸ்டிரி ஸ்பின்னர் என்று அழைக்க வேண்டாம்.. வருண் சக்கரவர்த்தி உருக்கம்
+- kospi  [1000+ searches]  22 Dec 2026 22:30  <-- niche
+    news: Why is SK Hynix stock dropping today? By Investing.com
     news: KOSPI hits highest intraday level since Dec 10 on AI chip demand | Tap to know more | Inshorts
-    news: Seoul shares end nearly 3% higher on eased AI woes
-- ஹெராயின்  [500+ searches]  21 Dec 2026 22:30  <-- niche
-    news: இலங்கைக்கு கடத்தவிருந்த ரூ. 18 கோடி போதைப்பொருள் பறிமுதல்: 3 போ் கைது
-    news: Drugs | Ramanathapuram | கைமாற தயாராக இருந்த போதை பொருட்கள்-அப்படியே தூக்கிய போலீசார்
-- मध्य प्रदेश सरकार  [200+ searches]  21 Dec 2026 22:30
-- mathematics day ramanujan  [5000+ searches]  21 Dec 2026 22:20  <-- niche
-    news: Ramanujan's Slate And Elbow: Why The World Is Still Figuring Out His Maths
-    news: Ramanujan’s brilliance timeless reminder of how curiosity can change world: Himanta
-- out  [200+ searches]  21 Dec 2026 22:10
-    news: Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury
-    news: Report: Mason Rudolph has "extensive" hamstring injury, could miss rest of regular season
-- ব্রাত্য বসু  [500+ searches]  21 Dec 2026 22:00
-    news: Btatya Basu | আপ্তসহায়ককে খুনের হুমকির অভিযোগ! কাঠগড়ায় ব্রাত্য বসু
- #shorts  #zee24ghanta #bratyabasu #trinam
-    news: ব্রাত্যের বিরুদ্ধে মুখ খুলেই বিপাকে প্রাক্তন আপ্তসহায়ক, প্রাণসংশয়ের অভিযোগ নিয়ে পুলিশ ও আদালতের দ্বারস্থ
+- meteorite  [200+ searches]  22 Dec 2026 22:30
+    news: Scientists Found Strange Spheres On the Ocean Floor. Their Chemistry Doesn’t Match Our Solar System.
+    news: Samples Suggest that Meteorite IM1 was Part of an Interstellar Object
+- christmas eve cold supermoon  [1000+ searches]  22 Dec 2026 22:30
+    news: Cold Moon 2026: How and when to see the Christmas Eve supermoon
+    news: Moon phase today: What the Moon will look like on December 23, 2026
+- अवकाश  [1000+ searches]  22 Dec 2026 22:20
+    news: दुर्ग के 4 निकायों में कल मतदान, 744 केंद्रों पर 746 प्रत्याशियों की किस्मत दांव पर
+    news: छत्तीसगढ़ के भिलाई समेत 17 निकायों में वोटिंग जारी, 5 बजे तक होगा मतदान
+- nayara petrol price  [200+ searches]  22 Dec 2026 22:20
+    news: Nayara Energy cuts petrol price by ₹5, diesel by ₹3
+    news: Nayara Energy cuts petrol price by Rs 5, diesel by Rs 3
+- सुचित्रा बांदेकर  [200+ searches]  22 Dec 2026 22:20
+- అమ్రేలి  [200+ searches]  22 Dec 2026 22:20
+    news: ముందు మహిళలు, వెనుక ఆడ సింహం.. ఒక్క చూపుతో దృశ్యం తలకిందులు!
+    news: హైవేపై సింహాల సందడి.. వీడియో వైరల్
+- haiwaan  [200+ searches]  22 Dec 2026 22:10
+    news: Haiwaan OTT release date: When and where to watch Akshay Kumar and Saif Ali Khan's film online
+    news: ‘Haiwaan’: ‘Oppam’ for the masses
 
 ### X (Twitter) India - top now, and staying power over the last 24 hourly lists
-Right now: #NationalMathematicsDay | #YearOfNariShakti2026 | #PMCMInVaranasi | Srinivasa Ramanujan | श्रीनिवास रामानुजन | राष्ट्रीय गणित | नेत्र चिकित्सालय | Naseeruddin Shah | Opus 5.6 | #GodMorningTuesday | श्री मनीष यादव | #Dhanush | श्री हनुमान | नसीरुद्दीन शाह | Tulsi Pujan Diwas
+Right now: #NationalFarmersDay | #KisanDiwas | चौधरी चरण सिंह | #NoorpurMeinModiJayant | #2026forUPYouth | Clint Eastwood | #कारसेवकों_को_नमन | श्री गणेश | ग्रामीण भारत | नरसिम्हा राव | Zimbabwe | Dirty Harry | Jayant Chaudhary | जयंत चौधरी | The Good
 Strongest over the day (hours in the list):
-- संगम विहार  [22 h]
-- INCREASE KING SHOWS  [18 h]
-- Opus 5.6  [14 h]
-- WILLIAMEST WESLEY HEROES  [17 h]
-- GPT-Ada  [15 h]
-- पूजा तिवारी  [17 h]  <-- niche
-- HAPPY BIRTHDAY ROHIT NAIDU  [14 h]
-- Nicholas Pooran  [18 h]
-- #KingIsBack  [11 h]
-- हरीश चौधरी  [15 h]
-- #3YearsOfSalaarMayhem  [9 h]
-- New Zealand  [13 h]
-- Voyager  [14 h]
-- श्रीनिवास रामानुजन  [9 h]  <-- niche
-- राष्ट्रीय गणित  [9 h]
-- #SFxWilliamEstWesley  [10 h]
-- #NationalMathematicsDay  [7 h]
-- #GodMorningTuesday  [7 h]
-- #SangamVihar  [8 h]
-- Australia  [12 h]
-- हरमीत सिंह संधू  [14 h]
-- राघव चड्ढा  [14 h]
-- #RapidoWaliWisdom  [6 h]  <-- niche
-- Welbeck  [7 h]
-- #HBDYSJagan  [6 h]
-- #Yellamma  [6 h]
-- #DADA  [6 h]
-- #QaziTouqeer  [7 h]
-- महान भारतीय  [7 h]
-- रेड लाइट  [11 h]
+- नेत्र चिकित्सालय  [16 h]
+- Opus 5.6  [18 h]
+- #सीएम_कमल_पहली_किस्त  [11 h]
+- Naseeruddin Shah  [19 h]
+- रवि किशन  [14 h]
+- #SantRampalJi_AnnapurnaMuhim  [10 h]  <-- niche
+- राष्ट्रीय गणित  [12 h]
+- श्रीनिवास रामानुजन  [12 h]  <-- niche
+- संजय मीणा  [11 h]
+- #ExtortionistSubhashChandra  [8 h]
+- Dhurandhar  [15 h]
+- अजमेर कोर्ट  [11 h]
+- Tulsi Pujan Diwas  [10 h]  <-- niche
+- जिला प्रमुख  [13 h]
+- शिक्षक भर्ती  [10 h]
+- चौधरी चरण सिंह  [9 h]
+- Abhishek Sharma  [7 h]
+- Axar Patel  [8 h]
+- अभिषेक मीणा  [11 h]
+- गणपति बप्पा  [8 h]
+- श्री गणेश  [7 h]  <-- niche
+- HTT-40  [11 h]
+- Jake Fraser  [8 h]
+- श्री मनीष यादव  [9 h]
+- PPP FAMILY THAI SELECT  [11 h]
+- #NationalFarmersDay  [5 h]
+- Srinivasa Ramanujan  [8 h]  <-- niche
+- #MCStan  [5 h]
+- #YearOfNariShakti2026  [5 h]
+- #NationalMathematicsDay  [5 h]
 
 ### On-niche right now (check each before using)
-- mathematics day ramanujan
-- पूजा तिवारी
+- #SantRampalJi_AnnapurnaMuhim
 - श्रीनिवास रामानुजन
-- #RapidoWaliWisdom
+- Tulsi Pujan Diwas
+- श्री गणेश
+- Srinivasa Ramanujan

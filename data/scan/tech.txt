@@ -1,103 +1,103 @@
 ### Hacker News front page (points · comments · age)
- 1736 pts  511 c   8h  "I can't give you that tokenizer"
-      https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1  https://news.ycombinator.com/item?id=50999227
- 1139 pts 1258 c  12h  Opus 5.6 and Sonnet 5.6
-      https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6  https://news.ycombinator.com/item?id=50995718
-  784 pts  222 c  14h  Pi Roam
-      https://pi.dev/roam  https://news.ycombinator.com/item?id=50993391
-  655 pts  238 c  12h  Upload your agent logs to accelerate open-source LLM research
-      https://commontraces.org/  https://news.ycombinator.com/item?id=50996047
-  474 pts  184 c   5h  DeepSeek prices may be causing Anthropic to influence government regulations
-      https://mutable.cc/blog/deepseek-is-crushing-anthropic/  https://news.ycombinator.com/item?id=51000839
-  474 pts   95 c   5h  Kimi K3.2 Flash
-      https://www.kimi.ai/blog/kimi-k3-2-flash  https://news.ycombinator.com/item?id=51000756
-  459 pts  150 c  14h  Google Antigravity on Android and iOS
-      https://antigravity.google/blog/antigravity-mobile/  https://news.ycombinator.com/item?id=50994007
-  441 pts  141 c  22h  Working on Servo and improving the web platform for everyone
-      https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/  https://news.ycombinator.com/item?id=50988234
-  428 pts   83 c   7h  Opus 5.6 blocks any research in number theory and algebraic geometry
-      https://twitter.com/littmath/status/2135122318204526837  https://news.ycombinator.com/item?id=50999499
-  340 pts   56 c   7h  Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you
-      https://simonwillison.net/2026/Dec/21/claude-5-6/  https://news.ycombinator.com/item?id=50999634
-  302 pts   90 c  16h  4k malicious agent skills on skills.sh deliver a Windows infostealer
-      https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/  https://news.ycombinator.com/item?id=50992330
-  285 pts   48 c   5h  Anthropic and Opus 5.6 safeguards block researching your own family tree
-        https://news.ycombinator.com/item?id=51000903
-  229 pts  155 c  17h  A protein-folding expert would like a word with mathematicians
-      https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/  https://news.ycombinator.com/item?id=50991112
-  202 pts   52 c   1h  Claude won't finish an XSS audit on my own website without "Defense Access"
-      https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27  https://news.ycombinator.com/item?id=51002442
-  195 pts   61 c  13h  Git 2.98
-      https://blog.github.com/open-source/git/highlights-from-git-2-98/  https://news.ycombinator.com/item?id=50994523
-  195 pts   35 c   8h  Apple Container (2025)
-      https://github.com/apple/container  https://news.ycombinator.com/item?id=50999318
-  161 pts   98 c  12h  Nvidia and SpaceXSI Join the Frontier Model Forum
-      https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/  https://news.ycombinator.com/item?id=50995231
-  157 pts   87 c  11h  macOS Golden Gate 27.3.1 Released
-      https://support.apple.com/en-us/150285  https://news.ycombinator.com/item?id=50997263
-  138 pts   50 c  13h  Lost John le Carré novella featuring George Smiley discovered in Oxford
-      https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford  https://news.ycombinator.com/item?id=50994499
-  136 pts   41 c   3d  Vending-Bench 3
-      https://andonlabs.com/evals/vending-bench-3  https://news.ycombinator.com/item?id=50960488
+ 1442 pts  290 c  15h  Mistral Discovery: Frontier AI in the hands of scientists
+      https://mistral.ai/news/mistral-discovery/  https://news.ycombinator.com/item?id=51008586
+ 1359 pts  724 c  11h  Starship Caught
+      https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt  https://news.ycombinator.com/item?id=51012156
+  708 pts   81 c  15h  Tell HN: Upvote interesting stories on /newest
+        https://news.ycombinator.com/item?id=51008888
+  526 pts  133 c   5h  Clint Eastwood has died
+      https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html  https://news.ycombinator.com/item?id=51017091
+  439 pts  198 c  10h  OpenRouter Introduces "Verified ZDR"
+      https://openrouter.ai/blog/announcements/verified-zdr/  https://news.ycombinator.com/item?id=51012951
+  437 pts  223 c  10h  The Blood programming language
+      https://github.com/anomalyco/blood  https://news.ycombinator.com/item?id=51013015
+  410 pts  100 c  33h  New York governor vetoes threat to the open web
+      https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web  https://news.ycombinator.com/item?id=50998293
+  385 pts   40 c   7h  Cloudflare's Responsible AI page stops saying they don't train LLMs on your data
+        https://news.ycombinator.com/item?id=51016411
+  364 pts  167 c  11h  Google got Gemini back to the frontier
+      https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/  https://news.ycombinator.com/item?id=51012173
+  328 pts  470 c  16h  Ask HN: Best book you read in 2026?
+        https://news.ycombinator.com/item?id=51008021
+  253 pts   57 c   9h  Mistral launching new Max-Tier: $1.8k in Vibe usage
+      https://mistral.ai/pricing/  https://news.ycombinator.com/item?id=51014479
+  122 pts   50 c   8h  VioletOS: Smartphone operating system built on the seL4 microkernel
+      https://tellviolet.com/  https://news.ycombinator.com/item?id=51015197
+  118 pts   80 c   9h  BOOX Picco
+      https://shop.boox.com/products/picco  https://news.ycombinator.com/item?id=51014069
+  103 pts    2 c   2h  UTM 5 brings snapshots and disposable VMs to Apple Virtualization
+      https://github.com/utmapp/UTM/releases/tag/v5.0.8  https://news.ycombinator.com/item?id=51018472
+   99 pts    6 c   7h  A woman who mapped the moon
+      https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/  https://news.ycombinator.com/item?id=51016173
+   83 pts   28 c   4h  The bitter lesson is still upon us
+      https://plicara.ai/essays/bitter-lesson-still-upon-us/  https://news.ycombinator.com/item?id=51017768
+   68 pts   21 c   6h  Tiny Hat Linux – the new distro for old computers
+      https://github.com/xyproto/tinyhat  https://news.ycombinator.com/item?id=51016887
+   65 pts   34 c   3h  WLBR is born: help us fund GIMP
+      https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/  https://news.ycombinator.com/item?id=51018319
+   55 pts   10 c   1h  Andreessen Horowitz has invested in 'nudify' apps and sex chatbots
+      https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03  https://news.ycombinator.com/item?id=51018766
+   54 pts    7 c   7h  I love you, William Morris
+      https://www.deadlanguagesociety.com/p/i-love-you-william-morris  https://news.ycombinator.com/item?id=51016158
 
 ### News feeds (newest first)
-  0h  [Phys.org] SpaceX Starship blasts off on a test flight redo, booster returns to pad this time
-      https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html
-  0h  [Phys.org] Mykonos celebrates the enduring legacy of Petros the Pelican, its most famous resident
-      https://phys.org/news/2026-12-mykonos-celebrates-legacy-petros-pelican.html
-  1h  [Gadgets360 (India)] Samsung Galaxy S27 FE May Reportedly Already Be in Development, Customs Listing Suggests
-      https://www.gadgets360.com/mobiles/news/samsung-galaxy-s27-fe-customs-listing-development-report-12497825
-  1h  [Inc42 (India)] [Update] Exclusive: Traya Raises ₹500 Cr From Verlinvest
-      https://inc42.com/buzz/update-exclusive-traya-raises-%e2%82%b9500-cr-from-verlinvest/
-  1h  [Inc42 (India)] Razorpay’s Pre-IPO Year: When AI Became The Other Side Of The Payments Giant
-      https://inc42.com/features/razorpays-pre-ipo-year-when-ai-became-the-other-side-of-the-payments-giant/
-  1h  [Inc42 (India)] Acko Raised ₹550 Cr Ahead Of DRHP Filing, General Atlantic Invested ₹285 Cr
-      https://inc42.com/buzz/acko-raised-%e2%82%b9550-cr-ahead-of-drhp-filing-general-atlantic-invested-%e2%82%b9285-cr/
-  1h  [Inc42 (India)] How IndiaShoppe Built A ₹1,297 Cr House Of Brands With Just One Distribution Network
-      https://inc42.com/startups/how-indiashoppe-built-a-%e2%82%b91297-cr-house-of-brands-with-just-one-distribution-network/
-  1h  [Inc42 (India)] Travelstack Q2 Profit Falls 84% To ₹5.8 Cr On Tax Base Effect, Revenue Rises 26% YoY
-      https://inc42.com/buzz/travelstack-q2-profit-falls-84-to-%e2%82%b95-8-cr-on-tax-base-effect-revenue-rises-26-yoy/
-  2h  [Gadgets360 (India)] Moto G68 Reportedly Appears on Geekbench With a Snapdragon Chipset
-      https://www.gadgets360.com/mobiles/news/moto-g68-chipset-performance-revealed-geekbench-specifications-features-12497566
-  2h  [Gadgets360 (India)] Bitcoin Struggles to Sustain Weekend Recovery as Rising Oil Prices Weigh on Sentiment
-      https://www.gadgets360.com/cryptocurrency/news/bitcoin-struggles-sustain-weekend-recovery-rising-oil-prices-weigh-sentiment-crypto-markets-prices-btc-ethereum-eth-altcoins-12497510
-  2h  [Gadgets360 (India)] Nothing Phone (5a) Lite Listing Reveals Chipset, Battery and RAM Details
-      https://www.gadgets360.com/mobiles/news/nothing-phone-5a-lite-listing-reveals-chipset-battery-ram-details-12497503
-  2h  [Gadgets360 (India)] Philips A18 Announced With 6.56-inch Display, 5,000mAh Battery: Specifications
-      https://www.gadgets360.com/mobiles/news/philips-a18-price-launch-specifications-features-12497446
-  2h  [Inc42 (India)] The Missing Key In India’s Toy Story
-      https://inc42.com/features/the-missing-key-in-indias-toy-story/
-  2h  [NASA] APOD: 2026 December 22 – Stars Dance and Sing with Gaia
-      https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/
-  3h  [Inc42 (India)] Amazon-Backed Acko Files DRHP For ₹1,250 Cr Fresh Issue
-      https://inc42.com/buzz/amazon-backed-acko-files-drhp-for-%e2%82%b91250-cr-fresh-issue/
-  3h  [Inc42 (India)] KKR, Accel, A91: Inside The Biggest Startup IPO Paydays Of 2026
-      https://inc42.com/features/kkr-accel-a91-inside-the-biggest-startup-ipo-paydays-of-2026/
-  3h  [Gadgets360 (India)] Motorola Razr Flex 27 Appears in Unboxing and Hands-On Videos With a Different Name and a Textured Rear Panel
-      https://www.gadgets360.com/mobiles/news/motorola-razr-flex-27-unboxing-hands-on-video-design-new-name-specifications-features-12497235
-  4h  [Ars Technica] Is SpaceX's Starship finally "operational"? Yes, with a few caveats.
-      https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/
-  4h  [Gadgets360 (India)] Oppo A7 Ultra to Launch This Week With a Massive 12,000mAh Battery, ‘Ultra’ Drop-Resistant Glass
-      https://www.gadgets360.com/mobiles/news/oppo-a7-ultra-launch-date-announced-battery-durability-colour-options-specifications-features-12497068
-  5h  [Space.com] NASA working to fix faulty cooling unit on the International Space Station
-      https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station
-  5h  [Inc42 (India)] Indian AI’s 2027 Frontier, Flash AI To Shut Down & More
-      https://inc42.com/buzz/indian-ais-2027-frontier-flash-ai-to-shut-down-more/
-  6h  [Phys.org] 'Dumping carcasses of raw meat onto our table': What happened to mathematics in 2026
-      https://phys.org/news/2026-12-dumping-carcasses-raw-meat-table.html
-  7h  [Phys.org] New tissue culture method sheds light on how trees make wood
-      https://phys.org/news/2026-12-tissue-culture-method-trees-wood.html
-  7h  [Phys.org] Titanium catalyst breaks down polyester in bottles and clothing into reusable chemicals
-      https://phys.org/news/2026-12-titanium-catalyst-polyester-bottles-reusable.html
-  7h  [Phys.org] Mixing two elements activates the idle surface of an atomically thin catalyst
-      https://phys.org/news/2026-12-elements-idle-surface-atomically-thin.html
-  7h  [Phys.org] Oman's wild olives reveal valuable genetic resources beyond the Mediterranean
-      https://phys.org/news/2026-12-oman-wild-olives-reveal-valuable.html
-  7h  [Phys.org] A glass capillary as a mini lab: Detecting biomarkers without complex specialized equipment
-      https://phys.org/news/2026-12-glass-capillary-mini-lab-biomarkers.html
-  8h  [NASA] Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’
-      https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/
-  8h  [Phys.org] An advance in electric ammonia production could help cut fertilizer emissions
-      https://phys.org/news/2026-12-advance-electric-ammonia-production-fertilizer.html
-  8h  [Phys.org] Silicone oil may influence how reliably disposable sensors detect antibiotics
-      https://phys.org/news/2026-12-silicone-oil-reliably-disposable-sensors.html
+  0h  [Phys.org] At least 31 dead in new Peru mudslide linked to El Niño
+      https://phys.org/news/2026-12-dead-peru-mudslide-linked-el.html
+  1h  [Gadgets360 (India)] Oppo Rolls Out ColorOS 17 December Update With AI Scam Protection, Manus Integration: Eligible Models, Features
+      https://www.gadgets360.com/mobiles/news/oppo-coloros-17-december-update-ai-scam-protection-manus-integration-eligible-models-features-12502651
+  1h  [Inc42 (India)] Jio Financial Services, Allianz Infuse ₹200 Cr Into Reinsurance JV
+      https://inc42.com/buzz/jio-financial-services-allianz-infuse-%e2%82%b9200-cr-into-reinsurance-jv/
+  1h  [Phys.org] SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability
+      https://phys.org/news/2026-12-spacex-scores-starship-elon-musk.html
+  2h  [Inc42 (India)] Can India’s AI Instinct Find Its Muse?
+      https://inc42.com/features/can-indias-ai-instinct-find-its-muse/
+  2h  [NASA] APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7
+      https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/
+  2h  [Inc42 (India)] Now, Punjab & Sind Bank Reports Attempted Cybersecurity Incident
+      https://inc42.com/buzz/now-punjab-sind-bank-reports-attempted-cybersecurity-incident/
+  2h  [Phys.org] Room-temperature process converts surplus sulfur into polymers without a catalyst
+      https://phys.org/news/2026-12-room-temperature-surplus-sulfur-polymers.html
+  2h  [Gadgets360 (India)] Nothing Tipped to Launch a New Affordable Phone in India This Month as Firm Teases Four New Products for 2027
+      https://www.gadgets360.com/mobiles/news/nothing-phone-india-launch-tipped-affordable-timeline-specifications-features-12502282
+  2h  [Inc42 (India)] Norwest Sells Amagi Shares Worth ₹77 Cr
+      https://inc42.com/buzz/norwest-sells-amagi-shares-worth-%e2%82%b977-cr/
+  3h  [Gadgets360 (India)] Redmi Note 18 Pro Max, Note 18 Pro and Note 18 Launched With Up to 10,080mAh Battery, 7-Inch Display: Price, Specifications
+      https://www.gadgets360.com/mobiles/news/redmi-note-18-pro-max-price-launch-sale-date-specifications-features-12502037
+  3h  [Phys.org] Testing a net-zero energy greenhouse concept for more sustainable agriculture
+      https://phys.org/news/2026-12-net-energy-greenhouse-concept-sustainable.html
+  4h  [Phys.org] Aluminum catalyst builds unusually long chains in recyclable sulfur-containing plastics
+      https://phys.org/news/2026-12-aluminum-catalyst-unusually-chains-recyclable.html
+  4h  [Phys.org] Beyond the metal: Molecularly programmed catalyst turns nitrate into ammonia
+      https://phys.org/news/2026-12-metal-molecularly-catalyst-nitrate-ammonia.html
+  4h  [Phys.org] Asgard archaea move lipids between membranes, hinting that this ability predates complex cells
+      https://phys.org/news/2026-12-asgard-archaea-lipids-membranes-hinting.html
+  5h  [Inc42 (India)] Deeptech’s Gravity Check, Traya Nets ₹500 Cr & More
+      https://inc42.com/buzz/deeptechs-gravity-check-traya-nets-%e2%82%b9500-cr-more/
+  5h  [Phys.org] Cosmic dust's journey from near the sun to interstellar space
+      https://phys.org/news/2026-12-cosmic-journey-sun-interstellar-space.html
+  5h  [Phys.org] Sodium superoxide: A new window into quantum magnetism
+      https://phys.org/news/2026-12-sodium-superoxide-window-quantum-magnetism.html
+  5h  [Phys.org] Revisits signal serious interest, but motives shape who buys online
+      https://phys.org/news/2026-12-revisits-buys-online.html
+  6h  [Phys.org] New method patterns water-loving and water-repelling zones on 3D objects
+      https://phys.org/news/2026-12-method-patterns-repelling-zones-3d.html
+  6h  [Phys.org] Law can be a strategic resource for business
+      https://phys.org/news/2026-12-law-strategic-resource-business.html
+  6h  [Phys.org] Sales training with AI creates efficient but introverted workplace
+      https://phys.org/news/2026-12-sales-ai-efficient-introverted-workplace.html
+  6h  [Phys.org] Nanoparticles assemble inside tumor cells in new cancer immunotherapy approach
+      https://phys.org/news/2026-12-nanoparticles-tumor-cells-cancer-immunotherapy.html
+  7h  [Inc42 (India)] Ice Cream Brand HOCCO Bags ₹460 Cr To Expand Pan-India
+      https://inc42.com/buzz/ice-cream-brand-hocco-bags-%e2%82%b9460-cr-to-expand-pan-india/
+  7h  [Phys.org] U.S. tornadoes could become 30% more frequent by midcentury under high emissions
+      https://phys.org/news/2026-12-tornadoes-frequent-midcentury-high-emissions.html
+  7h  [Phys.org] Fossils help explain why cave bear bones piled up in Iberian caves
+      https://phys.org/news/2026-12-fossils-cave-bones-piled-iberian.html
+  7h  [Phys.org] To make cognition tractable, the brain compresses what it considers, study suggests
+      https://phys.org/news/2026-12-cognition-tractable-brain-compresses.html
+  7h  [Phys.org] Falling for the bundle: Holiday gift sets may anchor shoppers' willingness to pay
+      https://phys.org/news/2026-12-falling-bundle-holiday-gift-anchor.html
+  7h  [Phys.org] Giant galaxies may grow in popcorn-like bursts, radio images suggest
+      https://phys.org/news/2026-12-giant-galaxies-popcorn-radio-images.html
+  7h  [Phys.org] Researchers propose new route to key nuclear parameters behind thorium-229 optical clocks
+      https://phys.org/news/2026-12-route-key-nuclear-parameters-thorium.html
