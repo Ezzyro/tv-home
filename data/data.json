@@ -1,10 +1,10 @@
 {
- "updated": 1798026119,
+ "updated": 1798050370,
  "youtube": [
   {
    "handle": "@TheGuyThatExplainsstuff",
    "subs": 114,
-   "views": 55434,
+   "views": 55505,
    "videos": 32,
    "spark": [
     {
@@ -82,47 +82,89 @@
     "id": "GRHocV3zd-4",
     "title": "Selftalk and Upadrastha. Advice by Krishna",
     "published": "2026-12-23T09:18:56+00:00",
-    "views": 1,
+    "views": 8,
     "recent": [
      {
       "id": "GRHocV3zd-4",
+      "title": "Selftalk and Upadrastha. Advice by Krishna",
       "published": "2026-12-23T09:18:56+00:00",
-      "views": 1
+      "views": 8
      },
      {
       "id": "zTDbayBDNoQ",
+      "title": "Lakshman Rekha thi hi nahi? Valmiki Ramayan ka sach #shorts",
       "published": "2026-12-22T09:38:22+00:00",
-      "views": 1373
+      "views": 1414
      },
      {
       "id": "YVDrcPKNn6k",
+      "title": "Bhishma ko sirf ek insaan rok sakta tha… aur wo ek ladki thi | Amba ki kahani #shorts",
       "published": "2026-12-19T18:08:22+00:00",
-      "views": 4
+      "views": 2
      },
      {
       "id": "6swFiKEEFPc",
+      "title": "Pita ki shaadi ke liye gaddi chhod di! | Bhishma ki Pratigya | Mahabharath Part 2 #shorts",
       "published": "2026-12-15T19:53:15+00:00",
       "views": 389
      },
      {
       "id": "gDddOii7cV8",
+      "title": "Dharm ko kyun mila shraap? Vidura ki kahani | Mahabharath Part 4",
       "published": "2026-12-03T16:12:35+00:00",
       "views": 33
      },
      {
       "id": "Ml0RvDhAzUU",
+      "title": "ठीक है अनुज मिलते हैं 🤡",
       "published": "2026-12-01T15:21:23+00:00",
       "views": 2188
      },
      {
       "id": "AH7hQHyTnQA",
+      "title": "Bhisma kyo the brahmachari? | Mahabharath Part 2",
       "published": "2026-11-30T15:01:01+00:00",
       "views": 54
      }
     ]
    },
    "subsToday": 0,
-   "viewsToday": 1331
+   "viewsToday": 1402
+  },
+  {
+   "handle": "@theguythatexplainstech",
+   "subs": 1,
+   "views": 833,
+   "videos": 2,
+   "spark": [
+    {
+     "d": "2026-12-23",
+     "subs": 1,
+     "views": 833
+    }
+   ],
+   "latest": {
+    "id": "DWuXrwXG5lw",
+    "title": "Same prompt, 2 AI models: kiski samurai fight better hai? | Claude Opus 5.5 vs Opus 5.6 #shorts",
+    "published": "2026-12-23T14:30:11+00:00",
+    "views": 35,
+    "recent": [
+     {
+      "id": "DWuXrwXG5lw",
+      "title": "Same prompt, 2 AI models: kiski samurai fight better hai? | Claude Opus 5.5 vs Opus 5.6 #shorts",
+      "published": "2026-12-23T14:30:11+00:00",
+      "views": 35
+     },
+     {
+      "id": "P0w7vnTsRpA",
+      "title": "Free Claude Sonnet 5.6 ne paid GPT-6.3 Astra ko 8 mein se 5 tests mein haraya",
+      "published": "2026-12-22T15:52:38+00:00",
+      "views": 911
+     }
+    ]
+   },
+   "subsToday": 0,
+   "viewsToday": 0
   }
  ],
  "ideas": {
