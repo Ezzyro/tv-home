@@ -1,71 +1,68 @@
 
 ### Google daily search trends (IN) - 10 items
-- நீர்  [500+ searches]  22 Dec 2026 22:50
-    news: சென்னையில் 2 மாதங்களுக்கான நீர் மட்டுமே இருப்பு: மேயர் பிரியா
-    news: Chennai | Lake | தரைமட்டம் சென்ற ஏரிகள் நீர்மட்டம் குடிநீருக்கே சென்னை
-- வருண் சக்கரவர்த்தி  [200+ searches]  22 Dec 2026 22:50
-    news: வருண் சக்கரவர்த்தி நம்பிக்கை குறைந்தது போல் தோன்றுகிறது.. சிஎஸ்கே பவுலிங் கோட்ச் கருத்து
-    news: இனி தயவு செய்து என்னை மிஸ்டிரி ஸ்பின்னர் என்று அழைக்க வேண்டாம்.. வருண் சக்கரவர்த்தி உருக்கம்
-- kospi  [1000+ searches]  22 Dec 2026 22:30  <-- niche
-    news: Why is SK Hynix stock dropping today? By Investing.com
-    news: KOSPI hits highest intraday level since Dec 10 on AI chip demand | Tap to know more | Inshorts
-- meteorite  [200+ searches]  22 Dec 2026 22:30
-    news: Scientists Found Strange Spheres On the Ocean Floor. Their Chemistry Doesn’t Match Our Solar System.
-    news: Samples Suggest that Meteorite IM1 was Part of an Interstellar Object
-- christmas eve cold supermoon  [1000+ searches]  22 Dec 2026 22:30
-    news: Cold Moon 2026: How and when to see the Christmas Eve supermoon
-    news: Moon phase today: What the Moon will look like on December 23, 2026
-- अवकाश  [1000+ searches]  22 Dec 2026 22:20
-    news: दुर्ग के 4 निकायों में कल मतदान, 744 केंद्रों पर 746 प्रत्याशियों की किस्मत दांव पर
-    news: छत्तीसगढ़ के भिलाई समेत 17 निकायों में वोटिंग जारी, 5 बजे तक होगा मतदान
-- nayara petrol price  [200+ searches]  22 Dec 2026 22:20
-    news: Nayara Energy cuts petrol price by ₹5, diesel by ₹3
-    news: Nayara Energy cuts petrol price by Rs 5, diesel by Rs 3
-- सुचित्रा बांदेकर  [200+ searches]  22 Dec 2026 22:20
-- అమ్రేలి  [200+ searches]  22 Dec 2026 22:20
-    news: ముందు మహిళలు, వెనుక ఆడ సింహం.. ఒక్క చూపుతో దృశ్యం తలకిందులు!
-    news: హైవేపై సింహాల సందడి.. వీడియో వైరల్
-- haiwaan  [200+ searches]  22 Dec 2026 22:10
-    news: Haiwaan OTT release date: When and where to watch Akshay Kumar and Saif Ali Khan's film online
-    news: ‘Haiwaan’: ‘Oppam’ for the masses
+- anvay dravid  [500+ searches]  23 Dec 2026 23:00  <-- niche
+    news: Another Dravid graduates to Karnataka senior cricket at 17
+    news: Anvay not flash in a pan but here to stay: Coach Jeshwanth
+- yes bank share  [500+ searches]  23 Dec 2026 23:00
+    news: Japan's Sumitomo Mitsui Financial Group open to raising Yes Bank stake beyond 25%: Report
+    news: Yes Bank Share Price in Focus as Japan's SMFG Plans to Raise Its Stake in the Company Beyond 25% to Expand Its
+- income  [200+ searches]  23 Dec 2026 22:50
+    news: I-T Department flags nearly Rs 10,000 cr in overseas income, nudges taxpayers to disclose earnings
+    news: Missed Foreign Asset Disclosure: Avoid Penalties Through FAST-DS 2026
+- लाभार्थी  [200+ searches]  23 Dec 2026 22:50
+    news: वर्ष 2021 में शुरुआत से अब तक लगभग 23 लाख लाभार्थियों को सहायता दी गई है: डॉ. वीरेंद्र कुमार
+    news: सीएम कमल योजना में 3.25 करोड़ आवेदन, प्रयागराज सबसे आगे, दूसरे नंबर पर सीतापुर-देखें पूरी लिस्ट
+- அறப்போர் இயக்கம்  [1000+ searches]  23 Dec 2026 22:50
+    news: ரூ.4,000 கோடி ஊழல்; கிறிஸ்டி குமாரசாமி, சுதா தேவி ஐஏஎஸ் மீது பகீர் குற்றச்சாட்டு
+    news: “ரேஷன் துறையில் ரூ.4,000 கோடிக்கு ஊழல்” - அறப்போர் இயக்கம் பரபரப்பு குற்றச்சாட்டு!
+- യാത്ര  [200+ searches]  23 Dec 2026 22:40
+- kospi  [2000+ searches]  23 Dec 2026 22:30
+    news: South Korean shares rise as US tech rally, trade truce extension lift sentiment
+    news: SK hynix Sinks 6% on 331-0 China Chip Bill: “China Can’t Buy the Best Chips”
+- amit satam  [200+ searches]  23 Dec 2026 22:30  <-- niche
+    news: मुंबईत राडा...! मनसे कार्यकर्ते आक्रमक; अमित साटम यांच्या कार्यालयावर दगडफेक अन् नारळ फेकले
+    news: Raj Thackeray and Ameet Satam: पार्टी कॅप, डायनासोरचा टी-शर्ट अन् जहरी मजकूर! ओशिवरामध्ये मनसेचा
+- शेख हसीना  [200+ searches]  23 Dec 2026 22:30
+    news: बंकर, रेत की बोरियाँ...शेख़ हसीना के एलान के बाद बॉर्डर पर क्या तैयारियां कर रहा है बांग्लादेश?
+    news: 26 दिसंबर को जमीन के रास्ते बांग्लादेश में वापसी करेंगी शेख हसीना, उनके राजनीतिक सहयोगी ने किया दावा
+- धूम 4  [200+ searches]  23 Dec 2026 22:30  <-- niche
+    news: पहले ना अब हां, धूम 4 को लेकर Ranbir Kapoor का यू-टर्न, YRF की फ्रेंचाइजी का बनेंगे नया चेहरा?
+    news: Dhoom 4 में हुई रणबीर कपूर की एंट्री? YRF की एक्शन फ्रेंचाइजी के अगले पार्ट पर आया सबसे बड़ा अपडेट
 
 ### X (Twitter) India - top now, and staying power over the last 24 hourly lists
-Right now: #NationalFarmersDay | #KisanDiwas | चौधरी चरण सिंह | #NoorpurMeinModiJayant | #2026forUPYouth | Clint Eastwood | #कारसेवकों_को_नमन | श्री गणेश | ग्रामीण भारत | नरसिम्हा राव | Zimbabwe | Dirty Harry | Jayant Chaudhary | जयंत चौधरी | The Good
+Right now: #KingReview | #beerbicepsproposal | #राष्ट्रीय_उपभोक्ता_दिवस | #SanatanVibesDelhi | #2026ShikshaKaSaal | Jagadguru Rambhadracharya | Ranveer bhai | Suhana | Juhi | महावीर मंदिर | Thaman BGM | Merry Christmas | हनुमान मंदिर | One Day To Go | Siddharth Anand
 Strongest over the day (hours in the list):
-- नेत्र चिकित्सालय  [16 h]
-- Opus 5.6  [18 h]
-- #सीएम_कमल_पहली_किस्त  [11 h]
-- Naseeruddin Shah  [19 h]
-- रवि किशन  [14 h]
-- #SantRampalJi_AnnapurnaMuhim  [10 h]  <-- niche
-- राष्ट्रीय गणित  [12 h]
-- श्रीनिवास रामानुजन  [12 h]  <-- niche
-- संजय मीणा  [11 h]
-- #ExtortionistSubhashChandra  [8 h]
-- Dhurandhar  [15 h]
-- अजमेर कोर्ट  [11 h]
-- Tulsi Pujan Diwas  [10 h]  <-- niche
-- जिला प्रमुख  [13 h]
-- शिक्षक भर्ती  [10 h]
-- चौधरी चरण सिंह  [9 h]
-- Abhishek Sharma  [7 h]
-- Axar Patel  [8 h]
-- अभिषेक मीणा  [11 h]
-- गणपति बप्पा  [8 h]
-- श्री गणेश  [7 h]  <-- niche
-- HTT-40  [11 h]
-- Jake Fraser  [8 h]
-- श्री मनीष यादव  [9 h]
-- PPP FAMILY THAI SELECT  [11 h]
-- #NationalFarmersDay  [5 h]
-- Srinivasa Ramanujan  [8 h]  <-- niche
-- #MCStan  [5 h]
-- #YearOfNariShakti2026  [5 h]
-- #NationalMathematicsDay  [5 h]
+- महिला मोर्चा  [19 h]
+- Instagram Live  [18 h]  <-- niche
+- चौधरी चरण सिंह  [16 h]
+- Naseeruddin Shah  [20 h]
+- SCOUT BROKE IG LIVE RECORD  [14 h]
+- Clint Eastwood  [13 h]
+- जयंत चौधरी  [17 h]
+- Captain Smit Machchhar  [14 h]
+- QAZI COMING ON IG TOMORROW  [12 h]
+- 1 MILLION  [12 h]
+- #अन्नदाता_का_सम्मान  [8 h]
+- श्री हरि विष्णु  [9 h]
+- टनल परियोजना  [13 h]
+- A. First  [14 h]
+- Christmas  [8 h]
+- #NationalFarmersDay  [7 h]
+- HAPPY BIRTHDAY EISHA SINGH  [7 h]
+- B. 7000mAh  [14 h]
+- DEXX 4TH SINGLE EX  [15 h]
+- CRY LOUDER YUNG WON  [10 h]
+- श्री लक्ष्मी नारायण  [8 h]
+- #KisanDiwas  [6 h]
+- #DADA  [7 h]
+- A. 90W FlashCharge  [13 h]
+- Show Time  [8 h]
+- SCOUT YAR 12 LAKH PAR  [8 h]
+- #habuild21dayfreeyoga  [6 h]  <-- niche
+- Cristiano Ronaldo  [7 h]
+- राष्ट्रीय टीम  [10 h]
+- gullu above yogesh always  [7 h]
 
 ### On-niche right now (check each before using)
-- #SantRampalJi_AnnapurnaMuhim
-- श्रीनिवास रामानुजन
-- Tulsi Pujan Diwas
-- श्री गणेश
-- Srinivasa Ramanujan
+- Instagram Live
+- #habuild21dayfreeyoga
