@@ -1,5 +1,5 @@
 {
- "updated": 1798068108,
+ "updated": 1798076079,
  "youtube": [
   {
    "handle": "@TheGuyThatExplainsstuff",
@@ -152,19 +152,19 @@
     "id": "DWuXrwXG5lw",
     "title": "Same prompt, 2 AI models: kiski samurai fight better hai? | Claude Opus 5.5 vs Opus 5.6 #shorts",
     "published": "2026-12-23T14:30:11+00:00",
-    "views": 51,
+    "views": 57,
     "recent": [
      {
       "id": "DWuXrwXG5lw",
       "title": "Same prompt, 2 AI models: kiski samurai fight better hai? | Claude Opus 5.5 vs Opus 5.6 #shorts",
       "published": "2026-12-23T14:30:11+00:00",
-      "views": 51
+      "views": 57
      },
      {
       "id": "P0w7vnTsRpA",
       "title": "Free Claude Sonnet 5.6 ne paid GPT-6.3 Astra ko 8 mein se 5 tests mein haraya",
       "published": "2026-12-22T15:52:38+00:00",
-      "views": 937
+      "views": 949
      }
     ]
    },
@@ -173,55 +173,55 @@
   }
  ],
  "ideas": {
-  "generated": "2026-12-23T07:10:00+05:30",
+  "generated": "2026-12-24T07:10:00+05:30",
   "by": "Morning research (Sonnet)",
   "myth": [
    {
-    "title": "Datta Jayanti 23 Dec: Brahma-Vishnu-Shiv ek roop mein?",
-    "hook": "Atri aur Anasuya ke ghar teeno devta ek saath bacche bankar aaye. Dattatreya ki katha kya hai?",
-    "why": "Calendar hit today, 23 Dec · Prokerala, Drik Panchang, HinduTone agree · Margashirsha Purnima · Anasuya katha",
+    "title": "Tulsi Pujan 25 Dec: Vrinda ne Vishnu ko shraap kyun diya?",
+    "hook": "Tulsi ki pooja ke peeche Vrinda aur Jalandhar ki katha hai. Vishnu ko patthar kyun banna pada?",
+    "why": "\"Tulsi Pujan Diwas\" 10 h in X India (scan 23 Dec) · date is Fri 25 Dec, tomorrow · Vrinda katha",
     "facts": [
-     "Datta Jayanti: Wed 23 Dec 2026, Margashirsha Purnima, per most calendars",
-     "Tradition: Dattatreya is son of sage Atri and Anasuya, seen as Brahma, Vishnu and Shiva combined",
-     "Drik Panchang: Purnima tithi runs 10:47 AM 23 Dec to 6:57 AM 24 Dec; timing varies by city"
+     "Tulsi Pujan Diwas is on 25 Dec every year; it is a modern observance, not a lunar-calendar festival",
+     "Skanda, Padma and Shiva Purana tell of Vrinda, wife of the asura Jalandhara; versions differ in detail",
+     "Tradition: Vrinda's curse made Vishnu a Shaligram stone; Tulsi Vivah on Kartik Ekadashi recalls this"
     ],
-    "window": "Calendar · post today, 23 Dec",
+    "window": "Calendar · post today, 24 Dec",
+    "score": 9,
+    "sources": [
+     "drikpanchang.com",
+     "wikipedia.org",
+     "hindutone.com"
+    ],
+    "imageQuery": "Tulsi Pujan Diwas",
+    "image": "https://www.bing.com/th?id=ONUT.qjbQTtDns4RbK-RA9c5Rig&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+   },
+   {
+    "title": "Sabarimala Mandala Pooja 27 Dec: Ayyappa ka 41 din ka vrat",
+    "hook": "41 din ka Mandala vrat 27 December ko poora hota hai. Sabarimala ka ye safar kya hai?",
+    "why": "Mandala Pooja in 3 days · Makaravilakku in 21 days · \"ശബരിമല\" 200+ searches in Google Trends India (21 Dec)",
+    "facts": [
+     "Most sources give Mandala Pooja as Sun 27 Dec 2026; Drik Panchang lists Sat 26 Dec. Check TDB",
+     "Hindu-blog says the temple reopens for the Makaravilakku season on 30 Dec 2026 at 17:30",
+     "Prokerala lists Makaravilakku as Thu 14 Jan 2027; no temple confirmation found yet"
+    ],
+    "window": "Calendar · post by 25-26 Dec",
     "score": 8,
     "sources": [
      "prokerala.com",
      "drikpanchang.com",
-     "hindutone.com"
-    ],
-    "imageQuery": "Dattatreya Jayanti",
-    "image": "https://www.bing.com/th?id=ONUT.G7Al1mALkQfFAS25vTCgPQ&pid=News&w=900&h=1200&c=7&rs=1&p=0"
-   },
-   {
-    "title": "Sabarimala season: Ayyappa ki katha aur Makaravilakku",
-    "hook": "Sabarimala mein Makaravilakku ke liye spot booking band hone ki khabar hai. Ayyappa kaun hain?",
-    "why": "\"ശബരിമല\" in Google Trends India, 200+ searches (21 Dec) · Makaravilakku in about 3 weeks · Ayyappa katha",
-    "facts": [
-     "Google Trends news: Kerala HC Devaswom bench says no Makaravilakku spot booking, curbs from 30 Dec",
-     "Makaravilakku is on 14 or 15 Jan 2027; Drik Panchang says Fri 15 Jan, others 14 Jan. Check TDB",
-     "Tradition: Ayyappa is the son of Shiva and Mohini, Vishnu's female form; temple reopens around 30 Dec"
-    ],
-    "window": "Event · post by 28-30 Dec",
-    "score": 7,
-    "sources": [
-     "drikpanchang.com",
-     "hindutone.com",
-     "news.google.com"
+     "hindu-blog.com"
     ],
     "imageQuery": "Sabarimala Ayyappa temple",
     "image": "https://www.bing.com/th?id=ONUT.MNT7dnwC-0c6KfXMobGcJQ&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    },
    {
-    "title": "Saphala Ekadashi 3 Jan: 'Saphala' naam kyun?",
-    "hook": "Saal ka pehla Ekadashi January mein hai. Is vrat ko 'Saphala' kyun kaha jata hai?",
-    "why": "Calendar hit in 11 days · Drik Panchang and HinduTone list it · Pausha Krishna paksha, Vishnu vrat",
+    "title": "Saphala Ekadashi 3 Jan: Lumpaka ki katha aur 'Saphala' naam",
+    "hook": "Ek bigda hua rajkumar bina jaane vrat rakh kar kaise tar gaya? Saphala Ekadashi ki katha.",
+    "why": "Calendar hit in 10 days · Drik Panchang and HinduTone agree · first Ekadashi of 2027 · Vishnu vrat katha",
     "facts": [
-     "Saphala Ekadashi: Sun 3 Jan 2027 per most sites; some Smarta lists say Sat 2 Jan. Check Drik Panchang",
-     "It is the Ekadashi of Pausha Krishna paksha, a fast for Lord Vishnu (Narayana)",
-     "HinduTone: Delhi parana (fast-breaking) is Mon 4 Jan, 7:15 to 9:19 AM; timings differ by city"
+     "Saphala Ekadashi: Sun 3 Jan 2027 (Smarta); some Vaishnava calendars say Mon 4 Jan. Check Drik Panchang",
+     "Drik Panchang: Ekadashi tithi 2 Jan 2:24 PM to 3 Jan 4:08 PM; Delhi parana Mon 4 Jan, 7:15-9:19 AM",
+     "Katha: Prince Lumpaka, son of King Mahishmana, is redeemed after keeping the fast unknowingly"
     ],
     "window": "Calendar · post by 30 Dec-1 Jan",
     "score": 6,
@@ -235,80 +235,81 @@
   ],
   "tech": [
    {
-    "title": "Claude Opus 5.6 aur Sonnet 5.6 aa gaye: kya naya hai?",
-    "hook": "Anthropic ne Opus 5.6 aur Sonnet 5.6 launch kiye. Free plan ka default model bhi badal gaya. Kaise?",
-    "why": "HN 1139 pts 1258 c 12 h · \"Opus 5.6\" 14 h in X India · Anthropic announcement dated 21 Dec",
+    "title": "Starship Flight 16: pehli baar dono hisse pakde gaye?",
+    "hook": "SpaceX ne Starship ka booster aur ship dono tower se pakadne ka daava kiya. Ye kyun bada hai?",
+    "why": "HN 1359 pts 724 c 11 h (scan 23 Dec) · Phys.org: first double catch, 1 h · Flight 16 retry",
     "facts": [
-     "Anthropic page dated 21 Dec 2026: Opus 5.6 is $4/$20 and Sonnet 5.6 is $2/$10 per million tokens",
-     "Sonnet 5.6 is the new default model on the Free plan, per Anthropic",
-     "Opus 5.6 reads sources more deeply, checks its work more and has better vision, per Anthropic"
+     "Phys.org headline: SpaceX scores its first double catch of Starship in its drive for full reusability",
+     "Reports say Flight 16 launched Monday; the V3 Super Heavy booster was caught at the Texas tower",
+     "Reports say the ship carried 24 Starlink satellites; Flight 15 caught the ship but lost the booster"
     ],
     "window": "Breaking · post within 1-2 days",
     "score": 9,
     "sources": [
-     "anthropic.com",
-     "news.ycombinator.com"
-    ],
-    "imageQuery": "Anthropic Claude Opus",
-    "image": "https://www.bing.com/th?id=ONUT.xI_USRBQqe71GyYTo3rDbQ&pid=News&w=900&h=1200&c=7&rs=1&p=0"
-   },
-   {
-    "title": "Opus 5.6 ke safeguards: kaunsa kaam ab block ho jata hai?",
-    "hook": "Log keh rahe hain Opus 5.6 number theory aur family tree research tak rok raha hai. Sach kya hai?",
-    "why": "HN 428 pts 7 h · 285 pts 5 h · 202 pts 1 h (scan 22 Dec) · Anthropic admits false positives",
-    "facts": [
-     "Anthropic says classifiers cover biology, cybersecurity, cryptography and some maths, and LLM pretraining",
-     "Blocked requests mostly get redirected to an older model, and the user is notified, per Anthropic",
-     "Anthropic says safeguards are conservative, may block valid work, and it is reducing false positives"
-    ],
-    "window": "Developing · post within 1-2 days",
-    "score": 8,
-    "sources": [
-     "anthropic.com",
-     "news.ycombinator.com"
-    ],
-    "imageQuery": "Anthropic Claude safeguards",
-    "image": "https://www.bing.com/th?id=ONUT.e5XE8EcTDermE1jkkPbq4Q&pid=News&w=900&h=1200&c=7&rs=1&p=0"
-   },
-   {
-    "title": "Starship ka naya test flight: booster pad par wapas?",
-    "hook": "SpaceX ka Starship phir udaa, aur reports kehte hain booster launch pad par wapas aaya. Kitna bada hai ye?",
-    "why": "Phys.org lead item 0 h · Ars Technica \"is Starship operational\" 4 h (scan 22 Dec) · Flight 16 retry",
-    "facts": [
-     "Phys.org headline: Starship blasts off on a test flight redo, booster returns to pad this time",
-     "Reports say Flight 16 aimed to catch both Starship and the Super Heavy booster at the launch site",
-     "Reports say Flight 15 caught the ship but not the booster; Flight 16 used a revised booster profile"
-    ],
-    "window": "Developing · post within 1-2 days",
-    "score": 6,
-    "sources": [
      "phys.org",
-     "arstechnica.com"
+     "news.ycombinator.com",
+     "spacepolicyonline.com"
     ],
-    "imageQuery": "SpaceX Starship launch",
-    "image": "https://www.bing.com/th?id=ONUT.5IaHsmlcNBGbCrYisy6alw&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+    "imageQuery": "SpaceX Starship catch tower",
+    "image": "https://www.bing.com/th?id=ONUT.TAUXlzIROtH7RUQUIoLQdg&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+   },
+   {
+    "title": "Google ne Gemini ko frontier par kaise wapas pahunchaya?",
+    "hook": "Kuch mahine pehle Google peeche tha. Ab Gemini wapas aage hai. Post-training ka raaz kya hai?",
+    "why": "HN 364 pts 167 c 11 h (scan 23 Dec) · Lenny's Podcast episode with Melvin Johnson, Gemini post-training",
+    "facts": [
+     "Melvin Johnson oversees Gemini post-training at Google DeepMind, per Lenny's Newsletter",
+     "Reports say Google moved to faster releases, every 2-3 weeks, instead of a slow cadence",
+     "Reports say when score and feel clashed, the team kept better feel and gave up about 2% capability"
+    ],
+    "window": "Developing · post within 2-3 days",
+    "score": 5,
+    "sources": [
+     "blog.google",
+     "lennysnewsletter.com",
+     "startuphub.ai"
+    ],
+    "imageQuery": "Google Gemini DeepMind",
+    "image": "https://www.bing.com/th?id=ONUT.aNMAUMBjCMKVp64GaH4QyQ&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+   },
+   {
+    "title": "Redmi Note 18 series launch: 10,080mAh battery wala phone",
+    "hook": "Redmi ne Note 18, Pro aur Pro Max launch kiye. Battery 10,080mAh tak. Kya ye sach mein kaam ki hai?",
+    "why": "Gadgets360 (India) lead launch story, 3 h (scan 23 Dec) · single source · price not yet checked",
+    "facts": [
+     "Gadgets360 headline: Redmi Note 18 Pro Max, Note 18 Pro and Note 18 launched",
+     "Gadgets360 says battery goes up to 10,080mAh",
+     "Gadgets360 says the series has a 7-inch display"
+    ],
+    "window": "Event · post within 2-3 days",
+    "score": 4,
+    "sources": [
+     "gadgets360.com"
+    ],
+    "imageQuery": "Redmi Note 18 Pro Max",
+    "image": "https://www.bing.com/th?id=ONUT.9_o6DpN2z-8HZl7Yf6GLMw&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    }
   ],
   "future": [
    {
-    "date": "23 Dec",
-    "title": "Datta Jayanti + Margashirsha Purnima",
-    "note": "Purnima tithi ends 24 Dec morning per Drik Panchang"
+    "date": "25 Dec",
+    "title": "Tulsi Pujan Diwas",
+    "note": "Modern observance fixed on 25 Dec"
    },
    {
-    "date": "30 Dec",
-    "title": "Sabarimala season reopens / curbs begin",
-    "note": "Reports say temple reopens around 30 Dec; confirm with TDB"
+    "date": "27 Dec",
+    "title": "Sabarimala Mandala Pooja",
+    "note": "Drik Panchang says 26 Dec; most sources say 27 Dec"
    },
    {
     "date": "3 Jan",
     "title": "Saphala Ekadashi",
-    "note": "Some Smarta lists say 2 Jan; check Drik Panchang"
+    "note": "Some Vaishnava calendars say 4 Jan; check Drik Panchang"
    },
    {
-    "date": "14-15 Jan",
-    "title": "Makaravilakku + Makar Sankranti",
-    "note": "Drik Panchang says 15 Jan; other sites say 14 Jan"
+    "date": "14 Jan",
+    "title": "Makaravilakku, Sabarimala",
+    "note": "Prokerala says 14 Jan; Makar Sankranti is 15 Jan per one calendar"
    }
   ]
  }
