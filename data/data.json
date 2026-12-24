@@ -1,17 +1,12 @@
 {
- "updated": 1798134706,
+ "updated": 1798150881,
  "youtube": [
   {
    "handle": "@TheGuyThatExplainsstuff",
-   "subs": 115,
+   "subs": 117,
    "views": 55624,
    "videos": 33,
    "spark": [
-    {
-     "d": "2026-12-11",
-     "subs": 111,
-     "views": 53627
-    },
     {
      "d": "2026-12-12",
      "subs": 111,
@@ -76,19 +71,24 @@
      "d": "2026-12-24",
      "subs": 114,
      "views": 55505
+    },
+    {
+     "d": "2026-12-25",
+     "subs": 117,
+     "views": 55624
     }
    ],
    "latest": {
     "id": "PiCw9ZMeF0k",
     "title": "Vishnu ji ki ye photo asal mein tumhari hai | Tat Tvam Asi, Chandogya Upanishad #shorts",
     "published": "2026-12-24T14:30:03+00:00",
-    "views": 1366,
+    "views": 1992,
     "recent": [
      {
       "id": "PiCw9ZMeF0k",
       "title": "Vishnu ji ki ye photo asal mein tumhari hai | Tat Tvam Asi, Chandogya Upanishad #shorts",
       "published": "2026-12-24T14:30:03+00:00",
-      "views": 1366
+      "views": 1992
      },
      {
       "id": "GRHocV3zd-4",
@@ -100,7 +100,7 @@
       "id": "zTDbayBDNoQ",
       "title": "Lakshman Rekha thi hi nahi? Valmiki Ramayan ka sach #shorts",
       "published": "2026-12-22T09:38:22+00:00",
-      "views": 1517
+      "views": 1528
      },
      {
       "id": "YVDrcPKNn6k",
@@ -124,16 +124,16 @@
       "id": "Ml0RvDhAzUU",
       "title": "ठीक है अनुज मिलते हैं 🤡",
       "published": "2026-12-01T15:21:23+00:00",
-      "views": 2189
+      "views": 2190
      }
     ]
    },
-   "subsToday": 1,
-   "viewsToday": 119
+   "subsToday": 0,
+   "viewsToday": 0
   },
   {
    "handle": "@theguythatexplainstech",
-   "subs": 2,
+   "subs": 3,
    "views": 1056,
    "videos": 4,
    "spark": [
@@ -146,42 +146,47 @@
      "d": "2026-12-24",
      "subs": 1,
      "views": 833
+    },
+    {
+     "d": "2026-12-25",
+     "subs": 3,
+     "views": 1056
     }
    ],
    "latest": {
     "id": "95WmKy3A2q0",
     "title": "Same prompt, 2 AI models: kiski anime fight better hai? | GPT 6.3 Astra vs Claude Opus 5.6 #shorts",
     "published": "2026-12-24T16:30:05+00:00",
-    "views": 163,
+    "views": 772,
     "recent": [
      {
       "id": "95WmKy3A2q0",
       "title": "Same prompt, 2 AI models: kiski anime fight better hai? | GPT 6.3 Astra vs Claude Opus 5.6 #shorts",
       "published": "2026-12-24T16:30:05+00:00",
-      "views": 163
+      "views": 772
      },
      {
       "id": "YeuoFGjph3M",
       "title": "Skydive is free: maine bas bola, computer ne khud kaam kiya | ChatGPT Skydive Hindi #shorts",
       "published": "2026-12-24T12:51:31+00:00",
-      "views": 232
+      "views": 303
      },
      {
       "id": "DWuXrwXG5lw",
       "title": "Same prompt, 2 AI models: kiski samurai fight better hai? | Claude Opus 5.5 vs Opus 5.6 #shorts",
       "published": "2026-12-23T14:30:11+00:00",
-      "views": 81
+      "views": 105
      },
      {
       "id": "P0w7vnTsRpA",
       "title": "Free Claude Sonnet 5.6 ne paid GPT-6.3 Astra ko 8 mein se 5 tests mein haraya",
       "published": "2026-12-22T15:52:38+00:00",
-      "views": 982
+      "views": 1007
      }
     ]
    },
-   "subsToday": 1,
-   "viewsToday": 223
+   "subsToday": 0,
+   "viewsToday": 0
   }
  ],
  "ideas": {
