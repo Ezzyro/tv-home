@@ -1,9 +1,9 @@
 {
- "updated": 1798162470,
+ "updated": 1798166471,
  "youtube": [
   {
    "handle": "@TheGuyThatExplainsstuff",
-   "subs": 117,
+   "subs": 119,
    "views": 55624,
    "videos": 33,
    "spark": [
@@ -78,57 +78,8 @@
      "views": 55624
     }
    ],
-   "latest": {
-    "id": "PiCw9ZMeF0k",
-    "title": "Vishnu ji ki ye photo asal mein tumhari hai | Tat Tvam Asi, Chandogya Upanishad #shorts",
-    "published": "2026-12-24T14:30:03+00:00",
-    "views": 2631,
-    "recent": [
-     {
-      "id": "PiCw9ZMeF0k",
-      "title": "Vishnu ji ki ye photo asal mein tumhari hai | Tat Tvam Asi, Chandogya Upanishad #shorts",
-      "published": "2026-12-24T14:30:03+00:00",
-      "views": 2631
-     },
-     {
-      "id": "GRHocV3zd-4",
-      "title": "Selftalk and Upadrastha. Advice by Krishna",
-      "published": "2026-12-23T09:18:56+00:00",
-      "views": 11
-     },
-     {
-      "id": "zTDbayBDNoQ",
-      "title": "Lakshman Rekha thi hi nahi? Valmiki Ramayan ka sach #shorts",
-      "published": "2026-12-22T09:38:22+00:00",
-      "views": 1528
-     },
-     {
-      "id": "YVDrcPKNn6k",
-      "title": "Bhishma ko sirf ek insaan rok sakta tha… aur wo ek ladki thi | Amba ki kahani #shorts",
-      "published": "2026-12-19T18:08:22+00:00",
-      "views": 5
-     },
-     {
-      "id": "6swFiKEEFPc",
-      "title": "Pita ki shaadi ke liye gaddi chhod di! | Bhishma ki Pratigya | Mahabharath Part 2 #shorts",
-      "published": "2026-12-15T19:53:15+00:00",
-      "views": 389
-     },
-     {
-      "id": "gDddOii7cV8",
-      "title": "Dharm ko kyun mila shraap? Vidura ki kahani | Mahabharath Part 4",
-      "published": "2026-12-03T16:12:35+00:00",
-      "views": 33
-     },
-     {
-      "id": "Ml0RvDhAzUU",
-      "title": "ठीक है अनुज मिलते हैं 🤡",
-      "published": "2026-12-01T15:21:23+00:00",
-      "views": 2190
-     }
-    ]
-   },
-   "subsToday": 0,
+   "latest": null,
+   "subsToday": 2,
    "viewsToday": 0
   },
   {
@@ -153,38 +104,7 @@
      "views": 1056
     }
    ],
-   "latest": {
-    "id": "95WmKy3A2q0",
-    "title": "Same prompt, 2 AI models: kiski anime fight better hai? | GPT 6.3 Astra vs Claude Opus 5.6 #shorts",
-    "published": "2026-12-24T16:30:05+00:00",
-    "views": 809,
-    "recent": [
-     {
-      "id": "95WmKy3A2q0",
-      "title": "Same prompt, 2 AI models: kiski anime fight better hai? | GPT 6.3 Astra vs Claude Opus 5.6 #shorts",
-      "published": "2026-12-24T16:30:05+00:00",
-      "views": 809
-     },
-     {
-      "id": "YeuoFGjph3M",
-      "title": "Skydive is free: maine bas bola, computer ne khud kaam kiya | ChatGPT Skydive Hindi #shorts",
-      "published": "2026-12-24T12:51:31+00:00",
-      "views": 311
-     },
-     {
-      "id": "DWuXrwXG5lw",
-      "title": "Same prompt, 2 AI models: kiski samurai fight better hai? | Claude Opus 5.5 vs Opus 5.6 #shorts",
-      "published": "2026-12-23T14:30:11+00:00",
-      "views": 108
-     },
-     {
-      "id": "P0w7vnTsRpA",
-      "title": "Free Claude Sonnet 5.6 ne paid GPT-6.3 Astra ko 8 mein se 5 tests mein haraya",
-      "published": "2026-12-22T15:52:38+00:00",
-      "views": 1011
-     }
-    ]
-   },
+   "latest": null,
    "subsToday": 0,
    "viewsToday": 0
   }
@@ -265,7 +185,7 @@
      "teslant.com"
     ],
     "imageQuery": "Tesla Cybercab",
-    "image": null
+    "image": "https://www.bing.com/th?id=ONUT.8KEPWiBk6bhXpclk33QFcQ&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    },
    {
     "title": "Bank of Maharashtra hack: 92.5 crore ka fraud kaise hua?",
