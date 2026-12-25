@@ -1,68 +1,71 @@
 
 ### Google daily search trends (IN) - 10 items
-- anvay dravid  [500+ searches]  23 Dec 2026 23:00  <-- niche
-    news: Another Dravid graduates to Karnataka senior cricket at 17
-    news: Anvay not flash in a pan but here to stay: Coach Jeshwanth
-- yes bank share  [500+ searches]  23 Dec 2026 23:00
-    news: Japan's Sumitomo Mitsui Financial Group open to raising Yes Bank stake beyond 25%: Report
-    news: Yes Bank Share Price in Focus as Japan's SMFG Plans to Raise Its Stake in the Company Beyond 25% to Expand Its
-- income  [200+ searches]  23 Dec 2026 22:50
-    news: I-T Department flags nearly Rs 10,000 cr in overseas income, nudges taxpayers to disclose earnings
-    news: Missed Foreign Asset Disclosure: Avoid Penalties Through FAST-DS 2026
-- लाभार्थी  [200+ searches]  23 Dec 2026 22:50
-    news: वर्ष 2021 में शुरुआत से अब तक लगभग 23 लाख लाभार्थियों को सहायता दी गई है: डॉ. वीरेंद्र कुमार
-    news: सीएम कमल योजना में 3.25 करोड़ आवेदन, प्रयागराज सबसे आगे, दूसरे नंबर पर सीतापुर-देखें पूरी लिस्ट
-- அறப்போர் இயக்கம்  [1000+ searches]  23 Dec 2026 22:50
-    news: ரூ.4,000 கோடி ஊழல்; கிறிஸ்டி குமாரசாமி, சுதா தேவி ஐஏஎஸ் மீது பகீர் குற்றச்சாட்டு
-    news: “ரேஷன் துறையில் ரூ.4,000 கோடிக்கு ஊழல்” - அறப்போர் இயக்கம் பரபரப்பு குற்றச்சாட்டு!
-- യാത്ര  [200+ searches]  23 Dec 2026 22:40
-- kospi  [2000+ searches]  23 Dec 2026 22:30
-    news: South Korean shares rise as US tech rally, trade truce extension lift sentiment
-    news: SK hynix Sinks 6% on 331-0 China Chip Bill: “China Can’t Buy the Best Chips”
-- amit satam  [200+ searches]  23 Dec 2026 22:30  <-- niche
-    news: मुंबईत राडा...! मनसे कार्यकर्ते आक्रमक; अमित साटम यांच्या कार्यालयावर दगडफेक अन् नारळ फेकले
-    news: Raj Thackeray and Ameet Satam: पार्टी कॅप, डायनासोरचा टी-शर्ट अन् जहरी मजकूर! ओशिवरामध्ये मनसेचा
-- शेख हसीना  [200+ searches]  23 Dec 2026 22:30
-    news: बंकर, रेत की बोरियाँ...शेख़ हसीना के एलान के बाद बॉर्डर पर क्या तैयारियां कर रहा है बांग्लादेश?
-    news: 26 दिसंबर को जमीन के रास्ते बांग्लादेश में वापसी करेंगी शेख हसीना, उनके राजनीतिक सहयोगी ने किया दावा
-- धूम 4  [200+ searches]  23 Dec 2026 22:30  <-- niche
-    news: पहले ना अब हां, धूम 4 को लेकर Ranbir Kapoor का यू-टर्न, YRF की फ्रेंचाइजी का बनेंगे नया चेहरा?
-    news: Dhoom 4 में हुई रणबीर कपूर की एंट्री? YRF की एक्शन फ्रेंचाइजी के अगले पार्ट पर आया सबसे बड़ा अपडेट
+- அஜித் குமார்  [200+ searches]  24 Dec 2026 23:20  <-- niche
+    news: அஜித் காட்டும் அன்பு அலைமோதுகிறது: பார்த்திபன்
+    news: Dare Devil படப்பிடிப்பில் அஜித் கைப்பட சமைத்துப் பரிமாறிய பிரியாணி: பார்த்திபன் நெகிழ்ச்சி
+- பாகிஸ்தான் தேசிய கிரிக்கெட் அணி  [1000+ searches]  24 Dec 2026 23:10
+    news: பாகிஸ்தான் சூப்பர் லீக்கில் இணையும் முன்னணி வீரர்கள் - ஐபிஎல் ஆதிக்கத்துக்கு சவால் விட முடியுமா?
+    news: “எங்களுக்கும் பணம் கொடுங்கள்” - பிஎஸ்எல் அணிகளுக்கு ஹாரிஸ் ராப் கோரிக்கை
+- investment fund  [200+ searches]  24 Dec 2026 23:10
+    news: SK Hynix to Commit $10 Billion to AI, Semiconductor Fund
+    news: SK Hynix says it will invest $10 billion in AI, semiconductors
+- நடிகர்  [200+ searches]  24 Dec 2026 23:10
+    news: நடிகை கண்ணை பார்த்தே நடிக்க மாட்டாராம்.. கண்ட இடத்துல பார்த்து நடிச்ச நடிகர்.. கடுப்பான ஹீரோயின்?
+    news: நெக்ஸ்ட் சிஎம்..! பிரேம் குமார் - ஃபகத் ஃபாசிலின் அசரீரி டிரைலர்!
+- भारतीय वायुसेना  [200+ searches]  24 Dec 2026 23:00
+    news: प्रो. डी के पाण्डेय का कॉलम: डिफेंस के क्षेत्र में भी हमारी "आत्मनिर्भरता' अब लगातार बढ़ रही है
+    news: स्वदेशी विमान ‘अंकुर’ से शुरू होगी वायुसेना के नए पायलटों की उड़ान
+- shaheen afridi  [200+ searches]  24 Dec 2026 23:00
+    news: PSL owners warned against ‘tall claims’ as Lahore co-owner says he’d pay Shaheen Afridi $8.4m if rules allow
+    news: PSL: Lahore Qalandars Owner Wants To Pay Shaheen Shah Afridi US$ 8.4 Million
+- uzbekistan vs thailand  [5000+ searches]  24 Dec 2026 22:40
+    news: THAI vs UZ, 3rd T20I, Uzbekistan tour of Thailand, 2026 - Commentary
+    news: 1st T20I, Uzbekistan in Thailand T20I Series at Bangkok, Dec 23 2026
+- கனரா வங்கி  [200+ searches]  24 Dec 2026 22:40
+    news: ஜனவரி 1 முதல் கனரா வங்கி, பேங்க் ஆப் இந்தியா விதிகளில் மாற்றம் - வாடிக்கையாளர்கள் கவனத்திற்கு!
+    news: வங்கி வாடிக்கையாளர்களுக்கு முக்கிய செய்தி: ஜனவரி 1 முதல் காசோலை விதிகளில் அதிரடி மாற்றம்!
+- sam altman movie  [200+ searches]  24 Dec 2026 22:40
+    news: Amazon Made One of the Year’s Buzziest Movies—Then Refused to Release It
+    news: Amazon Dropped ‘Artificial’ After CEO Andy Jassy Watched It
+- షేక్ హసీనా  [2000+ searches]  24 Dec 2026 22:10
+    news: Sheikh Hasina: ఇండిగో విమానంలో బంగ్లాదేశ్‌కు హసీనా.. కుదరకపోతే ‘బ్యాకప్‌ ప్లాన్‌’
+    news: 26న బంగ్లాదేశ్‌కు వస్తున్నా..!
 
 ### X (Twitter) India - top now, and staying power over the last 24 hourly lists
-Right now: #KingReview | #beerbicepsproposal | #राष्ट्रीय_उपभोक्ता_दिवस | #SanatanVibesDelhi | #2026ShikshaKaSaal | Jagadguru Rambhadracharya | Ranveer bhai | Suhana | Juhi | महावीर मंदिर | Thaman BGM | Merry Christmas | हनुमान मंदिर | One Day To Go | Siddharth Anand
+Right now: Merry Christmas | अटल बिहारी वाजपेयी | #AtalBihariVajpayee | #GoodGovernanceDay | #Reality | #PanditSunilBharala | #सुशासन_दिवस | भारतीय राजनीति | Kabir Is God | पंडित मदन मोहन मालवीय | पंडित सुनील | पुष्पांजलि अर्पित | Happy Tulsi Pujan Diwas | Santa | महान स्वतंत्रता सेनानी
 Strongest over the day (hours in the list):
-- महिला मोर्चा  [19 h]
-- Instagram Live  [18 h]  <-- niche
-- चौधरी चरण सिंह  [16 h]
-- Naseeruddin Shah  [20 h]
-- SCOUT BROKE IG LIVE RECORD  [14 h]
-- Clint Eastwood  [13 h]
-- जयंत चौधरी  [17 h]
-- Captain Smit Machchhar  [14 h]
-- QAZI COMING ON IG TOMORROW  [12 h]
-- 1 MILLION  [12 h]
-- #अन्नदाता_का_सम्मान  [8 h]
-- श्री हरि विष्णु  [9 h]
-- टनल परियोजना  [13 h]
-- A. First  [14 h]
-- Christmas  [8 h]
-- #NationalFarmersDay  [7 h]
-- HAPPY BIRTHDAY EISHA SINGH  [7 h]
-- B. 7000mAh  [14 h]
-- DEXX 4TH SINGLE EX  [15 h]
-- CRY LOUDER YUNG WON  [10 h]
-- श्री लक्ष्मी नारायण  [8 h]
-- #KisanDiwas  [6 h]
-- #DADA  [7 h]
-- A. 90W FlashCharge  [13 h]
-- Show Time  [8 h]
-- SCOUT YAR 12 LAKH PAR  [8 h]
-- #habuild21dayfreeyoga  [6 h]  <-- niche
-- Cristiano Ronaldo  [7 h]
-- राष्ट्रीय टीम  [10 h]
-- gullu above yogesh always  [7 h]
+- अटल बिहारी वाजपेयी  [26 h]
+- Christmas  [19 h]
+- Santa  [21 h]  <-- niche
+- Ishan Kishan  [13 h]
+- QAZI SHATTERED IG LIVE RECORD  [12 h]
+- #ranveerjuhi  [11 h]
+- Cuttack  [15 h]
+- 485M IG VIEWS  [11 h]
+- Bank of India  [16 h]
+- Merry Christmas  [9 h]
+- Instagram Live  [11 h]  <-- niche
+- QAZI HITS 1  [9 h]
+- #AtalBihariVajpayee  [11 h]
+- Shreyas Iyer  [12 h]
+- Gaddar  [15 h]
+- पंडित मदन मोहन मालवीय  [9 h]
+- भारतीय राजनीति  [8 h]
+- Adani Group  [13 h]
+- ब्राह्मण सम्मेलन  [12 h]
+- पूर्व संध्या  [14 h]
+- #GoodGovernanceDay  [9 h]
+- Jesus Christ  [12 h]
+- PCS-2024  [9 h]
+- #NayaSaalNayaCampus  [6 h]
+- Kabir Is God  [6 h]
+- ORGANIC FANS ELVISH ARMY  [7 h]
+- #XmarketingWithJpmedia  [6 h]
+- #DigitalGrowthWithJP  [6 h]  <-- niche
+- Merry Xmas  [13 h]
+- NH-65  [11 h]
 
 ### On-niche right now (check each before using)
+- Santa
 - Instagram Live
-- #habuild21dayfreeyoga
+- #DigitalGrowthWithJP

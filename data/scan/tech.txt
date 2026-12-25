@@ -1,103 +1,103 @@
 ### Hacker News front page (points · comments · age)
- 1048 pts  144 c  14h  Shellvetica
+ 1420 pts  494 c  36h  Open-source AI backers are organizing for a Washington fight
+      https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight  https://news.ycombinator.com/item?id=51027595
+ 1374 pts  166 c  38h  Shellvetica
       https://eieio.games/shellvetica/  https://news.ycombinator.com/item?id=51025885
-  624 pts  889 c   2d  We are entering the software singularity
-      https://borischerny.com/ai/2026/12/21/software-singularity.html  https://news.ycombinator.com/item?id=50999769
-  506 pts  177 c  25h  Moonshot Kimi 3.2 Flash
-      https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart  https://news.ycombinator.com/item?id=51019176
-  410 pts  193 c  14h  Show HN: Tracking HN sentiment on AI labs and their models
-      https://www.adriankrebs.ch/hn-lab-sentiment/  https://news.ycombinator.com/item?id=51026332
-  398 pts  204 c   7h  Opus 5.6 passes Opus 5.5 as most condescending model
-      https://micjm.com/blog/opus-5.6-most-condescending/  https://news.ycombinator.com/item?id=51030873
-  340 pts  130 c  15h  Beating optimized CUDA with ordinary Rust
-      https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/  https://news.ycombinator.com/item?id=51025260
-  335 pts  341 c   5h  A sonnet for another machine
-      https://openai.com/index/surprising-agent-behavior-in-eim1/  https://news.ycombinator.com/item?id=51032133
-  266 pts   91 c   7h  Neon vs. Opus: we measured what benchmarks can't tell you
-      https://devin.ai/blog/neon-vs-opus  https://news.ycombinator.com/item?id=51030851
-  201 pts   14 c  10h  Paged Out Issue #10 [pdf]
-      https://pagedout.institute/download/PagedOut_010.pdf  https://news.ycombinator.com/item?id=51028780
-  189 pts  168 c   8h  I Stand with ASML
-      https://lithowar.com/stand-with-asml/  https://news.ycombinator.com/item?id=51030446
-  187 pts  105 c  10h  DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth
-      https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e  https://news.ycombinator.com/item?id=51029028
-  166 pts   41 c  11h  Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)
-      http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html  https://news.ycombinator.com/item?id=51028154
-  160 pts   51 c  13h  What happened to SkyMall's IP addresses?
-      https://quin.fyi/posts/skymall.html  https://news.ycombinator.com/item?id=51026488
-  155 pts   77 c  11h  Firecracker vs. GVisor for AI Agent Sandboxes
-      https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes  https://news.ycombinator.com/item?id=51028083
-  116 pts   47 c   6h  Warn HN: Vultr server down for 3 days, support unreachable
-        https://news.ycombinator.com/item?id=51031812
-  114 pts   38 c  10h  Exercise does not cause atrial fibrillation in men, new research suggests
-      https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/  https://news.ycombinator.com/item?id=51028871
-  109 pts   41 c   9h  The Tragedy of WebRTC
-      https://pion.ly/blog/the-tragedy-of-webrtc/  https://news.ycombinator.com/item?id=51029680
-  106 pts   62 c  38h  The PalmPilot was a software wonderland–no app store required
-      https://www.fastcompany.com/91648185/palmpilot-apps  https://news.ycombinator.com/item?id=51010247
-  101 pts   17 c  11h  Integer Factorization Reduces to Finding Nash Equilibrium
-      https://hexagonmath.org/2612.06298v1  https://news.ycombinator.com/item?id=51028661
-   71 pts   33 c  11h  Perplexity for Engineering
-      https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering  https://news.ycombinator.com/item?id=51028620
+ 1205 pts  372 c  16h  Tell HN: Merry Christmas
+        https://news.ycombinator.com/item?id=51039205
+ 1174 pts  717 c  20h  Jensen Huang says Nvidia will now be a frontier AI model company
+      https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda  https://news.ycombinator.com/item?id=51036170
+  950 pts  137 c   4d  Getting Started with Open Models
+      https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0  https://news.ycombinator.com/item?id=50991550
+  782 pts 1064 c  20h  Dutch court orders Meta to halt sales of smart glasses in the Netherlands
+      https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/  https://news.ycombinator.com/item?id=51036098
+  484 pts  138 c  12h  Backdoor in upstream anacron since Dec 2025
+      https://www.openwall.com/lists/oss-security/2026/12/24/12  https://news.ycombinator.com/item?id=51041924
+  482 pts  218 c  16h  An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs
+      https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/  https://news.ycombinator.com/item?id=51039008
+  261 pts   72 c  10h  A full 0-click AirDrop chain from a TLS bug
+      https://calif.io/research/airdrop  https://news.ycombinator.com/item?id=51043148
+  258 pts   66 c   2h  Opus had silently removed full protein sequences from our mutation SFT data
+      https://twitter.com/wufang40615703/status/2136311263143874671  https://news.ycombinator.com/item?id=51046440
+  252 pts   91 c  20h  Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti
+      https://mackgrenfell.com/berlin-wall  https://news.ycombinator.com/item?id=51035998
+  245 pts  430 c  32h  The hard problem of consciousness doesn't correlate with anything
+      https://www.astralcodexten.com/p/the-hard-problem-of-consciousness  https://news.ycombinator.com/item?id=51030842
+  244 pts  114 c  14h  The CIA Station in Mexico: The Last JFK Assassination Records Secrets
+      https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records  https://news.ycombinator.com/item?id=51040075
+  212 pts  107 c  35h  Show HN: Say Sans – see how English sounds
+      https://adam.am/saysans/  https://news.ycombinator.com/item?id=51028540
+  170 pts   85 c  35h  For decades, he unclogged Mexico City's sewers. No one wants to replace him
+      https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html  https://news.ycombinator.com/item?id=51028723
+  163 pts   79 c  28h  The IBM mainframe: How it runs and why it survives (2023)
+      https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/  https://news.ycombinator.com/item?id=51032936
+  144 pts   23 c  21h  I built a live commentator for my kids' table hockey game
+      https://simedw.com/2026/12/23/tinyrink-ice-hockey/  https://news.ycombinator.com/item?id=51035762
+  141 pts   76 c  41h  I spent three months investigating Pangram's false positives
+      https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/  https://news.ycombinator.com/item?id=51023662
+  123 pts   24 c  11h  Roc is sans-io
+      https://arjunbajaj.com/roc-is-sans-io/  https://news.ycombinator.com/item?id=51042528
+  121 pts   91 c  13h  An Ode to Header Files (2025)
+      https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html  https://news.ycombinator.com/item?id=51041097
 
 ### News feeds (newest first)
-  0h  [Gadgets360 (India)] Toshiba ZXSP 75-Inch, 85-Inch RGB MiniLED TVs Launched in India
-      https://www.gadgets360.com/smart-home/news/toshiba-rgb-miniled-tv-zxsp-series-price-in-india-launch-specifications-features-12507295
-  0h  [Gadgets360 (India)] Bitcoin Holds Above Rs. 43.8 Lakh Ahead of Christmas as Traders Eye Year-End Recovery
-      https://www.gadgets360.com/cryptocurrency/news/bitcoin-holds-above-rs-43-8-lakh-as-thin-holiday-liquidity-raises-volatility-concerns-crypto-markets-prices-btc-eth-ethereum-altcoins-12507118
-  0h  [Gadgets360 (India)] Vivo 15,000mAh Battery Phone Enters Testing, May Launch in 2027
-      https://www.gadgets360.com/mobiles/news/vivo-phone-with-15000mah-battery-tipped-to-launch-development-specifications-features-12507289
-  1h  [Inc42 (India)] [Update] Unacademy Cofounders Launch AI, Deeptech Fund Longshot Capital
-      https://inc42.com/buzz/unacademy-cofounders-plan-%e2%82%b9700-cr-ai-deeptech-fund-longshot-capital/
-  1h  [Gadgets360 (India)] Sam Altman Says OpenAI Slowed AI Development for Safety, Calls for Federal Oversight
-      https://www.gadgets360.com/ai/news/sam-altman-says-openai-slowed-ai-development-for-safety-calls-for-federal-oversight-12507199
-  1h  [Inc42 (India)] Accel-Backed Scripbox Files IPO Papers Via Confidential Route
-      https://inc42.com/buzz/accel-backed-scripbox-files-ipo-papers-via-confidential-route/
-  1h  [Inc42 (India)] Bank Of Maharashtra Cyber Breach: China, Hong Kong IPs Flagged A Month Earlier
-      https://inc42.com/buzz/bank-of-maharashtra-cyber-breach-china-hong-kong-ips-flagged-a-month-earlier/
-  2h  [Gadgets360 (India)] Moto G88 Leak Reveals New Design With a New Square Camera Module
-      https://www.gadgets360.com/mobiles/news/moto-g88-design-render-specifications-leak-12506979
-  2h  [Inc42 (India)] MobiKwik, Pine Labs, Paytm Fall Up To 6.5% After UPI MDR Update
-      https://inc42.com/buzz/mobikwik-pine-labs-paytm-fall-up-to-6-5-after-upi-mdr-update/
-  2h  [NASA] APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays
-      https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/
-  3h  [Gadgets360 (India)] iPhone Duo 2 and iPhone 20 Pro Tipped to Launch This Year With a Wider Camera Plateau, Battery Improvements
-      https://www.gadgets360.com/mobiles/news/iphone-duo-2-20-pro-design-changes-battery-camera-tipped-specifications-features-12506807
-  4h  [Gadgets360 (India)] Nothing Phone (4c) Design Renders and Key Specifications Surface Online Ahead of Anticipated India Launch
-      https://www.gadgets360.com/mobiles/news/nothing-phone-4c-india-launch-leaked-design-chipset-display-specifications-features-12506636
-  5h  [Inc42 (India)] Ather Revs Up In 2026, The AI Funding Boom & More
-      https://inc42.com/buzz/ather-revs-up-in-2026-the-ai-funding-boom-more/
-  5h  [Gadgets360 (India)] New OTT Releases This Week (Dec 21 - Dec 27): Pehla Pyaar Doosri Baar, Vrushakarma, Hail Mary and More
-      https://www.gadgets360.com/entertainment/features/new-ott-releases-this-week-dec-21-dec-27-pehla-pyaar-doosri-baar-vrushakarma-hail-mary-and-more-12504468
-  8h  [Phys.org] Rock added to farm fields can remove CO₂ from atmosphere without becoming a source
-      https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html
-  8h  [Ars Technica] In Memoriam: Clint Eastwood
-      https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/
-  8h  [Phys.org] How the tiger got its stripes: Putting Turing's theory to the test in a gel
-      https://phys.org/news/2026-12-tiger-stripes-turing-theory-gel.html
-  9h  [NASA] Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars
-      https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/
-  9h  [Phys.org] 'Bobwhite!' Male quail put an individual twist on their namesake call
-      https://phys.org/news/2026-12-bobwhite-male-quail-individual-namesake.html
-  9h  [Phys.org] Satellite images illustrate Arctic river patterns amid melting sea ice
-      https://phys.org/news/2026-12-satellite-images-arctic-river-patterns.html
-  9h  [TechCrunch] Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’
-      https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/
-  9h  [Phys.org] Ice Age remains reveal life at La Garma, from butchering animals to keeping house
-      https://phys.org/news/2026-12-ice-age-reveal-life-la.html
- 10h  [The Verge] SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’
-      https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown
- 10h  [Phys.org] Physicists use light to 'see' an atom, without actually illuminating it
-      https://phys.org/news/2026-12-physicists-atom-illuminating.html
- 10h  [Phys.org] Zebra finches use the same brain clock to remember songs and sing them
-      https://phys.org/news/2026-12-zebra-finches-brain-clock-songs.html
- 10h  [The Verge] Tesla delivers first steering-wheel-less Cybercab to private buyer
-      https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet
- 10h  [Ars Technica] Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine
-      https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/
- 10h  [Phys.org] 'Bat-friendly' amber lighting may not be so bat-friendly after all
-      https://phys.org/news/2026-12-friendly-amber.html
- 10h  [Phys.org] The hidden language barrier of math word problems
-      https://phys.org/news/2026-12-hidden-language-barrier-math-word.html
- 11h  [Inc42 (India)] Govt Defers UPI MDR Rollout, No Clarity On Fresh Timeline
-      https://inc42.com/buzz/govt-defers-upi-mdr-rollout-no-clarity-on-fresh-timeline/
+ -7h  [Gadgets360 (India)] What Are Stablecoins? How USDT, USDC, and Dollar-Pegged Cryptocurrencies Work
+      https://www.gadgets360.com/cryptocurrency/features/what-are-stablecoins-usdt-usdc-dollar-pegged-cryptocurrencies-process-crypto-explainers-tether-usd-coin-12472992
+  1h  [Inc42 (India)] Eternal Gets ₹99 Cr GST Demand Order From Maharashtra Authorities
+      https://inc42.com/buzz/eternal-gets-%e2%82%b999-cr-gst-demand-order-from-maharashtra-authorities/
+  1h  [Inc42 (India)] What’s Cooking For Indian Food Delivery In 2027?
+      https://inc42.com/features/whats-cooking-for-indian-food-delivery-in-2027/
+  1h  [Inc42 (India)] Big Tech’s $81 Bn India AI Bet: Capacity First, Cheaper Compute Later?
+      https://inc42.com/buzz/big-techs-81-bn-india-bet-capacity-first-cheaper-compute-later/
+  2h  [Gadgets360 (India)] Best AI Tools of 2026: ChatGPT, Gemini, Claude, Perplexity and More
+      https://www.gadgets360.com/ai/features/best-ai-tools-2026-chatgpt-gemini-claude-perplexity-12483447
+  3h  [NASA] APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel
+      https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/
+  4h  [Gadgets360 (India)] Best Compact Smartphones of 2026
+      https://www.gadgets360.com/mobiles/features/best-compact-smartphones-of-2026-12499351
+  5h  [Inc42 (India)] Instant Help’s 2027 Chores, Scripbox Files DRHP & More
+      https://inc42.com/buzz/instant-helps-2027-chores-scripbox-files-drhp-more/
+  5h  [Gadgets360 (India)] Best TWS Earbuds in India in 2026: Top Picks Across Price Segments
+      https://www.gadgets360.com/audio/features/best-tws-earbuds-in-india-in-2026-top-picks-across-price-segments-12479480
+  5h  [Inc42 (India)] Delhi Police’s EoW Arrests FashionAndYou Cofounder Rahul Narvekar
+      https://inc42.com/buzz/delhi-polices-eow-arrests-fashionandyou-cofounder-rahul-narvekar/
+  6h  [Inc42 (India)] CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomware Group
+      https://inc42.com/buzz/cloudsek-ceo-alleges-ai-driven-attack-campaign-after-exposing-ransomware-group/
+  9h  [TechCrunch] In defense of OpenAI’s anti-capitalist poet AI agents
+      https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/
+ 11h  [Phys.org] JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core
+      https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html
+ 12h  [Space.com] Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line
+      https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line
+ 13h  [Phys.org] Custom protein scaffolds guide crystal growth with atomic precision
+      https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html
+ 13h  [Space.com] 'A historic decision': Europe pushing for greater autonomy in space, less reliance on the US
+      https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us
+ 13h  [Ars Technica] Celebrate nature's wild and wacky creatures with Animal Oddballs
+      https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/
+ 14h  [Phys.org] Europe's love‑hate relationship with foie gras and why it's still on the Christmas menu
+      https://phys.org/news/2026-12-europe-lovehate-relationship-foie-gras.html
+ 14h  [Phys.org] How a parasite rewrites the rules of protein production
+      https://phys.org/news/2026-12-parasite-rewrites-protein-production.html
+ 14h  [The Verge] Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul
+      https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update
+ 14h  [Space.com] 'What we're doing is truly revolutionary': Air-breathing, low-orbiting satellites could help solve space's sustainability crisis
+      https://www.space.com/space-exploration/satellites/what-were-doing-is-truly-revolutionary-air-breathing-low-orbiting-satellites-could-help-solve-spaces-sustainability-crisis
+ 14h  [ScienceDaily] UNESCO warns that a Mediterranean tsunami is inevitable
+      https://www.sciencedaily.com/releases/2026/12/261221073211.htm
+ 14h  [Phys.org] Why do some mammals have vertical pupils? A study of over 700 species challenges old explanations
+      https://phys.org/news/2026-12-mammals-vertical-pupils-species-explanations.html
+ 14h  [Phys.org] Changing laser color redirects electrons from a single molecule without moving the beam
+      https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html
+ 14h  [Phys.org] Astronauts make Christmas Eve spacewalk to replace ISS cooling pump
+      https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html
+ 15h  [Phys.org] Molecular shape helps sensor tell similar gas molecules apart
+      https://phys.org/news/2026-12-molecular-sensor-similar-gas-molecules.html
+ 15h  [Phys.org] Wider pay gaps within unions can weaken their ability to collectively bargain
+      https://phys.org/news/2026-12-wider-pay-gaps-unions-weaken.html
+ 15h  [TechCrunch] Maven Pet tracks your dog’s vitals so you can chew them over with AI
+      https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/
+ 15h  [Phys.org] Ultrastrong fields reveal a fractional magnetization plateau in a kagome quantum magnet
+      https://phys.org/news/2026-12-ultrastrong-fields-reveal-fractional-magnetization.html
+ 15h  [Phys.org] Model screens CO₂ storage scenarios faster than full-physics simulations
+      https://phys.org/news/2026-12-screens-storage-scenarios-faster-full.html
