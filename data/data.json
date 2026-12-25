@@ -1,5 +1,5 @@
 {
- "updated": 1798150881,
+ "updated": 1798162470,
  "youtube": [
   {
    "handle": "@TheGuyThatExplainsstuff",
@@ -82,13 +82,13 @@
     "id": "PiCw9ZMeF0k",
     "title": "Vishnu ji ki ye photo asal mein tumhari hai | Tat Tvam Asi, Chandogya Upanishad #shorts",
     "published": "2026-12-24T14:30:03+00:00",
-    "views": 1992,
+    "views": 2631,
     "recent": [
      {
       "id": "PiCw9ZMeF0k",
       "title": "Vishnu ji ki ye photo asal mein tumhari hai | Tat Tvam Asi, Chandogya Upanishad #shorts",
       "published": "2026-12-24T14:30:03+00:00",
-      "views": 1992
+      "views": 2631
      },
      {
       "id": "GRHocV3zd-4",
@@ -157,31 +157,31 @@
     "id": "95WmKy3A2q0",
     "title": "Same prompt, 2 AI models: kiski anime fight better hai? | GPT 6.3 Astra vs Claude Opus 5.6 #shorts",
     "published": "2026-12-24T16:30:05+00:00",
-    "views": 772,
+    "views": 809,
     "recent": [
      {
       "id": "95WmKy3A2q0",
       "title": "Same prompt, 2 AI models: kiski anime fight better hai? | GPT 6.3 Astra vs Claude Opus 5.6 #shorts",
       "published": "2026-12-24T16:30:05+00:00",
-      "views": 772
+      "views": 809
      },
      {
       "id": "YeuoFGjph3M",
       "title": "Skydive is free: maine bas bola, computer ne khud kaam kiya | ChatGPT Skydive Hindi #shorts",
       "published": "2026-12-24T12:51:31+00:00",
-      "views": 303
+      "views": 311
      },
      {
       "id": "DWuXrwXG5lw",
       "title": "Same prompt, 2 AI models: kiski samurai fight better hai? | Claude Opus 5.5 vs Opus 5.6 #shorts",
       "published": "2026-12-23T14:30:11+00:00",
-      "views": 105
+      "views": 108
      },
      {
       "id": "P0w7vnTsRpA",
       "title": "Free Claude Sonnet 5.6 ne paid GPT-6.3 Astra ko 8 mein se 5 tests mein haraya",
       "published": "2026-12-22T15:52:38+00:00",
-      "views": 1007
+      "views": 1011
      }
     ]
    },
@@ -190,133 +190,125 @@
   }
  ],
  "ideas": {
-  "generated": "2026-12-24T07:10:00+05:30",
+  "generated": "2026-12-25T07:10:00+05:30",
   "by": "Morning research (Sonnet)",
   "myth": [
    {
-    "title": "Tulsi Pujan 25 Dec: Vrinda ne Vishnu ko shraap kyun diya?",
-    "hook": "Tulsi ki pooja ke peeche Vrinda aur Jalandhar ki katha hai. Vishnu ko patthar kyun banna pada?",
-    "why": "\"Tulsi Pujan Diwas\" 10 h in X India (scan 23 Dec) · date is Fri 25 Dec, tomorrow · Vrinda katha",
+    "title": "Sabarimala Mandala Pooja 27 Dec: Thanka Anki ki yatra",
+    "hook": "41 din ke vrat ka anth aa raha hai. Ayyappa ko Thanka Anki kaise pahunchti hai?",
+    "why": "Thanka Anki procession left Aranmula 23 Dec · Mandala Pooja in 2 days · yesterday's idea, now closer",
     "facts": [
-     "Tulsi Pujan Diwas is on 25 Dec every year; it is a modern observance, not a lunar-calendar festival",
-     "Skanda, Padma and Shiva Purana tell of Vrinda, wife of the asura Jalandhara; versions differ in detail",
-     "Tradition: Vrinda's curse made Vishnu a Shaligram stone; Tulsi Vivah on Kartik Ekadashi recalls this"
+     "Most sources give Mandala Pooja as Sun 27 Dec 2026; some calendars say 26 Dec. Check TDB",
+     "Thanka Anki procession left Aranmula 23 Dec and is due at the Sannidhanam 6 pm on 26 Dec, reports say",
+     "Reports say the temple closes at 11 pm on 27 Dec after Mandala Pooja"
     ],
-    "window": "Calendar · post today, 24 Dec",
-    "score": 9,
-    "sources": [
-     "drikpanchang.com",
-     "wikipedia.org",
-     "hindutone.com"
-    ],
-    "imageQuery": "Tulsi Pujan Diwas",
-    "image": "https://www.bing.com/th?id=ONUT.qjbQTtDns4RbK-RA9c5Rig&pid=News&w=900&h=1200&c=7&rs=1&p=0"
-   },
-   {
-    "title": "Sabarimala Mandala Pooja 27 Dec: Ayyappa ka 41 din ka vrat",
-    "hook": "41 din ka Mandala vrat 27 December ko poora hota hai. Sabarimala ka ye safar kya hai?",
-    "why": "Mandala Pooja in 3 days · Makaravilakku in 21 days · \"ശബരിമല\" 200+ searches in Google Trends India (21 Dec)",
-    "facts": [
-     "Most sources give Mandala Pooja as Sun 27 Dec 2026; Drik Panchang lists Sat 26 Dec. Check TDB",
-     "Hindu-blog says the temple reopens for the Makaravilakku season on 30 Dec 2026 at 17:30",
-     "Prokerala lists Makaravilakku as Thu 14 Jan 2027; no temple confirmation found yet"
-    ],
-    "window": "Calendar · post by 25-26 Dec",
+    "window": "Calendar · post today-26 Dec",
     "score": 8,
     "sources": [
-     "prokerala.com",
-     "drikpanchang.com",
-     "hindu-blog.com"
+     "sabarimalauptodate.in",
+     "prokerala.com"
     ],
     "imageQuery": "Sabarimala Ayyappa temple",
     "image": "https://www.bing.com/th?id=ONUT.MNT7dnwC-0c6KfXMobGcJQ&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    },
    {
-    "title": "Saphala Ekadashi 3 Jan: Lumpaka ki katha aur 'Saphala' naam",
-    "hook": "Ek bigda hua rajkumar bina jaane vrat rakh kar kaise tar gaya? Saphala Ekadashi ki katha.",
-    "why": "Calendar hit in 10 days · Drik Panchang and HinduTone agree · first Ekadashi of 2027 · Vishnu vrat katha",
+    "title": "Saphala Ekadashi 3 Jan: bigde rajkumar ki Vishnu katha",
+    "hook": "Ek rajkumar ko jungle bhej diya gaya. Anjaane mein rakha vrat use kaise bacha gaya?",
+    "why": "\"श्री हरि विष्णु\" 9 h, \"श्री लक्ष्मी नारायण\" 8 h in X India · Saphala Ekadashi in 9 days · Vishnu vrat katha",
     "facts": [
-     "Saphala Ekadashi: Sun 3 Jan 2027 (Smarta); some Vaishnava calendars say Mon 4 Jan. Check Drik Panchang",
-     "Drik Panchang: Ekadashi tithi 2 Jan 2:24 PM to 3 Jan 4:08 PM; Delhi parana Mon 4 Jan, 7:15-9:19 AM",
-     "Katha: Prince Lumpaka, son of King Mahishmana, is redeemed after keeping the fast unknowingly"
+     "Saphala Ekadashi: Sun 3 Jan 2027; some Vaishnava calendars say Mon 4 Jan. Check Drik Panchang",
+     "Ekadashi tithi: 2 Jan 2:24 PM to 3 Jan 4:08 PM IST, per calendar sites",
+     "Padma Purana, Uttara-Khanda ch. 40: king of Mahishmata's banished son keeps the fast unknowingly"
     ],
     "window": "Calendar · post by 30 Dec-1 Jan",
     "score": 6,
     "sources": [
-     "drikpanchang.com",
-     "hindutone.com"
+     "wisdomlib.org",
+     "dharmayana.in"
     ],
     "imageQuery": "Vishnu Ekadashi vrat",
     "image": "https://www.bing.com/th?id=ONUT.9XIutUrTX8JPvhZseSX7_Q&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+   },
+   {
+    "title": "Sankranti 15 Jan: Bhishma ne Uttarayan ka intezar kyun kiya?",
+    "hook": "Baanon ki shaiya par lete Bhishma ne Uttarayan tak apni mrityu kyun rok li?",
+    "why": "Makar Sankranti in 21 days · Mahabharat tie-in · calendar hit, Sankranti date sources differ",
+    "facts": [
+     "Most sources give Makar Sankranti as Fri 15 Jan 2027; a few list Thu 14 Jan. Check Drik Panchang",
+     "Tradition: wounded Bhishma delayed his death until Uttarayana, the sun's northward journey",
+     "Bhishma Ashtami (Magha Shukla Ashtami) marks his death; sources differ on days he waited"
+    ],
+    "window": "Calendar · post by 11-13 Jan",
+    "score": 5,
+    "sources": [
+     "drikpanchang.com",
+     "wikipedia.org"
+    ],
+    "imageQuery": "Bhishma Pitamah arrow bed",
+    "image": null
    }
   ],
   "tech": [
    {
-    "title": "Starship Flight 16: pehli baar dono hisse pakde gaye?",
-    "hook": "SpaceX ne Starship ka booster aur ship dono tower se pakadne ka daava kiya. Ye kyun bada hai?",
-    "why": "HN 1359 pts 724 c 11 h (scan 23 Dec) · Phys.org: first double catch, 1 h · Flight 16 retry",
+    "title": "Tesla Cybercab: bina steering wala pehla car customer ko",
+    "hook": "Tesla ne bina steering aur pedal wali Cybercab ek private buyer ko di. Khud chal kar pahunchi!",
+    "why": "The Verge: first Cybercab to private buyer, 10 h (scan) · web reports confirm 23 Dec delivery · 2 sources",
     "facts": [
-     "Phys.org headline: SpaceX scores its first double catch of Starship in its drive for full reusability",
-     "Reports say Flight 16 launched Monday; the V3 Super Heavy booster was caught at the Texas tower",
-     "Reports say the ship carried 24 Starlink satellites; Flight 15 caught the ship but lost the booster"
+     "Reports say the first private Cybercab went to Matt Holm in Austin on 23 Dec 2026",
+     "Reports say it drove itself, empty, from Gigafactory Texas to his street in about 68 minutes",
+     "Reports say $29,990 plus $299 a month Autonomy Subscription; regulators still audit safety certification"
     ],
     "window": "Breaking · post within 1-2 days",
-    "score": 9,
+    "score": 8,
     "sources": [
-     "phys.org",
-     "news.ycombinator.com",
-     "spacepolicyonline.com"
+     "theverge.com",
+     "teslant.com"
     ],
-    "imageQuery": "SpaceX Starship catch tower",
-    "image": "https://www.bing.com/th?id=ONUT.TAUXlzIROtH7RUQUIoLQdg&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+    "imageQuery": "Tesla Cybercab",
+    "image": null
    },
    {
-    "title": "Google ne Gemini ko frontier par kaise wapas pahunchaya?",
-    "hook": "Kuch mahine pehle Google peeche tha. Ab Gemini wapas aage hai. Post-training ka raaz kya hai?",
-    "why": "HN 364 pts 167 c 11 h (scan 23 Dec) · Lenny's Podcast episode with Melvin Johnson, Gemini post-training",
+    "title": "Bank of Maharashtra hack: 92.5 crore ka fraud kaise hua?",
+    "hook": "Ek bank se 1,113 galat transactions, 57 banks tak. China-Hong Kong IPs ek mahine pehle flag hue the!",
+    "why": "Inc42: IPs flagged a month earlier, 1 h (scan) · web reports agree on ₹92.5 cr · 2 sources · attribution unconfirmed",
     "facts": [
-     "Melvin Johnson oversees Gemini post-training at Google DeepMind, per Lenny's Newsletter",
-     "Reports say Google moved to faster releases, every 2-3 weeks, instead of a slow cadence",
-     "Reports say when score and feel clashed, the team kept better feel and gave up about 2% capability"
+     "Reports say about ₹92.52 crore in 1,113 unauthorised transactions across 57 banks",
+     "Reports say the MahaPay corporate portal was hit; breach began about 14 Dec, found 17 Dec",
+     "Reports say the IPs were flagged at a 19 Nov meeting; attacker identity is not confirmed"
+    ],
+    "window": "Developing · post within 1-2 days",
+    "score": 8,
+    "sources": [
+     "inc42.com",
+     "the420.in"
+    ],
+    "imageQuery": "Bank of Maharashtra",
+    "image": "https://www.bing.com/th?id=ONUT.BozPF0r8IL_WB8Obg1Ebvg&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+   },
+   {
+    "title": "UPI MDR phir ruka: 0.4% charge kab lagega?",
+    "hook": "UPI par merchant fee ka plan phir taal diya gaya. Kisko dena padta aur kisko nahi?",
+    "why": "Inc42: Govt defers UPI MDR rollout, 11 h (scan) · Inc42 fintech stocks fall up to 6.5%, 2 h · ANI/Tribune confirm · 2 sources",
+    "facts": [
+     "Reports say proposed MDR is 0.4% on eligible merchant payments above Rs 2,000, capped at Rs 300",
+     "Person-to-person UPI stays free; small merchants up to Rs 1 lakh a month stay exempt, reports say",
+     "Reports say Govt told Parliament about 23 Dec the rollout is deferred; no new date announced"
     ],
     "window": "Developing · post within 2-3 days",
-    "score": 5,
+    "score": 7,
     "sources": [
-     "blog.google",
-     "lennysnewsletter.com",
-     "startuphub.ai"
+     "inc42.com",
+     "aninews.in"
     ],
-    "imageQuery": "Google Gemini DeepMind",
-    "image": "https://www.bing.com/th?id=ONUT.aNMAUMBjCMKVp64GaH4QyQ&pid=News&w=900&h=1200&c=7&rs=1&p=0"
-   },
-   {
-    "title": "Redmi Note 18 series launch: 10,080mAh battery wala phone",
-    "hook": "Redmi ne Note 18, Pro aur Pro Max launch kiye. Battery 10,080mAh tak. Kya ye sach mein kaam ki hai?",
-    "why": "Gadgets360 (India) lead launch story, 3 h (scan 23 Dec) · single source · price not yet checked",
-    "facts": [
-     "Gadgets360 headline: Redmi Note 18 Pro Max, Note 18 Pro and Note 18 launched",
-     "Gadgets360 says battery goes up to 10,080mAh",
-     "Gadgets360 says the series has a 7-inch display"
-    ],
-    "window": "Event · post within 2-3 days",
-    "score": 4,
-    "sources": [
-     "gadgets360.com"
-    ],
-    "imageQuery": "Redmi Note 18 Pro Max",
-    "image": "https://www.bing.com/th?id=ONUT.9_o6DpN2z-8HZl7Yf6GLMw&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+    "imageQuery": "UPI payment India",
+    "image": "https://www.bing.com/th?id=ONUT.-88qPQwAhhX7uW_S6cltow&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    }
   ],
   "future": [
    {
-    "date": "25 Dec",
-    "title": "Tulsi Pujan Diwas",
-    "note": "Modern observance fixed on 25 Dec"
-   },
-   {
     "date": "27 Dec",
     "title": "Sabarimala Mandala Pooja",
-    "note": "Drik Panchang says 26 Dec; most sources say 27 Dec"
+    "note": "Some calendars say 26 Dec; most say 27 Dec"
    },
    {
     "date": "3 Jan",
@@ -324,9 +316,14 @@
     "note": "Some Vaishnava calendars say 4 Jan; check Drik Panchang"
    },
    {
-    "date": "14 Jan",
-    "title": "Makaravilakku, Sabarimala",
-    "note": "Prokerala says 14 Jan; Makar Sankranti is 15 Jan per one calendar"
+    "date": "12 Jan",
+    "title": "Swami Vivekananda Jayanti",
+    "note": "National Youth Day"
+   },
+   {
+    "date": "15 Jan",
+    "title": "Makar Sankranti",
+    "note": "Most sources say 15 Jan; some say 14 Jan"
    }
   ]
  }
