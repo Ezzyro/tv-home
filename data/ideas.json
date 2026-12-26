@@ -1,132 +1,98 @@
 {
-  "generated": "2026-12-25T07:10:00+05:30",
+  "generated": "2026-12-26T07:10:00+05:30",
   "by": "Morning research (Sonnet)",
   "myth": [
     {
-      "title": "Sabarimala Mandala Pooja 27 Dec: Thanka Anki ki yatra",
-      "hook": "41 din ke vrat ka anth aa raha hai. Ayyappa ko Thanka Anki kaise pahunchti hai?",
-      "why": "Thanka Anki procession left Aranmula 23 Dec · Mandala Pooja in 2 days · yesterday's idea, now closer",
+      "title": "Mandala Pooja 27 Dec: Ayyappa ka Thanka Anki shringar",
+      "hook": "41 din ka vrat kal poora hota hai. Ayyappa ko sone ki Thanka Anki kaun pehnata hai?",
+      "why": "Thanka Anki left Aranmula 23 Dec · Mandala Pooja in 1 day · Kerala Kaumudi report 24 Dec · yesterday's idea, now closer",
       "facts": [
-        "Most sources give Mandala Pooja as Sun 27 Dec 2026; some calendars say 26 Dec. Check TDB",
-        "Thanka Anki procession left Aranmula 23 Dec and is due at the Sannidhanam 6 pm on 26 Dec, reports say",
-        "Reports say the temple closes at 11 pm on 27 Dec after Mandala Pooja"
+        "Sun 27 Dec 2026 is the listed Mandala Pooja date; official TDB confirmation still advised",
+        "Reports say the Thanka Anki left Aranmula Parthasarathy Temple on 23 Dec for Sabarimala",
+        "Tradition: the golden attire is a Travancore royal gift, kept at Aranmula after the pooja"
       ],
-      "window": "Calendar · post today-26 Dec",
+      "window": "Calendar · post today, 26 Dec",
       "score": 8,
-      "sources": [
-        "sabarimalauptodate.in",
-        "prokerala.com"
-      ],
+      "sources": ["hindutone.com", "keralakaumudi.com", "onmanorama.com"],
       "imageQuery": "Sabarimala Ayyappa temple"
     },
     {
       "title": "Saphala Ekadashi 3 Jan: bigde rajkumar ki Vishnu katha",
       "hook": "Ek rajkumar ko jungle bhej diya gaya. Anjaane mein rakha vrat use kaise bacha gaya?",
-      "why": "\"श्री हरि विष्णु\" 9 h, \"श्री लक्ष्मी नारायण\" 8 h in X India · Saphala Ekadashi in 9 days · Vishnu vrat katha",
+      "why": "Saphala Ekadashi in 8 days · confirmed again today on 2 calendar sites · Vishnu vrat katha, evergreen story",
       "facts": [
         "Saphala Ekadashi: Sun 3 Jan 2027; some Vaishnava calendars say Mon 4 Jan. Check Drik Panchang",
-        "Ekadashi tithi: 2 Jan 2:24 PM to 3 Jan 4:08 PM IST, per calendar sites",
-        "Padma Purana, Uttara-Khanda ch. 40: king of Mahishmata's banished son keeps the fast unknowingly"
+        "Next Ekadashi, Pausha Putrada, is 18 Jan (Smarta); many Vaishnava calendars say 19 Jan",
+        "Padma Purana, Uttara-Khanda: a king's banished son keeps the fast unknowingly"
       ],
       "window": "Calendar · post by 30 Dec-1 Jan",
       "score": 6,
-      "sources": [
-        "wisdomlib.org",
-        "dharmayana.in"
-      ],
+      "sources": ["hindutone.com", "astroyogi.com", "wisdomlib.org"],
       "imageQuery": "Vishnu Ekadashi vrat"
     },
     {
       "title": "Sankranti 15 Jan: Bhishma ne Uttarayan ka intezar kyun kiya?",
       "hook": "Baanon ki shaiya par lete Bhishma ne Uttarayan tak apni mrityu kyun rok li?",
-      "why": "Makar Sankranti in 21 days · Mahabharat tie-in · calendar hit, Sankranti date sources differ",
+      "why": "Makar Sankranti in 20 days · Mahabharat tie-in · calendar hit, Sankranti date sources differ",
       "facts": [
         "Most sources give Makar Sankranti as Fri 15 Jan 2027; a few list Thu 14 Jan. Check Drik Panchang",
         "Tradition: wounded Bhishma delayed his death until Uttarayana, the sun's northward journey",
-        "Bhishma Ashtami (Magha Shukla Ashtami) marks his death; sources differ on days he waited"
+        "Mahabharata, Bhishma Parva and Anushasana Parva: Bhishma lies on the bed of arrows"
       ],
       "window": "Calendar · post by 11-13 Jan",
       "score": 5,
-      "sources": [
-        "drikpanchang.com",
-        "wikipedia.org"
-      ],
+      "sources": ["hindu-blog.com", "drikpanchang.com"],
       "imageQuery": "Bhishma Pitamah arrow bed"
     }
   ],
   "tech": [
     {
-      "title": "Tesla Cybercab: bina steering wala pehla car customer ko",
-      "hook": "Tesla ne bina steering aur pedal wali Cybercab ek private buyer ko di. Khud chal kar pahunchi!",
-      "why": "The Verge: first Cybercab to private buyer, 10 h (scan) · web reports confirm 23 Dec delivery · 2 sources",
+      "title": "Nvidia ab frontier AI model banayega: Nemotron kya hai?",
+      "hook": "Chip wali Nvidia ab khud AI model bana rahi hai. Open-source ka ye daav kya hai?",
+      "why": "HN 1174 pts 20h \"Nvidia will now be a frontier AI model company\" · Nvidia newsroom confirms Nemotron Coalition · 2 sources",
       "facts": [
-        "Reports say the first private Cybercab went to Matt Holm in Austin on 23 Dec 2026",
-        "Reports say it drove itself, empty, from Gigafactory Texas to his street in about 68 minutes",
-        "Reports say $29,990 plus $299 a month Autonomy Subscription; regulators still audit safety certification"
-      ],
-      "window": "Breaking · post within 1-2 days",
-      "score": 8,
-      "sources": [
-        "theverge.com",
-        "teslant.com"
-      ],
-      "imageQuery": "Tesla Cybercab"
-    },
-    {
-      "title": "Bank of Maharashtra hack: 92.5 crore ka fraud kaise hua?",
-      "hook": "Ek bank se 1,113 galat transactions, 57 banks tak. China-Hong Kong IPs ek mahine pehle flag hue the!",
-      "why": "Inc42: IPs flagged a month earlier, 1 h (scan) · web reports agree on ₹92.5 cr · 2 sources · attribution unconfirmed",
-      "facts": [
-        "Reports say about ₹92.52 crore in 1,113 unauthorised transactions across 57 banks",
-        "Reports say the MahaPay corporate portal was hit; breach began about 14 Dec, found 17 Dec",
-        "Reports say the IPs were flagged at a 19 Nov meeting; attacker identity is not confirmed"
+        "Nvidia launched the Nemotron Coalition of AI labs to build open frontier models",
+        "Reports say the first project is a base model built with Mistral AI, to be open-sourced",
+        "Nemotron 3 Ultra is already released as an open model for long-running agents"
       ],
       "window": "Developing · post within 1-2 days",
-      "score": 8,
-      "sources": [
-        "inc42.com",
-        "the420.in"
-      ],
-      "imageQuery": "Bank of Maharashtra"
+      "score": 7,
+      "sources": ["nvidianews.nvidia.com", "vectorwire.ai"],
+      "imageQuery": "Jensen Huang Nvidia"
     },
     {
-      "title": "UPI MDR phir ruka: 0.4% charge kab lagega?",
-      "hook": "UPI par merchant fee ka plan phir taal diya gaya. Kisko dena padta aur kisko nahi?",
-      "why": "Inc42: Govt defers UPI MDR rollout, 11 h (scan) · Inc42 fintech stocks fall up to 6.5%, 2 h · ANI/Tribune confirm · 2 sources",
+      "title": "ISS ka cooling system fail: Christmas Eve spacewalk",
+      "hook": "Christmas ki raat ISS ka cooling system kharab hua. Astronauts ko bahar nikalna pada!",
+      "why": "Space.com + Phys.org both cover Christmas Eve spacewalk, 12-14 h (scan) · follow-up walk planned 26 Dec · 2 sources",
       "facts": [
-        "Reports say proposed MDR is 0.4% on eligible merchant payments above Rs 2,000, capped at Rs 300",
-        "Person-to-person UPI stays free; small merchants up to Rs 1 lakh a month stay exempt, reports say",
-        "Reports say Govt told Parliament about 23 Dec the rollout is deferred; no new date announced"
+        "Reports say two cooling loops failed on 21 Dec; Anil Menon and Joshua Kutryk went outside",
+        "Space.com says a stuck fluid line thwarted the cooling-system fix on the first walk",
+        "Reports say a follow-up spacewalk was planned for 26 Dec, possibly a third on 29 Dec"
       ],
-      "window": "Developing · post within 2-3 days",
+      "window": "Developing · post within 1-2 days",
       "score": 7,
-      "sources": [
-        "inc42.com",
-        "aninews.in"
+      "sources": ["space.com", "phys.org", "newsweek.com"],
+      "imageQuery": "ISS spacewalk astronauts"
+    },
+    {
+      "title": "Meta smart glasses par Dutch court: privacy ka sawal",
+      "hook": "Ek chhota sa camera glass aur poora Netherlands court mein. Kya Meta glasses ban honge?",
+      "why": "HN 782 pts 1064 c 20h · Reuters headline says Dutch court ordered halt · ruling details unconfirmed by me · 2 sources",
+      "facts": [
+        "Reuters headline via HN says a Dutch court ordered Meta to halt glasses sales; details unconfirmed",
+        "Consumentenbond and Offlimits/Firewall sued; hearing was 26 Nov in Amsterdam, reports say",
+        "Dutch privacy regulator AP advised against buying camera AI glasses on 19 Nov, reports say"
       ],
-      "imageQuery": "UPI payment India"
+      "window": "Breaking · post within 1-2 days",
+      "score": 5,
+      "sources": ["reuters.com", "nltimes.nl"],
+      "imageQuery": "Ray-Ban Meta smart glasses"
     }
   ],
   "future": [
-    {
-      "date": "27 Dec",
-      "title": "Sabarimala Mandala Pooja",
-      "note": "Some calendars say 26 Dec; most say 27 Dec"
-    },
-    {
-      "date": "3 Jan",
-      "title": "Saphala Ekadashi",
-      "note": "Some Vaishnava calendars say 4 Jan; check Drik Panchang"
-    },
-    {
-      "date": "12 Jan",
-      "title": "Swami Vivekananda Jayanti",
-      "note": "National Youth Day"
-    },
-    {
-      "date": "15 Jan",
-      "title": "Makar Sankranti",
-      "note": "Most sources say 15 Jan; some say 14 Jan"
-    }
+    { "date": "27 Dec", "title": "Sabarimala Mandala Pooja", "note": "Most sources say 27 Dec; confirm with TDB" },
+    { "date": "3 Jan", "title": "Saphala Ekadashi", "note": "Some Vaishnava calendars say 4 Jan; check Drik Panchang" },
+    { "date": "12 Jan", "title": "Swami Vivekananda Jayanti", "note": "National Youth Day; tithi-based date is 29 Jan" },
+    { "date": "15 Jan", "title": "Makar Sankranti", "note": "Most sources say 15 Jan; some say 14 Jan" }
   ]
 }
