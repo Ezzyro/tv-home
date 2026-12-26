@@ -1,71 +1,68 @@
 
 ### Google daily search trends (IN) - 10 items
-- அஜித் குமார்  [200+ searches]  24 Dec 2026 23:20  <-- niche
-    news: அஜித் காட்டும் அன்பு அலைமோதுகிறது: பார்த்திபன்
-    news: Dare Devil படப்பிடிப்பில் அஜித் கைப்பட சமைத்துப் பரிமாறிய பிரியாணி: பார்த்திபன் நெகிழ்ச்சி
-- பாகிஸ்தான் தேசிய கிரிக்கெட் அணி  [1000+ searches]  24 Dec 2026 23:10
-    news: பாகிஸ்தான் சூப்பர் லீக்கில் இணையும் முன்னணி வீரர்கள் - ஐபிஎல் ஆதிக்கத்துக்கு சவால் விட முடியுமா?
-    news: “எங்களுக்கும் பணம் கொடுங்கள்” - பிஎஸ்எல் அணிகளுக்கு ஹாரிஸ் ராப் கோரிக்கை
-- investment fund  [200+ searches]  24 Dec 2026 23:10
-    news: SK Hynix to Commit $10 Billion to AI, Semiconductor Fund
-    news: SK Hynix says it will invest $10 billion in AI, semiconductors
-- நடிகர்  [200+ searches]  24 Dec 2026 23:10
-    news: நடிகை கண்ணை பார்த்தே நடிக்க மாட்டாராம்.. கண்ட இடத்துல பார்த்து நடிச்ச நடிகர்.. கடுப்பான ஹீரோயின்?
-    news: நெக்ஸ்ட் சிஎம்..! பிரேம் குமார் - ஃபகத் ஃபாசிலின் அசரீரி டிரைலர்!
-- भारतीय वायुसेना  [200+ searches]  24 Dec 2026 23:00
-    news: प्रो. डी के पाण्डेय का कॉलम: डिफेंस के क्षेत्र में भी हमारी "आत्मनिर्भरता' अब लगातार बढ़ रही है
-    news: स्वदेशी विमान ‘अंकुर’ से शुरू होगी वायुसेना के नए पायलटों की उड़ान
-- shaheen afridi  [200+ searches]  24 Dec 2026 23:00
-    news: PSL owners warned against ‘tall claims’ as Lahore co-owner says he’d pay Shaheen Afridi $8.4m if rules allow
-    news: PSL: Lahore Qalandars Owner Wants To Pay Shaheen Shah Afridi US$ 8.4 Million
-- uzbekistan vs thailand  [5000+ searches]  24 Dec 2026 22:40
-    news: THAI vs UZ, 3rd T20I, Uzbekistan tour of Thailand, 2026 - Commentary
-    news: 1st T20I, Uzbekistan in Thailand T20I Series at Bangkok, Dec 23 2026
-- கனரா வங்கி  [200+ searches]  24 Dec 2026 22:40
-    news: ஜனவரி 1 முதல் கனரா வங்கி, பேங்க் ஆப் இந்தியா விதிகளில் மாற்றம் - வாடிக்கையாளர்கள் கவனத்திற்கு!
-    news: வங்கி வாடிக்கையாளர்களுக்கு முக்கிய செய்தி: ஜனவரி 1 முதல் காசோலை விதிகளில் அதிரடி மாற்றம்!
-- sam altman movie  [200+ searches]  24 Dec 2026 22:40
-    news: Amazon Made One of the Year’s Buzziest Movies—Then Refused to Release It
-    news: Amazon Dropped ‘Artificial’ After CEO Andy Jassy Watched It
-- షేక్ హసీనా  [2000+ searches]  24 Dec 2026 22:10
-    news: Sheikh Hasina: ఇండిగో విమానంలో బంగ్లాదేశ్‌కు హసీనా.. కుదరకపోతే ‘బ్యాకప్‌ ప్లాన్‌’
-    news: 26న బంగ్లాదేశ్‌కు వస్తున్నా..!
+- காவல்துறை  [1000+ searches]  25 Dec 2026 22:50
+    news: கள்ளக்குறிச்சி உளுந்தூர்பேட்டை அருகே வெளிநாட்டு கைதி தப்பியோடியதால் அதிர்ச்சி
+    news: உளுந்தூர்பேட்டையில் தப்பியோடிய அமெரிக்க கைதி பிடிபட்டார்!
+- ന്യൂസ്  [1000+ searches]  25 Dec 2026 22:50
+    news: റിപ്പോർട്ടർ ടിവിക്ക് തിരിച്ചടി; ലൈസൻസ് റദ്ദാക്കിയാൽ ഒരു മാസത്തെ സാവകാശം നൽകണമെന്ന ഉത്തരവിന് ഹൈക്കോടതി സ്റ്റേ
+    news: റിപ്പോർട്ടർ ടിവിക്ക് വീണ്ടും തിരിച്ചടി; സിംഗിൾ ബെഞ്ചിന്റെ അനുകൂല ഉത്തരവ് ഡിവിഷൻ ബെഞ്ച് സ്റ്റേ ചെയ്തു
+- குடியுரிமை  [200+ searches]  25 Dec 2026 22:50
+    news: கடந்த 5 ஆண்டுகளில் குடியுரிமையை துறந்த 10 லட்சம் இந்தியர்கள்
+    news: 5 ஆண்டுகளில் இந்திய குடியுரிமையை துறந்த 10 லட்சம் பேர்... மத்திய அரசு தகவல் - என்ன காரணம்?
+- six vs hea  [500+ searches]  25 Dec 2026 22:40
+    news: Sydney Sixers v Brisbane Heat: match preview
+    news: BBL16 Match Predictions: Sydney Sixers vs Brisbane Heat & Perth Scorchers vs Melbourne Stars – December 26
+- మార్కెట్  [500+ searches]  25 Dec 2026 22:40
+    news: స్టాక్ మార్కెట్ క్రాష్.. ఈ ఏడాది భారీగా నష్టపోయిన కంపెనీలివే.. ఇన్వెస్టర్ల సంపదను హరించిన షేర్లు ఏంటంటే..
+    news: Investments: బ్యాంకు ఎఫ్‌డీలే బెస్ట్ అనుకుంటున్నారా? ఈ పెట్టుబడి మార్గాలూ చూడండి
+- hyundai ioniq p cabin spotted  [500+ searches]  25 Dec 2026 22:30
+    news: Hyundai Ioniq P interior spied with Pleos Connect infotainment system
+    news: Hyundai Ioniq P Testing Continues Ahead Of Launch - New Details
+- indian national cricket team  [200+ searches]  25 Dec 2026 22:30
+    news: 'We don't have better option than Rohit Sharma right now': Former India pacer on 2027 ODI Word Cup plans
+    news: 'We Don't Have Better Option': CSK Bowling Coach Wants Rohit Sharma As India Opener At World Cup 2027
+- షారుఖ్ ఖాన్  [1000+ searches]  25 Dec 2026 22:30
+    news: King Movie Review: సుహానా ఖాన్‌కు ‘కింగ్‌’ ఎలాంటి ఆరంభాన్నిచ్చింది?
+    news: మా మనోభావాలు గాయపడ్డాయ్: షారుఖ్ సినిమాకు లీగల్ నోటీసులు
+- jumanji open world movie  [200+ searches]  25 Dec 2026 22:30
+    news: ‘Jumanji: Open World’ Review: Snipe Hunt of a Safari
+    news: Box Office: ‘Jumanji: Open World’ to Battle ‘Avengers: Doomsday’ and ‘Dune 3,’ Aims for $50 Million Christmas 
+- രാജ്നാഥ് സിങ്  [200+ searches]  25 Dec 2026 22:20
+    news: ആന്റണിയുടെ റെക്കോർഡ് മറികടക്കും, പുതുചരിത്രത്തിലേക്ക് രാജ്‌നാഥ് സിങ്; നേട്ടത്തിനു ദിവസങ്ങൾ മാത്രം
 
 ### X (Twitter) India - top now, and staying power over the last 24 hourly lists
-Right now: Merry Christmas | अटल बिहारी वाजपेयी | #AtalBihariVajpayee | #GoodGovernanceDay | #Reality | #PanditSunilBharala | #सुशासन_दिवस | भारतीय राजनीति | Kabir Is God | पंडित मदन मोहन मालवीय | पंडित सुनील | पुष्पांजलि अर्पित | Happy Tulsi Pujan Diwas | Santa | महान स्वतंत्रता सेनानी
+Right now: वीर बाल | #VeerBalDiwas | फतेह सिंह | जोरावर सिंह | मनमोहन सिंह | #KingLove | जलियांवाला बाग | श्री गुरु गोबिंद सिंह | #ManmohanSingh | महान क्रांतिकारी | रक्षा हेतु | सरदार उधम सिंह | #Sahibzade | #GodMorningSaturday | Guru Gobind Singh Ji
 Strongest over the day (hours in the list):
-- अटल बिहारी वाजपेयी  [26 h]
-- Christmas  [19 h]
-- Santa  [21 h]  <-- niche
-- Ishan Kishan  [13 h]
-- QAZI SHATTERED IG LIVE RECORD  [12 h]
-- #ranveerjuhi  [11 h]
-- Cuttack  [15 h]
-- 485M IG VIEWS  [11 h]
-- Bank of India  [16 h]
-- Merry Christmas  [9 h]
-- Instagram Live  [11 h]  <-- niche
-- QAZI HITS 1  [9 h]
-- #AtalBihariVajpayee  [11 h]
-- Shreyas Iyer  [12 h]
-- Gaddar  [15 h]
-- पंडित मदन मोहन मालवीय  [9 h]
-- भारतीय राजनीति  [8 h]
-- Adani Group  [13 h]
-- ब्राह्मण सम्मेलन  [12 h]
-- पूर्व संध्या  [14 h]
+- Snape  [24 h]
+- Harry Potter  [19 h]
+- अटल बिहारी वाजपेयी  [14 h]
+- Maldives  [26 h]
+- अहीर समाज  [21 h]
+- #IranduVaanam  [17 h]
+- आशीर्वाद यात्रा  [13 h]
+- MONSTER ERA BEGINS  [13 h]
+- Christmas  [11 h]
+- #PopulationBalance  [11 h]
+- वीर बाल  [15 h]
+- #FPXMAS  [9 h]
+- Kabir Is God  [11 h]
+- पंडित मदन मोहन मालवीय  [11 h]
+- पुष्पांजलि अर्पित  [14 h]
+- भारतीय राजनीति  [11 h]
+- #Demographics  [9 h]
+- Mohan Bhagwat ji  [9 h]
+- मुक्त भारत  [12 h]
+- #AtalBihariVajpayee  [8 h]
+- शनि देव  [9 h]
 - #GoodGovernanceDay  [9 h]
-- Jesus Christ  [12 h]
-- PCS-2024  [9 h]
-- #NayaSaalNayaCampus  [6 h]
-- Kabir Is God  [6 h]
-- ORGANIC FANS ELVISH ARMY  [7 h]
-- #XmarketingWithJpmedia  [6 h]
-- #DigitalGrowthWithJP  [6 h]  <-- niche
-- Merry Xmas  [13 h]
-- NH-65  [11 h]
+- SLOT CHANGE FOR TJJD  [15 h]
+- फतेह सिंह  [7 h]
+- Benapole  [9 h]
+- जलियांवाला बाग  [7 h]
+- Christmas Day  [10 h]
+- affordable marketing by jp  [8 h]
+- Santa  [8 h]  <-- niche
+- जोरावर सिंह  [6 h]
 
 ### On-niche right now (check each before using)
 - Santa
-- Instagram Live
-- #DigitalGrowthWithJP
