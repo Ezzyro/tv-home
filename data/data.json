@@ -1,5 +1,5 @@
 {
- "updated": 1798325694,
+ "updated": 1798335276,
  "youtube": [
   {
    "handle": "@TheGuyThatExplainsstuff",
@@ -82,19 +82,19 @@
     "id": "fkLznK2B8Oc",
     "title": "Mahadev jaisa pati kyun? | Shiv Parvati ki kahani",
     "published": "2026-12-26T12:40:23+00:00",
-    "views": 1663,
+    "views": 1718,
     "recent": [
      {
       "id": "fkLznK2B8Oc",
       "title": "Mahadev jaisa pati kyun? | Shiv Parvati ki kahani",
       "published": "2026-12-26T12:40:23+00:00",
-      "views": 1663
+      "views": 1718
      },
      {
       "id": "PiCw9ZMeF0k",
       "title": "Vishnu ji ki ye photo asal mein tumhari hai | Tat Tvam Asi, Chandogya Upanishad #shorts",
       "published": "2026-12-24T14:30:03+00:00",
-      "views": 229155
+      "views": 230896
      },
      {
       "id": "GRHocV3zd-4",
@@ -206,61 +206,62 @@
   }
  ],
  "ideas": {
-  "generated": "2026-12-26T07:10:00+05:30",
+  "generated": "2026-12-27T07:10:00+05:30",
   "by": "Morning research (Sonnet)",
   "myth": [
    {
-    "title": "Mandala Pooja 27 Dec: Ayyappa ka Thanka Anki shringar",
-    "hook": "41 din ka vrat kal poora hota hai. Ayyappa ko sone ki Thanka Anki kaun pehnata hai?",
-    "why": "Thanka Anki left Aranmula 23 Dec · Mandala Pooja in 1 day · Kerala Kaumudi report 24 Dec · yesterday's idea, now closer",
+    "title": "Makaravilakku 14 Jan: Sabarimala ki Thiruvabharanam yatra",
+    "hook": "Mandala Pooja ke baad Sabarimala phir khulta hai. Makaravilakku par Pandalam se kya aata hai?",
+    "why": "Mandala Pooja 27 Dec ends · temple reopens 30 Dec (expected) · Makaravilakku in 18 days · Sabarimala season news",
     "facts": [
-     "Sun 27 Dec 2026 is the listed Mandala Pooja date; official TDB confirmation still advised",
-     "Reports say the Thanka Anki left Aranmula Parthasarathy Temple on 23 Dec for Sabarimala",
-     "Tradition: the golden attire is a Travancore royal gift, kept at Aranmula after the pooja"
+     "Hindutone: Makaravilakku expected Thu 14 Jan 2027 (Makara Sankranti); others say 15 Jan. Check TDB",
+     "A schedule says temple reopens 30 Dec 2026 for Makaravilakku Mahotsavam and closes 20 Jan 2027",
+     "Thiruvabharanam, sacred ornaments from Pandalam, is a separate procession from the Mandala Pooja Thanka Anki"
     ],
-    "window": "Calendar · post today, 26 Dec",
-    "score": 8,
+    "window": "Event · post by 29-30 Dec",
+    "score": 7,
     "sources": [
      "hindutone.com",
-     "keralakaumudi.com",
-     "onmanorama.com"
+     "drikpanchang.com",
+     "hindu-blog.com"
     ],
     "imageQuery": "Sabarimala Ayyappa temple",
     "image": "https://www.bing.com/th?id=ONUT.MNT7dnwC-0c6KfXMobGcJQ&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    },
    {
-    "title": "Saphala Ekadashi 3 Jan: bigde rajkumar ki Vishnu katha",
-    "hook": "Ek rajkumar ko jungle bhej diya gaya. Anjaane mein rakha vrat use kaise bacha gaya?",
-    "why": "Saphala Ekadashi in 8 days · confirmed again today on 2 calendar sites · Vishnu vrat katha, evergreen story",
+    "title": "Saphala Ekadashi 2-3 Jan: Lumpaka rajkumar ki Vishnu katha",
+    "hook": "Ek bigde rajkumar ne anjaane mein Ekadashi vrat rakha aur Vishnu ne uska rajya lauta diya. Kaise?",
+    "why": "Saphala Ekadashi in 6-7 days · Drik and Hindutone/Hindupad differ by one day · Vishnu vrat katha, evergreen",
     "facts": [
-     "Saphala Ekadashi: Sun 3 Jan 2027; some Vaishnava calendars say Mon 4 Jan. Check Drik Panchang",
-     "Next Ekadashi, Pausha Putrada, is 18 Jan (Smarta); many Vaishnava calendars say 19 Jan",
-     "Padma Purana, Uttara-Khanda: a king's banished son keeps the fast unknowingly"
+     "Drik Panchang lists Sat 2 Jan 2027; Hindutone and Hindupad say Sun 3 Jan. Check Drik Panchang",
+     "ISKCON Bangalore: story is from the Bhavishya-Uttara Purana; one site says Padma Purana, so source is disputed",
+     "Lumpaka, eldest son of King Mahishmana, stays awake under a banyan on Ekadashi night without meaning to"
     ],
     "window": "Calendar · post by 30 Dec-1 Jan",
     "score": 6,
     "sources": [
-     "hindutone.com",
-     "astroyogi.com",
-     "wisdomlib.org"
+     "drikpanchang.com",
+     "iskconbangalore.org",
+     "hindupad.com"
     ],
     "imageQuery": "Vishnu Ekadashi vrat",
     "image": "https://www.bing.com/th?id=ONUT.9XIutUrTX8JPvhZseSX7_Q&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    },
    {
-    "title": "Sankranti 15 Jan: Bhishma ne Uttarayan ka intezar kyun kiya?",
-    "hook": "Baanon ki shaiya par lete Bhishma ne Uttarayan tak apni mrityu kyun rok li?",
-    "why": "Makar Sankranti in 20 days · Mahabharat tie-in · calendar hit, Sankranti date sources differ",
+    "title": "Bhishma ne Uttarayan ka intezar kyun kiya? Sankranti katha",
+    "hook": "Baanon ki shaiya par Bhishma ne Uttarayan tak apni mrityu kyun rok li?",
+    "why": "Makar Sankranti/Pongal in 17-18 days · Mahabharat tie-in · calendar hit, date sources differ by a day",
     "facts": [
-     "Most sources give Makar Sankranti as Fri 15 Jan 2027; a few list Thu 14 Jan. Check Drik Panchang",
-     "Tradition: wounded Bhishma delayed his death until Uttarayana, the sun's northward journey",
-     "Mahabharata, Bhishma Parva and Anushasana Parva: Bhishma lies on the bed of arrows"
+     "Sankranti: Drik lists 14 Jan 2027 on one page; Hindupad and EDUCBA say Fri 15 Jan. Check Drik Panchang",
+     "Popular retellings: Bhishma on the arrow bed waited for Uttarayana, the sun's northward journey",
+     "Drik Panchang argues Uttarayana and Makar Sankranti differ, so Bhishma likely waited for the winter solstice"
     ],
     "window": "Calendar · post by 11-13 Jan",
     "score": 5,
     "sources": [
-     "hindu-blog.com",
-     "drikpanchang.com"
+     "drikpanchang.com",
+     "hindupad.com",
+     "educba.com"
     ],
     "imageQuery": "Bhishma Pitamah arrow bed",
     "image": null
@@ -268,81 +269,81 @@
   ],
   "tech": [
    {
-    "title": "Nvidia ab frontier AI model banayega: Nemotron kya hai?",
-    "hook": "Chip wali Nvidia ab khud AI model bana rahi hai. Open-source ka ye daav kya hai?",
-    "why": "HN 1174 pts 20h \"Nvidia will now be a frontier AI model company\" · Nvidia newsroom confirms Nemotron Coalition · 2 sources",
+    "title": "ISS ka cooling pump fail: spacewalk adhoori, ab aage kya?",
+    "hook": "ISS ka cooling pump kharab, do astronaut bahar gaye, ek connector atak gaya. Ab NASA kya karega?",
+    "why": "HN 164 pts 13h (scan) · Space.com + Phys.org cover Christmas Eve spacewalk · NASA blog 24 Dec · 2 sources",
     "facts": [
-     "Nvidia launched the Nemotron Coalition of AI labs to build open frontier models",
-     "Reports say the first project is a base model built with Mistral AI, to be open-sourced",
-     "Nemotron 3 Ultra is already released as an open model for long-running agents"
+     "Loop B, one of two external cooling loops, failed on 21 Dec; the pump moves liquid ammonia, NASA says",
+     "24 Dec spacewalk (6 h 20 min): 2 of 4 fluid quick disconnects removed; one connector stuck, reports say",
+     "Follow-up walks were eyed for 26 and 29 Dec, but dates are reportedly under review"
     ],
     "window": "Developing · post within 1-2 days",
     "score": 7,
     "sources": [
-     "nvidianews.nvidia.com",
-     "vectorwire.ai"
-    ],
-    "imageQuery": "Jensen Huang Nvidia",
-    "image": "https://www.bing.com/th?id=ORMS.fc434c6c2fee7e85a91f963558cb345c&pid=News&w=900&h=1200&c=7&rs=1&p=0"
-   },
-   {
-    "title": "ISS ka cooling system fail: Christmas Eve spacewalk",
-    "hook": "Christmas ki raat ISS ka cooling system kharab hua. Astronauts ko bahar nikalna pada!",
-    "why": "Space.com + Phys.org both cover Christmas Eve spacewalk, 12-14 h (scan) · follow-up walk planned 26 Dec · 2 sources",
-    "facts": [
-     "Reports say two cooling loops failed on 21 Dec; Anil Menon and Joshua Kutryk went outside",
-     "Space.com says a stuck fluid line thwarted the cooling-system fix on the first walk",
-     "Reports say a follow-up spacewalk was planned for 26 Dec, possibly a third on 29 Dec"
-    ],
-    "window": "Developing · post within 1-2 days",
-    "score": 7,
-    "sources": [
+     "nasa.gov",
      "space.com",
-     "phys.org",
-     "newsweek.com"
+     "aljazeera.com"
     ],
     "imageQuery": "ISS spacewalk astronauts",
     "image": "https://www.bing.com/th?id=ONUT.qrDD1ubjXgOSDvO81Qex9Q&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    },
    {
-    "title": "Meta smart glasses par Dutch court: privacy ka sawal",
-    "hook": "Ek chhota sa camera glass aur poora Netherlands court mein. Kya Meta glasses ban honge?",
-    "why": "HN 782 pts 1064 c 20h · Reuters headline says Dutch court ordered halt · ruling details unconfirmed by me · 2 sources",
+    "title": "Rajasthan ke 100+ sarkari sites offline: ransomware ka darr",
+    "hook": "Rajasthan ne apni sarkari websites band kar di. Ransomware ka shak tha, par data bacha?",
+    "why": "Inc42 21h in scan: 100+ govt sites offline · PTI via The Week 24 Dec · suspected, not confirmed · 2 sources",
     "facts": [
-     "Reuters headline via HN says a Dutch court ordered Meta to halt glasses sales; details unconfirmed",
-     "Consumentenbond and Offlimits/Firewall sued; hearing was 26 Nov in Amsterdam, reports say",
-     "Dutch privacy regulator AP advised against buying camera AI glasses on 19 Nov, reports say"
+     "PTI: Bhamashah State Data Centre team spotted early ransomware signs and shut systems, dept says",
+     "Sites were taken offline for security checks and are being restored in phases, officials said",
+     "Dept claimed a global ransomware wave on Microsoft platforms; I found no independent confirmation"
     ],
-    "window": "Breaking · post within 1-2 days",
-    "score": 5,
+    "window": "Developing · post within 1-2 days",
+    "score": 6,
     "sources": [
-     "reuters.com",
-     "nltimes.nl"
+     "theweek.in",
+     "inc42.com"
     ],
-    "imageQuery": "Ray-Ban Meta smart glasses",
-    "image": "https://www.bing.com/th?id=ONUT.b22afNbT8Y3I_yJ8G-Tc6Q&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+    "imageQuery": "Rajasthan government website cyber",
+    "image": "https://www.bing.com/th?id=ONUT.XTayp-tZSW9UIivJMregjg&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+   },
+   {
+    "title": "Freenet 1.0: kya internet ka decentralized version aa gaya?",
+    "hook": "Na server, na company. Freenet 1.0 ka daava hai ki apps seedha users ke computers par chalenge. Sach?",
+    "why": "HN 957 pts 326 c 13h · freenet.org post titled Freenet 1.0 · I could not confirm an official 1.0 release",
+    "facts": [
+     "HN links a freenet.org news post titled Freenet 1.0; I could not confirm release details myself",
+     "Slashdot (Mar 2026): new Freenet network is live with River, a decentralized group chat app",
+     "Per an HN post, it is a global key-value store where keys are WebAssembly contracts"
+    ],
+    "window": "Developing · post within 1-3 days",
+    "score": 4,
+    "sources": [
+     "freenet.org",
+     "slashdot.org"
+    ],
+    "imageQuery": "Freenet decentralized network",
+    "image": "https://www.bing.com/th?id=ONUT.Y-iRg5oklU9zbqu2zI3xzg&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    }
   ],
   "future": [
    {
-    "date": "27 Dec",
-    "title": "Sabarimala Mandala Pooja",
-    "note": "Most sources say 27 Dec; confirm with TDB"
+    "date": "30 Dec",
+    "title": "Sabarimala reopens for Makaravilakku",
+    "note": "Expected date from one schedule; confirm with TDB"
    },
    {
-    "date": "3 Jan",
+    "date": "2-3 Jan",
     "title": "Saphala Ekadashi",
-    "note": "Some Vaishnava calendars say 4 Jan; check Drik Panchang"
+    "note": "Drik says 2 Jan; others say 3 Jan"
    },
    {
-    "date": "12 Jan",
-    "title": "Swami Vivekananda Jayanti",
-    "note": "National Youth Day; tithi-based date is 29 Jan"
+    "date": "14-15 Jan",
+    "title": "Makar Sankranti / Makaravilakku / Pongal",
+    "note": "Sources split 14 vs 15 Jan; Lohri 13 Jan per Drik"
    },
    {
-    "date": "15 Jan",
-    "title": "Makar Sankranti",
-    "note": "Most sources say 15 Jan; some say 14 Jan"
+    "date": "18 Jan",
+    "title": "Pausha Putrada Ekadashi",
+    "note": "Drik lists 18 Jan; Hindupad also says 19 Jan"
    }
   ]
  }
