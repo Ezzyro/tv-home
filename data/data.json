@@ -1,9 +1,9 @@
 {
- "updated": 1798417584,
+ "updated": 1798421685,
  "youtube": [
   {
    "handle": "@TheGuyThatExplainsstuff",
-   "subs": 399,
+   "subs": 400,
    "views": 336057,
    "videos": 35,
    "spark": [
@@ -82,25 +82,25 @@
     "id": "yz5AjnECR2M",
     "title": "We are Bhasmasur? AI Singularity aur Shivji ka vardaan #shorts",
     "published": "2026-12-27T16:08:02+00:00",
-    "views": 1259,
+    "views": 1260,
     "recent": [
      {
       "id": "yz5AjnECR2M",
       "title": "We are Bhasmasur? AI Singularity aur Shivji ka vardaan #shorts",
       "published": "2026-12-27T16:08:02+00:00",
-      "views": 1259
+      "views": 1260
      },
      {
       "id": "fkLznK2B8Oc",
       "title": "Mahadev jaisa pati kyun? | Shiv Parvati ki kahani",
       "published": "2026-12-26T12:40:23+00:00",
-      "views": 2610
+      "views": 2620
      },
      {
       "id": "PiCw9ZMeF0k",
       "title": "Vishnu ji ki ye photo asal mein tumhari hai | Tat Tvam Asi, Chandogya Upanishad #shorts",
       "published": "2026-12-24T14:30:03+00:00",
-      "views": 382390
+      "views": 383571
      },
      {
       "id": "GRHocV3zd-4",
@@ -128,7 +128,7 @@
      }
     ]
    },
-   "subsToday": 6,
+   "subsToday": 7,
    "viewsToday": 0
   },
   {
@@ -217,62 +217,62 @@
   }
  ],
  "ideas": {
-  "generated": "2026-12-27T07:10:00+05:30",
+  "generated": "2026-12-28T07:10:00+05:30",
   "by": "Morning research (Sonnet)",
   "myth": [
    {
-    "title": "Makaravilakku 14 Jan: Sabarimala ki Thiruvabharanam yatra",
-    "hook": "Mandala Pooja ke baad Sabarimala phir khulta hai. Makaravilakku par Pandalam se kya aata hai?",
-    "why": "Mandala Pooja 27 Dec ends · temple reopens 30 Dec (expected) · Makaravilakku in 18 days · Sabarimala season news",
+    "title": "Saphala Ekadashi 3 Jan: Lumpaka rajkumar ki Vishnu katha",
+    "hook": "Ek bigde rajkumar ne anjaane mein Ekadashi vrat rakha aur use rajya wapas mil gaya. Kaise?",
+    "why": "Calendar hit in 6 days · most sources say Sun 3 Jan (Drik, Hindutone, Astroyogi) · evergreen Vishnu vrat katha",
     "facts": [
-     "Hindutone: Makaravilakku expected Thu 14 Jan 2027 (Makara Sankranti); others say 15 Jan. Check TDB",
-     "A schedule says temple reopens 30 Dec 2026 for Makaravilakku Mahotsavam and closes 20 Jan 2027",
-     "Thiruvabharanam, sacred ornaments from Pandalam, is a separate procession from the Mandala Pooja Thanka Anki"
-    ],
-    "window": "Event · post by 29-30 Dec",
-    "score": 7,
-    "sources": [
-     "hindutone.com",
-     "drikpanchang.com",
-     "hindu-blog.com"
-    ],
-    "imageQuery": "Sabarimala Ayyappa temple",
-    "image": "https://www.bing.com/th?id=ONUT.MNT7dnwC-0c6KfXMobGcJQ&pid=News&w=900&h=1200&c=7&rs=1&p=0"
-   },
-   {
-    "title": "Saphala Ekadashi 2-3 Jan: Lumpaka rajkumar ki Vishnu katha",
-    "hook": "Ek bigde rajkumar ne anjaane mein Ekadashi vrat rakha aur Vishnu ne uska rajya lauta diya. Kaise?",
-    "why": "Saphala Ekadashi in 6-7 days · Drik and Hindutone/Hindupad differ by one day · Vishnu vrat katha, evergreen",
-    "facts": [
-     "Drik Panchang lists Sat 2 Jan 2027; Hindutone and Hindupad say Sun 3 Jan. Check Drik Panchang",
-     "ISKCON Bangalore: story is from the Bhavishya-Uttara Purana; one site says Padma Purana, so source is disputed",
-     "Lumpaka, eldest son of King Mahishmana, stays awake under a banyan on Ekadashi night without meaning to"
+     "Most calendars give Sun 3 Jan 2027; some Vaishnava calendars say Mon 4 Jan. Check Drik Panchang",
+     "ISKCON Bangalore tells the story from the Bhavishya-Uttara Purana (Yudhishthira-Krishna dialogue)",
+     "Lumpaka, wicked eldest son of King Mahishmata, is exiled, spends a cold sleepless night and is restored"
     ],
     "window": "Calendar · post by 30 Dec-1 Jan",
     "score": 6,
     "sources": [
      "drikpanchang.com",
-     "iskconbangalore.org",
-     "hindupad.com"
+     "hindutone.com",
+     "iskconbangalore.org"
     ],
     "imageQuery": "Vishnu Ekadashi vrat",
     "image": "https://www.bing.com/th?id=ONUT.9XIutUrTX8JPvhZseSX7_Q&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    },
    {
+    "title": "Rama ko Agastya ne Aditya Hridayam kyun sikhaya?",
+    "hook": "Ravan se ladai ke beech Rama thak gaye. Tab Agastya ne Surya ka kaunsa stotra sikhaya?",
+    "why": "\"सूर्य देव\" 10 h in X India trends · Makar Sankranti (Sun's festival) in 17-18 days · Ramayana story",
+    "facts": [
+     "Aditya Hridayam is in Valmiki Ramayana, Yuddha Kanda (Sarga 105 in some editions, 107 in others)",
+     "Sage Agastya teaches it to a tired Rama on the battlefield, before the duel with Ravana",
+     "It is a hymn to Surya for strength to defeat the enemy; one source counts 31 shlokas"
+    ],
+    "window": "Evergreen · post by 29-31 Dec, before Sankranti",
+    "score": 6,
+    "sources": [
+     "wikipedia.org",
+     "sanskritdocuments.org",
+     "exoticindiaart.com"
+    ],
+    "imageQuery": "Surya Dev sun temple",
+    "image": "https://www.bing.com/th?id=ONUT.XbOcc10V-iD4unVaEFbCCg&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+   },
+   {
     "title": "Bhishma ne Uttarayan ka intezar kyun kiya? Sankranti katha",
     "hook": "Baanon ki shaiya par Bhishma ne Uttarayan tak apni mrityu kyun rok li?",
-    "why": "Makar Sankranti/Pongal in 17-18 days · Mahabharat tie-in · calendar hit, date sources differ by a day",
+    "why": "Makar Sankranti/Pongal in 17-18 days · Mahabharat tie-in · calendar hit, sources split 14 vs 15 Jan",
     "facts": [
-     "Sankranti: Drik lists 14 Jan 2027 on one page; Hindupad and EDUCBA say Fri 15 Jan. Check Drik Panchang",
-     "Popular retellings: Bhishma on the arrow bed waited for Uttarayana, the sun's northward journey",
-     "Drik Panchang argues Uttarayana and Makar Sankranti differ, so Bhishma likely waited for the winter solstice"
+     "Drik festival list: Sankranti Thu 14 Jan 2027; Drik Sankranti page, Hindutone: Fri 15 Jan. Check Drik",
+     "Legend: Bhishma lay on the arrow bed and chose to leave his body in Uttarayana, the Sun's northward path",
+     "Drik Panchang argues he waited for the winter solstice, since Bhishma Ashtami falls in Magha (Feb)"
     ],
     "window": "Calendar · post by 11-13 Jan",
     "score": 5,
     "sources": [
      "drikpanchang.com",
-     "hindupad.com",
-     "educba.com"
+     "hindutone.com",
+     "en.wikipedia.org"
     ],
     "imageQuery": "Bhishma Pitamah arrow bed",
     "image": null
@@ -280,81 +280,82 @@
   ],
   "tech": [
    {
-    "title": "ISS ka cooling pump fail: spacewalk adhoori, ab aage kya?",
-    "hook": "ISS ka cooling pump kharab, do astronaut bahar gaye, ek connector atak gaya. Ab NASA kya karega?",
-    "why": "HN 164 pts 13h (scan) · Space.com + Phys.org cover Christmas Eve spacewalk · NASA blog 24 Dec · 2 sources",
+    "title": "Laptop wale open AI model frontier se sirf 11 mahine peeche",
+    "hook": "Aapke laptop par chalne wala AI model, cloud ke top AI se kitna peeche hai? Sirf lagbhag 11 mahine.",
+    "why": "HN 949 pts 383 c 16h · Epoch AI data insight (22 Dec) · covered by TechTimes, Unite.AI · 3 sources",
     "facts": [
-     "Loop B, one of two external cooling loops, failed on 21 Dec; the pump moves liquid ammonia, NASA says",
-     "24 Dec spacewalk (6 h 20 min): 2 of 4 fluid quick disconnects removed; one connector stuck, reports say",
-     "Follow-up walks were eyed for 26 and 29 Dec, but dates are reportedly under review"
-    ],
-    "window": "Developing · post within 1-2 days",
-    "score": 7,
-    "sources": [
-     "nasa.gov",
-     "space.com",
-     "aljazeera.com"
-    ],
-    "imageQuery": "ISS spacewalk astronauts",
-    "image": "https://www.bing.com/th?id=ONUT.qrDD1ubjXgOSDvO81Qex9Q&pid=News&w=900&h=1200&c=7&rs=1&p=0"
-   },
-   {
-    "title": "Rajasthan ke 100+ sarkari sites offline: ransomware ka darr",
-    "hook": "Rajasthan ne apni sarkari websites band kar di. Ransomware ka shak tha, par data bacha?",
-    "why": "Inc42 21h in scan: 100+ govt sites offline · PTI via The Week 24 Dec · suspected, not confirmed · 2 sources",
-    "facts": [
-     "PTI: Bhamashah State Data Centre team spotted early ransomware signs and shut systems, dept says",
-     "Sites were taken offline for security checks and are being restored in phases, officials said",
-     "Dept claimed a global ransomware wave on Microsoft platforms; I found no independent confirmation"
-    ],
-    "window": "Developing · post within 1-2 days",
-    "score": 6,
-    "sources": [
-     "theweek.in",
-     "inc42.com"
-    ],
-    "imageQuery": "Rajasthan government website cyber",
-    "image": "https://www.bing.com/th?id=ONUT.XTayp-tZSW9UIivJMregjg&pid=News&w=900&h=1200&c=7&rs=1&p=0"
-   },
-   {
-    "title": "Freenet 1.0: kya internet ka decentralized version aa gaya?",
-    "hook": "Na server, na company. Freenet 1.0 ka daava hai ki apps seedha users ke computers par chalenge. Sach?",
-    "why": "HN 957 pts 326 c 13h · freenet.org post titled Freenet 1.0 · I could not confirm an official 1.0 release",
-    "facts": [
-     "HN links a freenet.org news post titled Freenet 1.0; I could not confirm release details myself",
-     "Slashdot (Mar 2026): new Freenet network is live with River, a decentralized group chat app",
-     "Per an HN post, it is a global key-value store where keys are WebAssembly contracts"
+     "Epoch AI: open models that fit a 48GB MacBook Pro trail the frontier by about 11.2 months (ECI index)",
+     "Epoch's 90% confidence range for that lag is 9.8 to 12.2 months",
+     "Reports say Meta's 30B Muse Glimmer 1.5 (18 Dec) leads laptop-sized models; offline facts lag the most"
     ],
     "window": "Developing · post within 1-3 days",
-    "score": 4,
+    "score": 8,
     "sources": [
-     "freenet.org",
-     "slashdot.org"
+     "epoch.ai",
+     "techtimes.com",
+     "unite.ai"
     ],
-    "imageQuery": "Freenet decentralized network",
-    "image": "https://www.bing.com/th?id=ONUT.Y-iRg5oklU9zbqu2zI3xzg&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+    "imageQuery": "laptop running AI model",
+    "image": "https://www.bing.com/th?id=ONUT.J7CZDLVCxlIU4loYIaR4oA&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+   },
+   {
+    "title": "AI ka Riemann proof: koi insaan samajh nahi paya",
+    "hook": "Kya AI ne 160 saal purani math paheli hal kar di, aur ek bhi insaan proof samajh nahi paaya?",
+    "why": "ScienceDaily 13h in scan · SciTechDaily (14 Dec) + Quanta Magazine coverage · claim not yet verified by experts",
+    "facts": [
+     "Reports say an AI-assisted proof of the Riemann hypothesis was published as 17 million+ lines of Lean code",
+     "Mathematician Daniel Litt: very likely correct, but no human understands it yet",
+     "Quanta reports experts are racing to verify the Lean code; the claim is not independently confirmed"
+    ],
+    "window": "Developing · post within 2-4 days",
+    "score": 5,
+    "sources": [
+     "scitechdaily.com",
+     "sciencedaily.com",
+     "quantamagazine.org"
+    ],
+    "imageQuery": "Riemann hypothesis mathematics AI",
+    "image": "https://www.bing.com/th?id=ONUT.4s1ZqRVi6ETCWPABtESftA&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+   },
+   {
+    "title": "Jio Payments Bank se 111 transactions mein 3.63 Cr gayab?",
+    "hook": "17 minute, 111 transactions. Jio Payments Bank se hackers ne kaise 3.63 crore udaaye?",
+    "why": "Inc42 6h in scan: alleged ₹3.6 Cr fraud · Free Press Journal: 111 txns in 17 min · allegations, 2 sources",
+    "facts": [
+     "Reports say hackers entered a system tied to the bank's Koparkhairane office on 19 Dec, 2.48-3.05 pm",
+     "FPJ: 111 unauthorised transactions moved ~₹3.63 crore; entry reportedly via a third-party software firm",
+     "Navi Mumbai cyber police registered a case under BNS and IT Act sections; I found no reports of arrests"
+    ],
+    "window": "Developing · post within 1-2 days",
+    "score": 5,
+    "sources": [
+     "inc42.com",
+     "freepressjournal.in"
+    ],
+    "imageQuery": "Jio Payments Bank",
+    "image": "https://www.bing.com/th?id=ONUT.azwbdp7l2hEyc6y9fE3nng&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    }
   ],
   "future": [
    {
-    "date": "30 Dec",
-    "title": "Sabarimala reopens for Makaravilakku",
-    "note": "Expected date from one schedule; confirm with TDB"
-   },
-   {
-    "date": "2-3 Jan",
+    "date": "3 Jan",
     "title": "Saphala Ekadashi",
-    "note": "Drik says 2 Jan; others say 3 Jan"
+    "note": "Most sources say 3 Jan; some Vaishnava calendars say 4 Jan"
    },
    {
     "date": "14-15 Jan",
-    "title": "Makar Sankranti / Makaravilakku / Pongal",
-    "note": "Sources split 14 vs 15 Jan; Lohri 13 Jan per Drik"
+    "title": "Makar Sankranti / Pongal / Uttarayana",
+    "note": "Drik lists 14 Jan on one page and 15 Jan on another; check locally"
+   },
+   {
+    "date": "14 Jan",
+    "title": "Guru Gobind Singh Jayanti",
+    "note": "Date per Drik Panchang festival list"
    },
    {
     "date": "18 Jan",
     "title": "Pausha Putrada Ekadashi",
-    "note": "Drik lists 18 Jan; Hindupad also says 19 Jan"
+    "note": "Prokerala says 18 Jan; some Vaishnava calendars say 19 Jan"
    }
   ]
  }
