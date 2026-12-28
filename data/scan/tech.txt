@@ -1,103 +1,103 @@
 ### Hacker News front page (points · comments · age)
- 1582 pts 1113 c  16h  Tell HN: Everyone is building something and no one is using anything
-        https://news.ycombinator.com/item?id=51061881
-  949 pts  383 c  15h  Frontier AI arrives in laptop-sized open models approximately 11 months later
-      https://epoch.ai/data-insights/laptop-open-models-eci-gap  https://news.ycombinator.com/item?id=51062875
-  355 pts  370 c  16h  The bitter lesson of biology: Compute doesn’t always win
-      https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology  https://news.ycombinator.com/item?id=51061657
-  302 pts   73 c  30h  Pill designed to remove radioactive metals well tolerated in first human trial
-      https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial  https://news.ycombinator.com/item?id=51055663
-  271 pts  117 c  34h  Roughly Here: Finds where you are from network delay alone
-      https://roughlyhere.com/  https://news.ycombinator.com/item?id=51053815
-  212 pts   54 c  25h  Pebble mosaic found at the school where Aristotle taught Alexander the Great
-      https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/  https://news.ycombinator.com/item?id=51057952
-  186 pts   10 c  11h  Filling arbitrary shapes with non-overlapping procedural floral patterns
-      https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/  https://news.ycombinator.com/item?id=51065904
-  178 pts   80 c  13h  Proxmox VE flaw lets container console users run commands as root on the host
-      https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root  https://news.ycombinator.com/item?id=51063954
-  175 pts   32 c  36h  Project Skymetal: Incrementally Porting Bazel from Java to Rust
-      https://github.com/bazelbuild/bazel/issues/32824  https://news.ycombinator.com/item?id=51052680
-  170 pts   50 c  10h  UK Pirate Radio – Archive of British pirate radio stations
-      https://ukpirateradio.co.uk/  https://news.ycombinator.com/item?id=51066416
-  158 pts   51 c   3d  We Built the Saturn V
-      https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/  https://news.ycombinator.com/item?id=51032454
-  149 pts   36 c  10h  Is buffer overflow detection already clean in Qwen3-32B?
-      https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b  https://news.ycombinator.com/item?id=51066798
-  143 pts   40 c  36h  CosyAI: Cooperative Self-Hosting
-      https://cosyai.org/cooperative-self-hosting/  https://news.ycombinator.com/item?id=51052870
-   64 pts   28 c  46h  Rethinking the Linux desktop as a terminal multiplexer
-      https://ratspace.io/  https://news.ycombinator.com/item?id=51047491
-   61 pts  115 c   4d  Why milk comes in bags in parts of Canada (2020)
-      https://www.cbc.ca/radio/costofliving/we-answer-your-burning-questions-about-things-like-milk-bags-tariffs-condo-insurance-and-printer-cartridges-1.5409407/here-s-why-milk-comes-in-bags-in-parts-of-canada-1.5409420  https://news.ycombinator.com/item?id=51025944
-   60 pts    9 c   3h  OSAI Defense: AI You Control, Not AI That Controls You
-      https://osaidefense.org/  https://news.ycombinator.com/item?id=51070257
-   53 pts   10 c   8h  The Art of the Holzhausen
-      https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html  https://news.ycombinator.com/item?id=51068052
-   50 pts    9 c   5h  Offline 2026 IRS Schedule C bank CSV categorizer
-      https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer  https://news.ycombinator.com/item?id=51069516
-   48 pts   19 c   4h  Show HN: An ESP32 Car Gauge
-      https://github.com/zhengnanli/round-gauge  https://news.ycombinator.com/item?id=51069573
-   47 pts    4 c   3h  Dither is a programming language for creative coding
-      https://dither-lang.netlify.app/  https://news.ycombinator.com/item?id=51070142
+ 1383 pts  601 c  17h  Pulling up the ladder, locking down the future
+      https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/  https://news.ycombinator.com/item?id=51074546
+ 1075 pts  302 c   5h  Anthropic engineer confirms putting a trojan in Claude Desktop
+      https://twitter.com/addyosmani/status/2137276318526148657  https://news.ycombinator.com/item?id=51080837
+  597 pts  177 c  21h  New Collision Attacks on SHA-512
+      https://eprint.iacr.org/2026/3595  https://news.ycombinator.com/item?id=51072633
+  550 pts   99 c  15h  JSON Huang: an algorithm for parsing JSON on GPUs
+      http://chunkofcoal.com/posts/gpu-json/  https://news.ycombinator.com/item?id=51075712
+  500 pts  197 c  22h  Asahi Linux Progress Linux 7.4
+      https://asahilinux.org/2026/12/progress-report-7-4/  https://news.ycombinator.com/item?id=51072336
+  417 pts  226 c   7h  M4 Max on Linux: up to 2.8× the battery life
+      https://axxzywastaken.github.io/aurora-feed/  https://news.ycombinator.com/item?id=51080048
+  400 pts  308 c  18h  Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023
+      https://epoch.ai/data-insights/nvidia-euv-capacity-share  https://news.ycombinator.com/item?id=51073598
+  374 pts   79 c  18h  Tinyapps.org: catalog of <1.44MB software for Windows and Mac
+      https://tinyapps.org/  https://news.ycombinator.com/item?id=51073734
+  295 pts  252 c   9h  Anthropic engineer: "Claude should be allowed to kill in some circumstances"
+      https://twitter.com/nicodalporto/status/2137242152950452287  https://news.ycombinator.com/item?id=51079241
+  262 pts   69 c   5h  Writing Leads to Thinking
+      https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/  https://news.ycombinator.com/item?id=51081074
+  255 pts  122 c  17h  Model_Citizens: 40th Chaos Communication Congress
+      https://events.ccc.de/congress/2026/infos/startpage.html  https://news.ycombinator.com/item?id=51074580
+  157 pts   42 c   3d  Everything I know about arithmetic tensor geometry
+      http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html  https://news.ycombinator.com/item?id=51045308
+  133 pts   50 c   7h  Ansible Galaxy down over 24 hours, no ETA for recovery
+      https://status.ansible.community  https://news.ycombinator.com/item?id=51079983
+  122 pts   55 c   7h  Why people don't use RSS readers
+      https://dynomight.net/feed-readers/  https://news.ycombinator.com/item?id=51080118
+  113 pts   63 c   8h  AI in 2050: Three obsessions and a utopia
+      https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/  https://news.ycombinator.com/item?id=51079804
+   96 pts  243 c   7h  Ask HN: What are you building in your Christmas holidays?
+        https://news.ycombinator.com/item?id=51080177
+   86 pts   42 c   6h  Researchers use RH lean formalization to leap frog Qwens's math abilities
+      https://arxiv.org/abs/2612.32252  https://news.ycombinator.com/item?id=51080492
+   74 pts   21 c   8h  Running neural nets in Super Mario Bros. via arbitrary code execution
+      https://echo.ls/smb1-ace/  https://news.ycombinator.com/item?id=51079811
+   73 pts    7 c   4h  University of Arizona Systems Down After Cybersecurity Incident
+      https://it.arizona.edu/incident  https://news.ycombinator.com/item?id=51081476
+   63 pts    2 c   3h  FM Radio Cartridge for Game Boy
+      https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html  https://news.ycombinator.com/item?id=51081936
 
 ### News feeds (newest first)
-  1h  [Gadgets360 (India)] Year-End Special: Best Smart TVs of 2026
-      https://www.gadgets360.com/tv/features/year-end-special-best-smart-tvs-of-2026-12499568
-  2h  [NASA] APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall
-      https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/
-  3h  [Gadgets360 (India)] Best Tablets of 2026: Our Top-Rated Picks From Xiaomi, OnePlus, Samsung and More
-      https://www.gadgets360.com/tablets/features/best-tablets-of-2026-xiaomi-pad-8-oneplus-pad-4-samsung-galaxy-tab-s12-ultra-and-more-12499431
-  5h  [Inc42 (India)] Ola’s Financial Troubles Are Coming Full Circle
-      https://inc42.com/features/ola-financial-troubles-are-coming-full-circle/
-  6h  [Inc42 (India)] Now, Jio Payments Bank Hit By Alleged ₹3.6 Cr Cyber Fraud: Report
-      https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report/
-  9h  [TechCrunch] North Korean crypto hacks are reportedly powered by AI and social engineering
-      https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/
- 10h  [Phys.org] Brazil swelters under intense Christmas Day heat wave
-      https://phys.org/news/2026-12-brazil-swelters-intense-christmas-day.html
- 10h  [TechCrunch] It’s a tough time for influencers
-      https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/
- 10h  [Phys.org] El Niño–linked flooding, landslides kill 17 in Ecuador
-      https://phys.org/news/2026-12-el-niolinked-landslides-ecuador.html
- 10h  [Phys.org] Astronauts to take second spacewalk to replace ISS cooling pump
-      https://phys.org/news/2026-12-astronauts-spacewalk-iss-cooling.html
- 11h  [Phys.org] Antelope skull found by villager 30 years ago suggests two extinct species were actually one
-      https://phys.org/news/2026-12-antelope-skull-villager-years-extinct.html
- 13h  [TechCrunch] Study finds AI chatbots abandon safe medical advice when users push back
-      https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/
- 13h  [Inc42 (India)] India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030
-      https://inc42.com/features/indias-enterprise-ai-market-set-to-grow-6-5x-to-71-bn-by-2030/
- 13h  [ScienceDaily Tech] AI may have solved one of math’s greatest mysteries, but no human understands the proof
-      https://www.sciencedaily.com/releases/2026/12/261220235615.htm
- 13h  [Inc42 (India)] New-Age Tech Stocks Slide This Week, PRISM & Fibe Buck The Trend
-      https://inc42.com/buzz/new-age-tech-stocks-slide-this-week-prism-fibe-buck-the-trend/
- 14h  [Phys.org] People give up money for a chance at feedback that challenges their self-image, study finds
-      https://phys.org/news/2026-12-people-money-chance-feedback-image.html
- 15h  [Space.com] On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit
-      https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026
- 15h  [TechCrunch] The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield
-      https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/
- 15h  [Space.com] January full moon 2027: When, where and how to see the Wolf Moon
-      https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon
- 15h  [Inc42 (India)] Startup Profitability: Who Turned The Corner In 2026?
-      https://inc42.com/features/startup-profitability-who-turned-the-corner-in-2026/
- 16h  [Phys.org] Computer simulations challenge the idea that the womb is completely dark
-      https://phys.org/news/2026-12-simulations-idea-womb-dark.html
- 16h  [TechCrunch] The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield
-      https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/
- 17h  [ScienceDaily] No colonoscopy needed? New stool test detects 90% of colorectal cancer cases
-      https://www.sciencedaily.com/releases/2026/12/261220230524.htm
- 18h  [Phys.org] Honeybees maintain cooling behavior even when some workers are impaired
-      https://phys.org/news/2026-12-honeybees-cooling-behavior-workers-impaired.html
- 18h  [The Verge] One company says Congress just gave it a green light for deep-sea mining
-      https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit
- 18h  [Gadgets360 (India)] What Is Ethereum? How Ether, Smart Contracts, and the Blockchain Work
-      https://www.gadgets360.com/cryptocurrency/features/what-is-ethereum-ether-smart-contracts-blockchain-process-eth-tokens-altcoins-12478152
- 19h  [Inc42 (India)] Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More
-      https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/
- 19h  [The Verge] Europe finally builds world-class EVs — but will Americans pay the price?
-      https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs
- 19h  [Inc42 (India)] D2CX Converge Lucknow: Founders Unpack Customer Obsession, Channel Bets And The Road To ₹100 Cr
-      https://inc42.com/startups/d2cx-converge-lucknow-founders-unpack-customer-obsession-channel-bets-and-the-road-to-%e2%82%b9100-cr/
- 20h  [Space.com] Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight
-      https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27
+  0h  [Gadgets360 (India)] Bitcoin Slips Below Rs. 45.2 Lakh as Christmas Rally Loses Momentum
+      https://www.gadgets360.com/cryptocurrency/news/bitcoin-slips-below-rs-45-2-lakh-as-christmas-rally-loses-momentum-crypto-markets-prices-btc-ethereum-eth-altcoins-crypto-updates-12520583
+  1h  [Gadgets360 (India)] Snapdragon 7 Gen 6 Specifications Leaked; Minor CPU, GPU Upgrades Over Snapdragon 7 Gen 4 Tipped
+      https://www.gadgets360.com/mobiles/news/qualcomm-snapdragon-7-gen-6-chipset-cpu-cores-details-report-12520430
+  1h  [Inc42 (India)] Eternal Logs Seventh Day With ₹500 Cr+ In Order Value On Christmas
+      https://inc42.com/buzz/eternal-logs-seventh-day-with-%e2%82%b9500-cr-in-order-value-on-christmas/
+  1h  [Gadgets360 (India)] Grand Theft Auto 6's Next Update Could Add Toggle for Infamous Vignetting Effect
+      https://www.gadgets360.com/games/news/gta-6-update-vignetting-visual-effect-setting-toggle-rockstar-dataminer-report-12520374
+  1h  [Gadgets360 (India)] Indian Banks Cyberattack: SBI, BoI and 6 Indian Banks Under Cyber Alerts
+      https://www.gadgets360.com/internet/news/indian-banks-cyberattack-sbi-boi-6-indian-banks-under-cyber-alerts-12520255
+  1h  [Gadgets360 (India)] Nothing Phone (4c) Launched in India With 5,200mAh Battery, 50-Megapixel Rear Camera: Price, Specifications
+      https://www.gadgets360.com/mobiles/news/nothing-phone-4c-price-in-india-launch-sale-date-specifications-features-12520367
+  2h  [Gadgets360 (India)] Meta AI Could Reduce Traffic to Publishers' Websites, Employees Warned in Internal Discussions: Report
+      https://www.gadgets360.com/ai/news/meta-employees-knew-ai-could-affect-publisher-revenue-filing-shows-report-12520092
+  2h  [Gadgets360 (India)] iPhone 18, iPhone 18e, iPhone Air 2 Design Leaked via Dummy Units; Redesigned Camera Modules Tipped
+      https://www.gadgets360.com/mobiles/news/iphone-18-18e-air-2-dummy-unit-image-design-leak-12520047
+  2h  [Gadgets360 (India)] iQOO 16R Key Specifications, Design Renders and Launch Date Surface Online Ahead of Launch
+      https://www.gadgets360.com/mobiles/news/iqoo-16r-chipset-battery-camera-design-leaked-launch-date-specifications-features-12520023
+  2h  [Inc42 (India)] AI Firms Are Service Providers, Not Intermediaries: Ashwini Vaishnaw
+      https://inc42.com/buzz/ai-firms-are-service-providers-not-intermediaries-ashwini-vaishnaw/
+  2h  [Inc42 (India)] Axis Bank Joins Growing List Of Indian Banks Hit By Cyberattacks
+      https://inc42.com/buzz/axis-bank-joins-growing-list-of-indian-banks-hit-by-cyberattacks/
+  3h  [NASA] APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba
+      https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/
+  3h  [NASA] Counting Down to 2027: Four
+      https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/
+  4h  [Gadgets360 (India)] Apple's 20th Anniversary iPhone Could Retain Dynamic Island Despite Quad-Curved Display Redesign
+      https://www.gadgets360.com/mobiles/news/apple-20th-anniversary-iphone-dynamic-island-quad-curved-display-redesign-leak-12519765
+  5h  [Gadgets360 (India)] Samsung Galaxy S27 Ultra Colour Options Leaked; Galaxy Unpacked Event Tipped for February 2027
+      https://www.gadgets360.com/mobiles/news/samsung-galaxy-s27-ultra-colour-options-leak-galaxy-unpacked-2027-launch-timeline-12519679
+  5h  [Inc42 (India)] The Profit Report Card, India’s AI Epicentre & More…
+      https://inc42.com/buzz/the-profit-report-card-indias-ai-epicentre-more/
+  5h  [Gadgets360 (India)] Xiaomi India’s Sudhin Mathur Expects Industry-Wide Smartphone Price Rise in 2027, Confirms More Mijia Products
+      https://www.gadgets360.com/mobiles/features/xiaomi-india-smartphone-prices-2027-mijia-expansion-sudhin-mathur-interview-12518352
+ 10h  [TechCrunch] Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’
+      https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/
+ 10h  [Phys.org] Kea parrots and dolphins may use play calls to express joy beyond play
+      https://phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html
+ 10h  [TechCrunch] Tired of doomscrolling? Try these apps instead
+      https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/
+ 11h  [TechCrunch] Elizabeth Holmes has a new legal team
+      https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/
+ 12h  [Phys.org] Sex change could protect anemonefish populations against extinction risk, study finds
+      https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html
+ 12h  [TechCrunch] Google says it’s adding guardrails to prevent Gemini from weakening cryptography
+      https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/
+ 15h  [TechCrunch] Vodafone says cyberattack affected ‘limited information about some customers’
+      https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/
+ 15h  [TechCrunch] Asia-Pacific ends 2026 on high cyber alert
+      https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/
+ 15h  [Space.com] On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica
+      https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026
+ 16h  [ScienceDaily] Hardly anyone uses this surprisingly simple way to lower blood pressure
+      https://www.sciencedaily.com/releases/2026/12/261221080327.htm
+ 16h  [TechCrunch] The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield
+      https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/
+ 16h  [Inc42 (India)] Indian Startup IPO Tracker 2026
+      https://inc42.com/features/indian-startup-ipo-tracker-2026/
+ 17h  [Phys.org] Vanishing beavers may have helped spread the ancestral language of Finnish and Hungarian
+      https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html
