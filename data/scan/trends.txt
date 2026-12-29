@@ -1,69 +1,70 @@
 
 ### Google daily search trends (IN) - 10 items
-- दक्षिण अफ़्रीका महिला राष्ट्रीय क्रिकेट टीम  [500+ searches]  27 Dec 2026 23:40
-    news: Shafali Verma, Richa Ghosh power India to 1-0
-    news: Shafali Verma, bowlers give India early series lead
-- hea vs str  [200+ searches]  27 Dec 2026 23:40
-    news: Brisbane Heat v Adelaide Strikers: match preview
-    news: Strikers name 14-player squad for Brisbane Heat match-up
-- usa cuba  [200+ searches]  27 Dec 2026 23:40
-    news: US threats, fuel shortages, rising tensions: What's happening in Cuba?
-    news: EXPLAINED | Trump Is Threatening to Attack Cuba. So Why Have American Exports to Cuba Doubled?
-- bbc  [200+ searches]  27 Dec 2026 23:30  <-- niche
-    news: 'Mothers at risk' overnight and 'Guards cut at military bases'
-    news: Mothers at risk from lack of NHS night staff
-- cuba news  [5000+ searches]  27 Dec 2026 23:20
-    news: US launches strike on Cuba, Trump says
-    news: US hit military targets in Cuba, says Trump
-- cnn  [500+ searches]  27 Dec 2026 23:20
-    news: Oregon school shooting: Survivor’s family sues gunman’s mother
-    news: Silver Rail Elementary School shooting survivor files $100 million lawsuit, putting social media companies on 
-- vivo y700 pro max release  [200+ searches]  27 Dec 2026 23:20  <-- niche
-    news: vivo teases a new Pro Max phone, could belong to the Y600 series - GSMArena.com news
-    news: Vivo Y700 Pro Max confirmed for January 5 launch with a 12,300mAh battery
-- சென்னை உயர் நீதிமன்றம்  [200+ searches]  27 Dec 2026 23:20
-    news: கிறிஸ்தவ இடஒதுக்கீடு விவகாரம்: உச்ச நீதிமன்றத்தில் தமிழக அரசு மேல்முறையீடு
-    news: மன்னர் காலத்தைப் போல் இட ஒதுக்கீடு கொடுத்தால் கோர்ட்டு சும்மா இருக்காது - நீதிபதி ஜி.ஆர்.சுவாமிநாதன் பேச்சு
-- ಆಹಾರ  [500+ searches]  27 Dec 2026 23:00
-    news: ಮಕ್ಕಳ ಆಹಾರ ಪೂರೈಕೆಗೆ BIS ಹೊಸ ನಿಯಮ; ಪ್ಲಾಸ್ಟಿಕ್ ಬಳಕೆ ನಿಷೇಧ
-    news: CONSUMER SAFETY : ಮಕ್ಕಳ ಆಹಾರ ಪಾತ್ರೆಗಳಲ್ಲಿ BPA, PVC ಬಳಕೆಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರ ನಿಷೇಧ: ಹೊಸ ಸುರಕ್ಷತಾ ಮಾನದಂಡ ಜಾರಿ
-- ವಿರಾಟ್ ಕೊಹ್ಲಿ  [1000+ searches]  27 Dec 2026 23:00
-    news: ವಿರಾಟ್ ಕೊಹ್ಲಿಗೆ 2ನೇ ಬಾರಿಗೆ ಕೆಟ್ಟ ಅನುಭವ; ಕರ್ನಾಟಕದ ಜೊತೆಗಿನ ಭಾವನಾತ್ಮಕ ನಂಟು ಭದ್ರತೆಗೆ ಮುಳುವಾಗ್ತಿದ್ಯಾ?
-    news: 'ವಿರಾಟ್ ಕೊಹ್ಲಿಯವರೇ ಪೊಲೀಸ್ ಭದ್ರತೆಯನ್ನು ನಿರಾಕರಿಸಿದ್ದರು': ಕಬಿನಿ ಪ್ರವಾಸದ ಕಹಿ ನೆನಪು ಬಿಚ್ಚಿಟ್ಟ ಕ್ರಿಕೆಟಿಗನ ಕುರಿತು ಪ್ರ
+- sta vs hur  [200+ searches]  28 Dec 2026 23:50
+    news: Hobart Hurricanes v Melbourne Stars: match preview
+    news: Big Bash Tips Matches 17 and 18: Don't duck Donald return to form
+- মোহনবাগান সুপার জায়ান্ট  [200+ searches]  28 Dec 2026 23:50
+    news: মোহনবাগানের নতুন কোচ! মরসুমের মাঝে পানোসকে সরিয়ে আইএসএলজয়ীকে দায়িত্ব দিল সবুজ-মেরুন
+    news: পানোসকে ছাঁটাই করল মোহনবাগান! নতুন কোচ মুম্বইকে আইএসএল কাপ জেতানো পিটার ক্র্যাটকি
+- baawri  [200+ searches]  28 Dec 2026 23:50
+    news: ‘Baawri’ trailer: Taapsee Pannu and Sakshi Tanwar are quirky cop-duo in murder mystery
+    news: ‘Baawri’ trailer: A cop and her mother-in-law solve crimes together
+- jack clayton cricket  [5000+ searches]  28 Dec 2026 23:40
+    news: Viral Scare Hits Australia Camp As Two Cricketers Avoid Teammates During Wicket Celebration
+    news: AUS vs NZ Boxing Day Test: Why Josh Hazlewood, Jack Clayton stayed away during Australia's wicket celebra
+- ఇరాన్  [2000+ searches]  28 Dec 2026 23:30
+    news: ఇరాన్‌పై దాడి ఫలితం.. అమెరికా కోలుకోవడానికి పదేళ్లు..
+    news: అమెరికా ఎయిర్‌ఫోర్స్‌ ఫెయిల్యూర్‌?
+- hardik pandya  [2000+ searches]  28 Dec 2026 23:30
+    news: Hardik Pandya Doubtful For IPL 2027?
+    news: Hardik Pandya's IPL 2027 participation in doubt after fresh fitness setback; Punjab Kings face concern
+- avengers secret wars thor  [200+ searches]  28 Dec 2026 23:30
+    news: Reacher Star Alan Ritchson Responds to Viral Rumors He's Replacing Chris Hemsworth as Thor
+    news: Alan Ritchson Responds To Thor Rumors With AI Art, Teases Batman
+- new covid 19  [2000+ searches]  28 Dec 2026 23:20
+    news: New Covid Variant Spreading Across 3 Continents, 21 Countries: Should India Worry?
+    news: Perijove Covid variant: What we know about its spread, symptoms and risk
+- வறட்சி  [1000+ searches]  28 Dec 2026 23:20
+    news: வறட்சி பாதிப்பு: அனைத்து மாவட்டங்களும் சேர்ப்பு! ரூ. 6000 கோடி ஒதுக்கீடு! - முதல்வர் விஜய்
+    news: தமிழ்நாட்டில் அனைத்து மாவட்டங்களும் வறட்சி பாதித்த மாவட்டமாக தமிழக அரசு அறிவித்தது!
+- bbc news tamil  [200+ searches]  28 Dec 2026 23:20
+    news: எதிர்பாராத சகோதரிகள் சந்திப்பு முதல் பிரமாண்டப் பயணம் வரை: 2026இல் உலகின் 5 "தன்னம்பிக்கை கதைகள்"
+    news: அமெரிக்கர்களின் சொத்துக்களை நாட்டுடமையாக்கிய தேசம் - கியூபாவின் வரலாறு என்ன?
 
 ### X (Twitter) India - top now, and staying power over the last 24 hourly lists
-Right now: Sheikh Hasina | शेख हसीना | #realme17UltraAceCoolingTech | #UPWinsWaterAward | #BawankuleLandScam | Petrapole | #CongressFoundationDay | Tom Blundell | #OperationTral | भारतीय राष्ट्रीय कांग्रेस | रतन टाटा | अरुण जेटली | कुशाभाऊ ठाकरे | बांग्लादेश बॉर्डर | Indian National Congress
+Right now: #HisenseIndia | #MahaVishalRallyBijnor | #HBDVishvasSarang | #CMVijayInNellai | #CleanSport | 46% OFF | No Cost EMI | Bandhan Bank | पत्नी हसीन | Year-End Sale | MV Ocean Freedom | संजय सिंह | Steve Smith | Hobart Hurricanes | अश्विनी वैष्णव
 Strongest over the day (hours in the list):
-- frank ocean  [20 h]
-- Vaibhav Sooryavanshi  [17 h]
-- Sant Rampal Ji Live Today  [15 h]  <-- niche
-- #शास्त्रार्थ_का_शंखनाद26  [12 h]
-- Sheikh Hasina  [20 h]
-- भारतीय राष्ट्रीय कांग्रेस  [14 h]
-- North Rebels  [12 h]
-- वैभव सूर्यवंशी  [12 h]
-- London  [10 h]
-- रतन टाटा  [9 h]
+- Bangladesh  [25 h]
+- Cuba  [23 h]
+- Trump  [23 h]
+- Havana  [22 h]
+- बिरसा मुंडा  [21 h]
+- Venezuela  [21 h]
+- शेख हसीना  [13 h]
+- भारतीय राष्ट्रीय कांग्रेस  [13 h]
+- Pranav  [13 h]
+- #CongressFoundationDay  [10 h]
+- David Bedingham  [17 h]
+- Petrapole  [11 h]
+- Taiwan  [22 h]
+- श्री हनुमान  [10 h]  <-- niche
+- #IranduVaanam  [9 h]
+- The US  [20 h]
+- रमेश मीणा  [17 h]
+- #GodMorningTuesday  [7 h]
+- रतन टाटा  [11 h]
+- Tom Blundell  [11 h]  <-- niche
+- Kana Shindo  [14 h]
+- Adivasi  [8 h]
+- Cristiano Ronaldo  [9 h]
+- #bawankulelandscam  [6 h]
+- #RatanTata  [7 h]
+- अरुण जेटली  [8 h]
 - कुशाभाऊ ठाकरे  [9 h]
-- अरुण जेटली  [9 h]
-- Bangladesh  [9 h]
-- HBD KARANVEER MEHRA  [10 h]
-- Kabini  [9 h]
-- PPW COUNTDOWN ICONSIAM  [13 h]
-- Rashford  [9 h]
-- Dasun Shanaka  [10 h]
-- शेख हसीना  [9 h]
-- पूर्व केंद्रीय वित्त मंत्री  [8 h]
-- #RatanTata  [6 h]
-- Petrapole  [9 h]
-- विराट कोहली  [10 h]
-- #ThanksSuvenduAdhikari  [6 h]
-- #MUFC  [7 h]
-- #CongressFoundationDay  [6 h]
-- पूर्व राष्ट्रीय  [7 h]
-- Merino  [7 h]
-- #MUNNFO  [6 h]
-- #MonsterOn27thMay2027  [5 h]
+- Steve Smith  [11 h]
+- भीमा नायक  [7 h]
+- Vanvasi  [9 h]
 
 ### On-niche right now (check each before using)
-- Sant Rampal Ji Live Today
+- श्री हनुमान
+- Tom Blundell
