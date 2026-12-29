@@ -1,11 +1,11 @@
 {
- "updated": 1798534622,
+ "updated": 1798563330,
  "youtube": [
   {
    "handle": "@TheGuyThatExplainsstuff",
-   "subs": 513,
-   "views": 581662,
-   "videos": 35,
+   "subs": 559,
+   "views": 620160,
+   "videos": 36,
    "spark": [
     {
      "d": "2026-12-16",
@@ -79,62 +79,62 @@
     }
    ],
    "latest": {
-    "id": "yz5AjnECR2M",
-    "title": "We are Bhasmasur? AI Singularity aur Shivji ka vardaan #shorts",
-    "published": "2026-12-27T16:08:02+00:00",
-    "views": 1332,
+    "id": "5OTOslLLxWg",
+    "title": "Shakuni ne khud Duryodhan ko bola: Rajya wapas kar do! | Mahabharat Vana Parva #shorts",
+    "published": "2026-12-29T14:53:43+00:00",
+    "views": 840,
     "recent": [
+     {
+      "id": "5OTOslLLxWg",
+      "title": "Shakuni ne khud Duryodhan ko bola: Rajya wapas kar do! | Mahabharat Vana Parva #shorts",
+      "published": "2026-12-29T14:53:43+00:00",
+      "views": 840
+     },
      {
       "id": "yz5AjnECR2M",
       "title": "We are Bhasmasur? AI Singularity aur Shivji ka vardaan #shorts",
       "published": "2026-12-27T16:08:02+00:00",
-      "views": 1332
+      "views": 1341
      },
      {
       "id": "fkLznK2B8Oc",
       "title": "Mahadev jaisa pati kyun? | Shiv Parvati ki kahani",
       "published": "2026-12-26T12:40:23+00:00",
-      "views": 3663
+      "views": 4002
      },
      {
       "id": "PiCw9ZMeF0k",
       "title": "Vishnu ji ki ye photo asal mein tumhari hai | Tat Tvam Asi, Chandogya Upanishad #shorts",
       "published": "2026-12-24T14:30:03+00:00",
-      "views": 543784
+      "views": 606004
      },
      {
       "id": "GRHocV3zd-4",
       "title": "Selftalk and Upadrastha. Advice by Krishna",
       "published": "2026-12-23T09:18:56+00:00",
-      "views": 130
+      "views": 134
      },
      {
       "id": "zTDbayBDNoQ",
       "title": "Lakshman Rekha thi hi nahi? Valmiki Ramayan ka sach #shorts",
       "published": "2026-12-22T09:38:22+00:00",
-      "views": 1801
+      "views": 1806
      },
      {
       "id": "YVDrcPKNn6k",
       "title": "Bhishma ko sirf ek insaan rok sakta tha… aur wo ek ladki thi | Amba ki kahani #shorts",
       "published": "2026-12-19T18:08:22+00:00",
-      "views": 99
-     },
-     {
-      "id": "6swFiKEEFPc",
-      "title": "Pita ki shaadi ke liye gaddi chhod di! | Bhishma ki Pratigya | Mahabharath Part 2 #shorts",
-      "published": "2026-12-15T19:53:15+00:00",
-      "views": 490
+      "views": 101
      }
     ]
    },
-   "subsToday": 29,
-   "viewsToday": 67206
+   "subsToday": 75,
+   "viewsToday": 105704
   },
   {
    "handle": "@theguythatexplainstech",
    "subs": 5,
-   "views": 3444,
+   "views": 3465,
    "videos": 6,
    "spark": [
     {
@@ -177,19 +177,19 @@
     "id": "Yt02m4BBKq0",
     "title": "GPT's new persistent mode: how to turn it on | GPT-6.3 Astra",
     "published": "2026-12-27T17:10:00+00:00",
-    "views": 526,
+    "views": 539,
     "recent": [
      {
       "id": "Yt02m4BBKq0",
       "title": "GPT's new persistent mode: how to turn it on | GPT-6.3 Astra",
       "published": "2026-12-27T17:10:00+00:00",
-      "views": 526
+      "views": 539
      },
      {
       "id": "jgBWm88Turs",
       "title": "How to run ChatGPT Skydive free | Step by step Hindi #shorts",
       "published": "2026-12-25T12:45:36+00:00",
-      "views": 373
+      "views": 374
      },
      {
       "id": "95WmKy3A2q0",
@@ -207,7 +207,7 @@
       "id": "DWuXrwXG5lw",
       "title": "Same prompt, 2 AI models: kiski samurai fight better hai? | Claude Opus 5.5 vs Opus 5.6 #shorts",
       "published": "2026-12-23T14:30:11+00:00",
-      "views": 188
+      "views": 189
      },
      {
       "id": "P0w7vnTsRpA",
@@ -218,7 +218,7 @@
     ]
    },
    "subsToday": 0,
-   "viewsToday": 80
+   "viewsToday": 101
   }
  ],
  "ideas": {
