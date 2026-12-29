@@ -59,13 +59,13 @@
   ],
   "tech": [
     {
-      "title": "Indian banks par cyber hamle: Bank of India ne services roki",
-      "hook": "SBI se Bank of India tak, ek hi hafte mein kai banks par cyber alert. Aapka paisa kitna safe hai?",
+      "title": "Indian banks par cyber hamle: BoI ne services roki",
+      "hook": "SBI se Bank of India tak, banks par cyber alert. Aapka paisa kitna safe hai?",
       "why": "Gadgets360 + Inc42 (1-2 h old) on bank cyberattacks · BoI paused transfers/QR on 24 Dec · Business Today, FPJ coverage",
       "facts": [
-        "Reports say Bank of India paused transfers, beneficiary adds and QR payments on 24 Dec after a suspected cyber incident",
-        "Reports say Bank of Maharashtra lost ~₹91.5 crore on 14-17 Dec, later reversed; Kotak paused digital services",
-        "Security trackers have not tied the incidents to one coordinated attack; if money is debited, call 1930"
+        "Reports say Bank of India paused transfers and QR payments on 24 Dec after a suspected cyber incident",
+        "Reports say Bank of Maharashtra lost ~₹91.5 crore on 14-17 Dec, later reversed; Kotak paused services",
+        "No single coordinated attack is proven; if money is debited, call 1930"
       ],
       "window": "Breaking · post within 1 day",
       "score": 9,
