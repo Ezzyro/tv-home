@@ -1,9 +1,9 @@
 {
- "updated": 1798583545,
+ "updated": 1798594467,
  "youtube": [
   {
    "handle": "@TheGuyThatExplainsstuff",
-   "subs": 578,
+   "subs": 579,
    "views": 620160,
    "videos": 36,
    "spark": [
@@ -82,53 +82,53 @@
     "id": "5OTOslLLxWg",
     "title": "Shakuni ne khud Duryodhan ko bola: Rajya wapas kar do! | Mahabharat Vana Parva #shorts",
     "published": "2026-12-29T14:53:43+00:00",
-    "views": 1521,
+    "views": 1565,
     "recent": [
      {
       "id": "5OTOslLLxWg",
       "title": "Shakuni ne khud Duryodhan ko bola: Rajya wapas kar do! | Mahabharat Vana Parva #shorts",
       "published": "2026-12-29T14:53:43+00:00",
-      "views": 1521
+      "views": 1565
      },
      {
       "id": "yz5AjnECR2M",
       "title": "We are Bhasmasur? AI Singularity aur Shivji ka vardaan #shorts",
       "published": "2026-12-27T16:08:02+00:00",
-      "views": 1353
+      "views": 1355
      },
      {
       "id": "fkLznK2B8Oc",
       "title": "Mahadev jaisa pati kyun? | Shiv Parvati ki kahani",
       "published": "2026-12-26T12:40:23+00:00",
-      "views": 4228
+      "views": 4256
      },
      {
       "id": "PiCw9ZMeF0k",
       "title": "Vishnu ji ki ye photo asal mein tumhari hai | Tat Tvam Asi, Chandogya Upanishad #shorts",
       "published": "2026-12-24T14:30:03+00:00",
-      "views": 646045
+      "views": 648657
      },
      {
       "id": "GRHocV3zd-4",
       "title": "Selftalk and Upadrastha. Advice by Krishna",
       "published": "2026-12-23T09:18:56+00:00",
-      "views": 140
+      "views": 143
      },
      {
       "id": "zTDbayBDNoQ",
       "title": "Lakshman Rekha thi hi nahi? Valmiki Ramayan ka sach #shorts",
       "published": "2026-12-22T09:38:22+00:00",
-      "views": 1812
+      "views": 1819
      },
      {
       "id": "YVDrcPKNn6k",
       "title": "Bhishma ko sirf ek insaan rok sakta tha… aur wo ek ladki thi | Amba ki kahani #shorts",
       "published": "2026-12-19T18:08:22+00:00",
-      "views": 109
+      "views": 110
      }
     ]
    },
-   "subsToday": 0,
+   "subsToday": 1,
    "viewsToday": 0
   },
   {
@@ -227,23 +227,42 @@
   }
  ],
  "ideas": {
-  "generated": "2026-12-29T07:10:00+05:30",
+  "generated": "2026-12-30T07:10:00+05:30",
   "by": "Morning research (Sonnet)",
   "myth": [
    {
+    "title": "Bhishma ne Uttarayana ka intezaar kyun kiya?",
+    "hook": "Teeron ki shaiya par Bhishma ne maut ko roka. Kis din ka intezaar tha, aur kyun?",
+    "why": "Calendar hit: Makar Sankranti / Uttarayana Fri 15 Jan (Drik, Prokerala) · 16 days away · ties to Mahabharat series",
+    "facts": [
+     "Makar Sankranti 2027: Fri 15 Jan in India; Drik lists the Sankranti moment 9:14 PM on 14 Jan",
+     "Mahabharata, Bhishma Parva: Sanjaya says Bhishma lay on arrows waiting for uttarayana to depart",
+     "Drik argues he waited for the winter solstice, not Makar Sankranti; day counts differ (51 or 58 nights)"
+    ],
+    "window": "Calendar · post by 8-12 Jan",
+    "score": 8,
+    "sources": [
+     "drikpanchang.com",
+     "prokerala.com",
+     "iskconbangalore.org"
+    ],
+    "imageQuery": "Bhishma Pitamah arrow bed",
+    "image": null
+   },
+   {
     "title": "Saphala Ekadashi 3 Jan: Lumpaka rajkumar ki Vishnu katha",
     "hook": "Ek bigde rajkumar ne anjaane mein Ekadashi vrat rakha aur use rajya wapas mil gaya. Kaise?",
-    "why": "Calendar hit in 5 days · Smarta calendar Sun 3 Jan, Vaishnava Mon 4 Jan · repeat from yesterday, window now closing",
+    "why": "Calendar hit in 4 days · most calendars Sun 3 Jan, some Mon 4 Jan · repeat from yesterday, window closing",
     "facts": [
-     "Saphala Ekadashi: Sun 3 Jan 2027 (Smarta); some Vaishnava calendars say Mon 4 Jan. Check Drik Panchang",
+     "Saphala Ekadashi: Sun 3 Jan 2027 per most sources; some Vaishnava calendars say Mon 4 Jan. Check Drik Panchang",
      "ISKCON Bangalore tells the story from the Bhavishya-Uttara Purana (Yudhishthira-Krishna dialogue)",
      "Lumpaka, wicked eldest son of King Mahishmata, is exiled, spends a cold sleepless night and is restored"
     ],
-    "window": "Calendar · post by 30 Dec-1 Jan",
-    "score": 7,
+    "window": "Calendar · post by 31 Dec-2 Jan",
+    "score": 6,
     "sources": [
-     "drikpanchang.com",
      "hindutone.com",
+     "drikpanchang.com",
      "iskconbangalore.org"
     ],
     "imageQuery": "Vishnu Ekadashi vrat",
@@ -252,96 +271,78 @@
    {
     "title": "Rama ko Agastya ne Aditya Hridayam kyun sikhaya?",
     "hook": "Ravan se ladai ke beech Rama thak gaye. Tab Agastya ne Surya ka kaunsa stotra sikhaya?",
-    "why": "Surya Dev trended 10 h in X India yesterday · Makar Sankranti (Sun's festival) in 15-16 days · Ramayana story",
+    "why": "Evergreen Ramayana story · Makar Sankranti (Sun festival) Fri 15 Jan, 16 days · repeat, checked yesterday",
     "facts": [
      "Aditya Hridayam is in Valmiki Ramayana, Yuddha Kanda (Sarga 105 in some editions, 107 in others)",
      "Sage Agastya teaches it to a tired Rama on the battlefield, before the duel with Ravana",
      "It is a hymn to Surya for strength to defeat the enemy; one source counts 31 shlokas"
     ],
-    "window": "Evergreen · post by 30 Dec-2 Jan, before Sankranti",
+    "window": "Evergreen · post by 5-13 Jan, before Sankranti",
     "score": 5,
     "sources": [
      "wikipedia.org",
-     "sanskritdocuments.org",
-     "exoticindiaart.com"
+     "sanskritdocuments.org"
     ],
     "imageQuery": "Surya Dev sun temple",
     "image": "https://www.bing.com/th?id=ONUT.XbOcc10V-iD4unVaEFbCCg&pid=News&w=900&h=1200&c=7&rs=1&p=0"
-   },
-   {
-    "title": "Shakambhari Devi: jab Durgamasura ne akal pada diya",
-    "hook": "Sau saal sookha pada, Vedas kho gaye. Tab Devi ne apne sharir se sabzi-anaj kaise ugaye?",
-    "why": "Calendar hit: Shakambhari Purnima Thu 21 Jan (Drik), 22 Jan (hindu-blog) · Devi Mahatmya story · evergreen, not trending",
-    "facts": [
-     "Shakambhari Navratri runs Pausha Ashtami to Purnima; Drik lists Purnima 21 Jan 2027, hindu-blog says 22 Jan",
-     "Story: demon Durgama took the Vedas; drought followed; Devi fed all from her form (Devi Bhagavata Purana)",
-     "Devi Mahatmya (Markandeya Purana) says she will be known as Shakambhari; 'she who bears vegetables'"
-    ],
-    "window": "Calendar · post by 18-20 Jan",
-    "score": 5,
-    "sources": [
-     "drikpanchang.com",
-     "hindu-blog.com",
-     "wikipedia.org"
-    ],
-    "imageQuery": "Shakambhari Devi temple",
-    "image": null
    }
   ],
   "tech": [
    {
-    "title": "Indian banks par cyber hamle: BoI ne services roki",
-    "hook": "SBI se Bank of India tak, banks par cyber alert. Aapka paisa kitna safe hai?",
-    "why": "Gadgets360 + Inc42 (1-2 h old) on bank cyberattacks · BoI paused transfers/QR on 24 Dec · Business Today, FPJ coverage",
+    "title": "WhatsApp ab quantum computers se bhi bachayega chats",
+    "hook": "Quantum computer abhi nahi bana, phir WhatsApp ne encryption kyun badli? 'Harvest now, decrypt later' ka darr.",
+    "why": "Gadgets360 (1 h old) + TechSpot, Digit, Neowin, WABetaInfo · Meta announced 21 Dec · many outlets agree",
     "facts": [
-     "Reports say Bank of India paused transfers and QR payments on 24 Dec after a suspected cyber incident",
-     "Reports say Bank of Maharashtra lost ~₹91.5 crore on 14-17 Dec, later reversed; Kotak paused services",
-     "No single coordinated attack is proven; if money is debited, call 1930"
+     "Meta announced hybrid post-quantum encryption for WhatsApp one-on-one chats on 21 Dec 2026, reports say",
+     "It layers on top of existing encryption, is automatic, and needs the latest app version",
+     "Groups and calls are not covered yet; wider rollout planned for H1 2027, per reports"
     ],
-    "window": "Breaking · post within 1 day",
-    "score": 9,
+    "window": "Breaking · post within 1-2 days",
+    "score": 8,
     "sources": [
-     "businesstoday.in",
      "gadgets360.com",
-     "freepressjournal.in"
+     "techspot.com",
+     "digit.in"
     ],
-    "imageQuery": "Bank of India cyberattack",
-    "image": "https://www.bing.com/th?id=ONUT.6DF_SC87LcI_t455BCCehg&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+    "imageQuery": "WhatsApp encryption quantum",
+    "image": "https://www.bing.com/th?id=ONUT.mvF69fy7Y6_jpe3s24XBJg&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    },
    {
-    "title": "Nvidia ke AI chips duniya ki 6-9% EUV capacity kha rahe hain",
-    "hook": "2023 mein 1%, ab 6 se 9 percent. Nvidia ke chips duniya ki sabse mehngi chip machines kyun gher rahe hain?",
-    "why": "HN 400 pts 308 c 18h · Epoch AI data insight · Crypto Briefing summary · 2 sources",
+    "title": "India mein cyber hamlon ki lehar: banks se pharma tak",
+    "hook": "Bank of Maharashtra se Wockhardt tak, December mein kitni Indian companies hack hui? Aapka data kitna safe?",
+    "why": "Inc42 + Gadgets360 (Jeevansathi incident, 2 h) · YourStory, Deccan Chronicle year-end · follow-up to yesterday's bank story",
     "facts": [
-     "Epoch AI estimates Nvidia chips used 0.6-1.2% of world EUV capacity in 2023 and 5.8-8.9% in 2026",
-     "About 60% of the rise in Nvidia's EUV exposures came from HBM memory layers, per a news summary of Epoch",
-     "Global EUV capacity grew about 25% in 2026 while Nvidia's demand grew 1.7x; the 2026 figures are estimates"
+     "Bank of Maharashtra reported a cyber event on 19 Dec; reports say over Rs 92 crore was stolen",
+     "Wockhardt recognised a ransomware attack on 7 Dec, per exchange filings reported by media",
+     "MeitY year-end review: CERT-In handled 10.75 lakh incidents in the first six months of 2026"
     ],
     "window": "Developing · post within 1-3 days",
     "score": 7,
     "sources": [
-     "epoch.ai",
-     "cryptobriefing.com"
+     "yourstory.com",
+     "deccanchronicle.com",
+     "inc42.com"
     ],
-    "imageQuery": "ASML EUV lithography machine",
-    "image": "https://www.bing.com/th?id=ONUT.LW18tKoFwr3ArNc_0Fs-NQ&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+    "imageQuery": "India cyber attack bank",
+    "image": "https://www.bing.com/th?id=ONUT.bjnL50efrr9PedBtpnKLnQ&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    },
    {
-    "title": "SHA-512 par naye collision attacks: kya hash toot gaya?",
-    "hook": "SHA-512 par naye collision attacks aaye hain. Toh kya aapke passwords khatre mein hain? Nahi, aur yeh wajah.",
-    "why": "HN 597 pts 177 c 21h · IACR ePrint preprints · 1 strong signal · reduced-round only, so explainer not alarm",
+    "title": "Uranus ke chhallon aur chandon ki nayi tasveer",
+    "hook": "Uranus ke paas 27 se zyada chaand hain, aur Webb ko ek aur naya mila. Kaunsa?",
+    "why": "NASA APOD 29 Dec features Uranus rings and moons (3 h old) · 1 source · Webb new-moon news · evergreen space",
     "facts": [
-     "ePrint 2026/1120 reports a 38-step collision attack on SHA-256 and SHA-512 and a 39-step one on SHA-512",
-     "ePrint 2026/2991 gives a practical 36-step SHA-512 collision; the previous practical record was 35 steps",
-     "Full SHA-512 has 80 steps; these are reduced-round preprints, not a break of real SHA-512"
+     "NASA's APOD for 29 Dec 2026 is titled The Rings and Moons of Uranus",
+     "Webb's NIRCam discovered a new Uranus moon, designated S/2025 U1 (NASA page updated 22 Jul 2026)",
+     "In Webb's 2023 view, Uranus's north pole points near our line of sight, showing faint rings"
     ],
-    "window": "Developing · post within 2-4 days",
-    "score": 5,
+    "window": "Evergreen · post within 1-3 days",
+    "score": 4,
     "sources": [
-     "eprint.iacr.org"
+     "science.nasa.gov",
+     "apod.nasa.gov"
     ],
-    "imageQuery": "cryptography hash code",
-    "image": null
+    "imageQuery": "Uranus rings Webb",
+    "image": "https://www.bing.com/th?id=ONUT.u8jX4LPV01JamRrhs4dBsQ&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    }
   ],
   "future": [
@@ -358,12 +359,12 @@
    {
     "date": "14-15 Jan",
     "title": "Makar Sankranti / Pongal / Uttarayana",
-    "note": "Drik lists 14 Jan on one page and 15 Jan on another; check locally"
+    "note": "Drik: Sankranti moment 14 Jan 9:14 PM, festival Fri 15 Jan in India"
    },
    {
     "date": "18 Jan",
     "title": "Pausha Putrada Ekadashi",
-    "note": "Smarta 18 Jan; fast broken 19 Jan; some Vaishnava calendars differ"
+    "note": "Smarta 18 Jan; some Vaishnava calendars differ"
    }
   ]
  }
