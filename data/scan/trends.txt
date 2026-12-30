@@ -1,70 +1,69 @@
 
 ### Google daily search trends (IN) - 10 items
-- sta vs hur  [200+ searches]  28 Dec 2026 23:50
-    news: Hobart Hurricanes v Melbourne Stars: match preview
-    news: Big Bash Tips Matches 17 and 18: Don't duck Donald return to form
-- মোহনবাগান সুপার জায়ান্ট  [200+ searches]  28 Dec 2026 23:50
-    news: মোহনবাগানের নতুন কোচ! মরসুমের মাঝে পানোসকে সরিয়ে আইএসএলজয়ীকে দায়িত্ব দিল সবুজ-মেরুন
-    news: পানোসকে ছাঁটাই করল মোহনবাগান! নতুন কোচ মুম্বইকে আইএসএল কাপ জেতানো পিটার ক্র্যাটকি
-- baawri  [200+ searches]  28 Dec 2026 23:50
-    news: ‘Baawri’ trailer: Taapsee Pannu and Sakshi Tanwar are quirky cop-duo in murder mystery
-    news: ‘Baawri’ trailer: A cop and her mother-in-law solve crimes together
-- jack clayton cricket  [5000+ searches]  28 Dec 2026 23:40
-    news: Viral Scare Hits Australia Camp As Two Cricketers Avoid Teammates During Wicket Celebration
-    news: AUS vs NZ Boxing Day Test: Why Josh Hazlewood, Jack Clayton stayed away during Australia's wicket celebra
-- ఇరాన్  [2000+ searches]  28 Dec 2026 23:30
-    news: ఇరాన్‌పై దాడి ఫలితం.. అమెరికా కోలుకోవడానికి పదేళ్లు..
-    news: అమెరికా ఎయిర్‌ఫోర్స్‌ ఫెయిల్యూర్‌?
-- hardik pandya  [2000+ searches]  28 Dec 2026 23:30
-    news: Hardik Pandya Doubtful For IPL 2027?
-    news: Hardik Pandya's IPL 2027 participation in doubt after fresh fitness setback; Punjab Kings face concern
-- avengers secret wars thor  [200+ searches]  28 Dec 2026 23:30
-    news: Reacher Star Alan Ritchson Responds to Viral Rumors He's Replacing Chris Hemsworth as Thor
-    news: Alan Ritchson Responds To Thor Rumors With AI Art, Teases Batman
-- new covid 19  [2000+ searches]  28 Dec 2026 23:20
-    news: New Covid Variant Spreading Across 3 Continents, 21 Countries: Should India Worry?
-    news: Perijove Covid variant: What we know about its spread, symptoms and risk
-- வறட்சி  [1000+ searches]  28 Dec 2026 23:20
-    news: வறட்சி பாதிப்பு: அனைத்து மாவட்டங்களும் சேர்ப்பு! ரூ. 6000 கோடி ஒதுக்கீடு! - முதல்வர் விஜய்
-    news: தமிழ்நாட்டில் அனைத்து மாவட்டங்களும் வறட்சி பாதித்த மாவட்டமாக தமிழக அரசு அறிவித்தது!
-- bbc news tamil  [200+ searches]  28 Dec 2026 23:20
-    news: எதிர்பாராத சகோதரிகள் சந்திப்பு முதல் பிரமாண்டப் பயணம் வரை: 2026இல் உலகின் 5 "தன்னம்பிக்கை கதைகள்"
-    news: அமெரிக்கர்களின் சொத்துக்களை நாட்டுடமையாக்கிய தேசம் - கியூபாவின் வரலாறு என்ன?
+- nse sagar defence engineering  [2000+ searches]  29 Dec 2026 23:20
+    news: Sagar Defence Engineering valued at $2.3 billion after India market debut
+    news: Sagar Defence Engineering IPO listing: Shares debut at ₹105, a 7.1% premium
+- jio finance share  [200+ searches]  29 Dec 2026 23:20
+    news: Irdai grants licence to Jio Allianz General Insurance to operate in India
+    news: Jio Allianz General Insurance gets Irdai registration
+- ಚಿನ್ನದ ಬೆಲೆ  [5000+ searches]  29 Dec 2026 23:10
+    news: 2026 ರಲ್ಲಿ 15% ಕುಸಿದ ಚಿನ್ನ; 2027 ರಲ್ಲಿ 20% ಏರಿಕೆಯಾಗುತ್ತದೆಯೇ? ಗೋಲ್ಡ್‌ಮನ್ ಸ್ಯಾಕ್ಸ್, UBS ಅಂದಾಜುಗಳ ವಿವರ ಇಲ್ಲಿದೆ
+    news: Today's Bengaluru Gold Rate: ದಿಢೀರ್ ಇಳಿಕೆ ಕಂಡ ಚಿನ್ನದ ಬೆಲೆ, 22 ಕ್ಯಾರೆಟ್ ಚಿನ್ನದ ಬೆಲೆಯಲ್ಲಿ ದಾಖಲೆ 1,700 ರೂ ಇಳಿಕೆ,
+- ரூபாய்  [500+ searches]  29 Dec 2026 23:00
+    news: நடப்பு நிதியாண்டில் டாலருக்கு நிகரான ரூபாய் மதிப்பு 2.65% உயர்வு: மத்திய அரசு
+    news: பங்குச்சந்தை, கச்சா எண்ணெய், டாலருக்கு நிகரான ரூபாய் மதிப்பு; இன்றைய நிலவரம் இதோ!
+- ജന നായകന്  [200+ searches]  29 Dec 2026 23:00
+    news: 100 കോടി കിട്ടിയിട്ടും 60 കോടി നഷ്ടം; ജന നായകന് ശേഷം തമിഴില്‍ ഈ വര്‍ഷത്തെ വന്‍ പരാജയമായി ഓ.എം
+    news: കരിയർ ബെസ്റ്റ് പ്രകടനവുമായി മമിത; എഴുത്തിൽ രാക്ഷസനെന്ന് വീണ്ടും തെളിയിച്ച് രാം കുമാർ: ഇരണ്ടു വാനം റിവ്യൂ
+- अटल पेंशन योजना  [500+ searches]  29 Dec 2026 22:40
+    news: असंगठित क्षेत्र के श्रमिकों के लिए पेंशन योजना, 60 साल के बाद हर महीने मिलेंगे 3 हजार रुपये, जानिए पात्रता,...
+    news: अटल पेंशन योजना: क्या आपके बैंक खाते में भी हर महीने आ सकते हैं 5000 रुपये? यहां जानें इसका जवाब
+- patanjali share price  [500+ searches]  29 Dec 2026 22:40
+    news: Patanjali Foods shares tank 20% after nearly 3 crore shares worth Rs 780 crore change hands. Buy this dip?
+    news: Patanjali Foods Limited falls to ₹294.60 after buyback pause
+- spirit movie prabhas sandeep vanga  [200+ searches]  29 Dec 2026 22:40
+    news: Sandeep Reddy Vanga And Prabhas To Spend New Year's Day On Spirit Set As Team Begins Mussoorie Schedule: Repor
+    news: Prabhas and Sandeep Reddy Vanga's Spirit pre-teaser clears CBFC with UA 13+ certificate, gets...
+- രാഹുല് ഗാന്ധി  [1000+ searches]  29 Dec 2026 22:30
+    news: 'മോദിയുടെ രഹസ്യ കൂടിക്കാഴ്ച, എഡിറ്റർമാർക്ക് നിർദേശം'; അവകാശവാദം ആവർത്തിച്ച് രാഹുൽ | അമേരിക്കൻ സന്ദർശനത്തിനിടെ 
+    news: മോദിയുടെ യുഎസ് സന്ദർശനത്തിലെ ‘രഹസ്യ കൂടിക്കാഴ്ച’ ആരോപണം: തെളിവ് ഹാജരാക്കാൻ രാഹുൽ ഗാന്ധിയെ വെല്ലുവിളിച്ച് ഗൗരവ്
+- വി ഡി സതീശന്  [2000+ searches]  29 Dec 2026 22:30
+    news: ‘അജിത് കുമാറിൽ ഡീൽ രുചിക്കുന്നു’; സതീശനെ ഉത്തരകേരളം കൈവിടുന്നോ? രണ്ട് പോസ്റ്റുകളിലുണ്ട് ലീഗ് നിലപാട്! അവസരം മു
+    news: 'വര്‍ഗീയതയോട് മൗനം പാലിക്കുമ്പോള്‍ ചോദ്യങ്ങള്‍ ഉയരും'; ലീഗിനെതിരെ വിമര്‍ശനവുമായി നൂര്‍ബീന റഷീദ്
 
 ### X (Twitter) India - top now, and staying power over the last 24 hourly lists
-Right now: #HisenseIndia | #MahaVishalRallyBijnor | #HBDVishvasSarang | #CMVijayInNellai | #CleanSport | 46% OFF | No Cost EMI | Bandhan Bank | पत्नी हसीन | Year-End Sale | MV Ocean Freedom | संजय सिंह | Steve Smith | Hobart Hurricanes | अश्विनी वैष्णव
+Right now: #Cupid | #जौनपुर_कथा | विक्रम साराभाई | #मेरे_राम_मेरे_कृष्ण | #GladiatorsTrailer | #धनंजय_सिंह | महान वैज्ञानिक | Nathan Smith | महिमा तिवारी | श्री गणेश | भारतीय अंतरिक्ष कार्यक्रम | गणपति बप्पा | Pavan Kapoor | अरिजीत सिंह | Perth Scorchers
 Strongest over the day (hours in the list):
-- Bangladesh  [25 h]
-- Cuba  [23 h]
-- Trump  [23 h]
-- Havana  [22 h]
-- बिरसा मुंडा  [21 h]
-- Venezuela  [21 h]
-- शेख हसीना  [13 h]
-- भारतीय राष्ट्रीय कांग्रेस  [13 h]
-- Pranav  [13 h]
-- #CongressFoundationDay  [10 h]
-- David Bedingham  [17 h]
-- Petrapole  [11 h]
-- Taiwan  [22 h]
-- श्री हनुमान  [10 h]  <-- niche
-- #IranduVaanam  [9 h]
-- The US  [20 h]
-- रमेश मीणा  [17 h]
-- #GodMorningTuesday  [7 h]
-- रतन टाटा  [11 h]
-- Tom Blundell  [11 h]  <-- niche
-- Kana Shindo  [14 h]
-- Adivasi  [8 h]
-- Cristiano Ronaldo  [9 h]
-- #bawankulelandscam  [6 h]
-- #RatanTata  [7 h]
-- अरुण जेटली  [8 h]
-- कुशाभाऊ ठाकरे  [9 h]
-- Steve Smith  [11 h]
-- भीमा नायक  [7 h]
-- Vanvasi  [9 h]
+- #HappyBirthdayTaehyung  [18 h]
+- JASPER FLAREY AVENGERS  [21 h]
+- TGT-PGT  [17 h]
+- #Spirit  [12 h]
+- मनोज तिवारी  [19 h]
+- श्री गणेश  [10 h]  <-- niche
+- गणपति बप्पा  [10 h]
+- श्री अखिलेश जैन  [15 h]
+- विक्रम साराभाई  [9 h]
+- #आयुष्मान_योजना  [8 h]
+- महान वैज्ञानिक  [9 h]
+- BORN TO BE ICONIC YUNG DSA  [11 h]
+- Cuba  [8 h]
+- Uttarakhand OpinionPoll  [11 h]
+- QAZI X HIFSA FOREVER  [12 h]
+- भारतीय अंतरिक्ष कार्यक्रम  [8 h]
+- Draymond  [9 h]
+- taetae  [11 h]
+- #RahulSeVipakshPareshan  [7 h]
+- #TaehyungBornToVLoved  [7 h]
+- Kim Taehyung  [13 h]
+- Everton  [9 h]
+- #KAAKA  [6 h]
+- Best Telugu  [11 h]
+- Adani  [12 h]
+- #GodMorningWednesday  [6 h]
+- HAPPY BIRTHDAY MY LOVE  [8 h]
+- Bangladesh  [7 h]
+- UDITI VLOG ERA BEGINS  [9 h]
+- अंतरिक्ष अनुसंधान  [7 h]
 
 ### On-niche right now (check each before using)
-- श्री हनुमान
-- Tom Blundell
+- श्री गणेश
