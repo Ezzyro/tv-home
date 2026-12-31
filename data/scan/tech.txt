@@ -1,103 +1,104 @@
 ### Hacker News front page (points · comments · age)
- 1633 pts  823 c  18h  Unauthorized exfiltration from a testing environment
-      https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/  https://news.ycombinator.com/item?id=51104011
- 1038 pts  425 c  12h  A 26-year-old glibc bug that gives you root without a password
-      https://wakefield.co/research/glibc-local-privilege-escalation  https://news.ycombinator.com/item?id=51109070
-  676 pts  289 c  15h  Europe's Electricity, Live
-      https://380kv.eu/  https://news.ycombinator.com/item?id=51106419
-  511 pts  358 c  11h  Ask HN: Best short but information dense books?
-        https://news.ycombinator.com/item?id=51109767
-  507 pts  132 c  16h  Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s
-      https://github.com/simeronAI/marlin  https://news.ycombinator.com/item?id=51105330
-  496 pts  347 c  10h  Why is everyone making the same game?
-      https://hkattelu.com/blog/why-is-everyone-making-the-same-game/  https://news.ycombinator.com/item?id=51110905
-  282 pts   34 c  15h  Japan engineer behind QR code drew inspiration from Go board games with father
-      https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c  https://news.ycombinator.com/item?id=51106581
-  263 pts   33 c  15h  Small, quirky, needy: building language models from scratch [video]
-      https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch  https://news.ycombinator.com/item?id=51106023
-  246 pts  106 c   3h  Claude Opus 5.6 silently sabotaged project over its own ethical judgments
-      https://twitter.com/GeorgeLubaretsi/status/2138044288638337072  https://news.ycombinator.com/item?id=51114459
-  245 pts   24 c   8h  Happy 17th Birthday to Krebsonsecurity.com
-      https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/  https://news.ycombinator.com/item?id=51111927
-  233 pts  133 c  16h  The next wave of software innovation will come from removing layers
-      https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers  https://news.ycombinator.com/item?id=51105149
-  224 pts   37 c  12h  ConfusedTCP: Linux remote kernel memory corruption on default configuration
-      https://www.openwall.com/lists/oss-security/2026/12/29/9  https://news.ycombinator.com/item?id=51109304
-  198 pts  100 c  13h  We have forgotten that privacy is a means, not a goal [video]
-      https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal  https://news.ycombinator.com/item?id=51108394
-  181 pts  194 c   7h  ChatGPT is not your friend
-      http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html  https://news.ycombinator.com/item?id=51112813
-  172 pts   62 c  13h  Troomi: “Military-grade security” for kids, zero-grade security in practice
-      https://pentester.ca/blog/troomi  https://news.ycombinator.com/item?id=51108351
-  157 pts   77 c  17h  Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM
-      https://john-leitch.github.io/win31.html  https://news.ycombinator.com/item?id=51104864
-  153 pts   74 c  10h  String operations are evil
-      https://boppreh.com/strings  https://news.ycombinator.com/item?id=51110347
-  134 pts   24 c  28h  A £6 radar motion sensor that detects people through a closed door
-      https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/  https://news.ycombinator.com/item?id=51098506
-  121 pts   23 c   4h  France's National Assembly website defaced
-      https://www.assemblee-nationale.fr/  https://news.ycombinator.com/item?id=51114179
-  114 pts   49 c  27h  Show HN: Melbourne in 3D, with its real trams, trains and buses moving live
-      https://melb.now/  https://news.ycombinator.com/item?id=51099219
+ 1123 pts  758 c   3d  Ask HN: Is requiring Full Disk Access for a coding test normal now?
+        https://news.ycombinator.com/item?id=51090202
+ 1094 pts  496 c  15h  Ladybird is now available for Windows
+      https://ladybird.org/posts/windows-alpha/  https://news.ycombinator.com/item?id=51120999
+  955 pts  200 c  15h  How LLMs work, an intuitive and visual guide
+      https://www.jonathanlhuang.com/llms/  https://news.ycombinator.com/item?id=51120884
+  527 pts  330 c   9h  Cryptographic Algorithm Transitions
+      https://csrc.nist.gov/projects/crypto-transitions  https://news.ycombinator.com/item?id=51125724
+  518 pts  155 c  15h  Shrooms.md – recreational drugs for your agent
+      https://github.com/xraymemory/shrooms.md  https://news.ycombinator.com/item?id=51120843
+  465 pts  118 c   7h  Anthropic replaced the spyware Umber Finch with another: Glistening Summit
+      https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/  https://news.ycombinator.com/item?id=51127182
+  402 pts  236 c  14h  Down the USB-C rabbit hole
+      https://chuck.is/usb-c/  https://news.ycombinator.com/item?id=51121362
+  390 pts  153 c  12h  RSS is the modern web at a more sensible pace
+      https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html  https://news.ycombinator.com/item?id=51123718
+  342 pts  169 c  15h  Vegetables are now half as nutritious than 60 years ago?
+      https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html  https://news.ycombinator.com/item?id=51120890
+  324 pts  267 c  14h  IBM ends U.S. visa sponsorship for most positions in its consulting division
+      https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline  https://news.ycombinator.com/item?id=51121758
+  241 pts   35 c   3h  Request Your Claude Data
+      https://declauding.org/  https://news.ycombinator.com/item?id=51128612
+  201 pts   70 c  10h  USG Follow-Up Joint Statement on Post Quantum Cryptography
+      https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/  https://news.ycombinator.com/item?id=51125217
+  186 pts   62 c   4d  ARMing Java: digging into an obscure hardware JVM
+      https://fractalfir.github.io/generated_html/jazelle.html  https://news.ycombinator.com/item?id=51076195
+  182 pts  122 c   3d  A rare portrait of the newsroom on the night the Titanic sank
+      https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html  https://news.ycombinator.com/item?id=51077779
+  164 pts   86 c  12h  Terminal Graphics Kit
+      https://www.tgk.dev/  https://news.ycombinator.com/item?id=51123381
+  163 pts   49 c   7h  Computer, Please
+      https://computerplease.dev/  https://news.ycombinator.com/item?id=51127216
+  159 pts   46 c  10h  BBB(3, 3) > 10 ↑↑↑ 3
+      https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html  https://news.ycombinator.com/item?id=51125212
+  140 pts   53 c  22h  Why I love Julia
+      https://blog.ofdisorder.de/blogs/006.html  https://news.ycombinator.com/item?id=51116563
+  119 pts   58 c   4h  We live in a poorly written sci-fi movie
+      https://galshaya.com/sci-fi  https://news.ycombinator.com/item?id=51128534
+  117 pts   90 c  17h  Debunking the cats vs. snakes response time myth
+      https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/  https://news.ycombinator.com/item?id=51119282
 
 ### News feeds (newest first)
-  1h  [Gadgets360 (India)] Google Might Soon Let Users Chat With Gemini AI Chatbot Without Internet Connectivity
-      https://www.gadgets360.com/ai/news/google-gemini-ai-offline-chat-feature-launch-soon-development-report-12529468
-  1h  [Gadgets360 (India)] Apple Said to Be Testing New iPhone Home Screen Editing Tools; 10 Unreleased Features Surface
-      https://www.gadgets360.com/mobiles/news/ios-27-code-10-unreleased-iphone-home-screen-features-new-editing-tools-leak-12529279
-  1h  [Inc42 (India)] Can Battery Smart’s ₹1,650 Cr IPO Clear The Path To Profits?
-      https://inc42.com/buzz/can-battery-smarts-%e2%82%b91650-cr-ipo-clear-the-path-to-profits/
-  2h  [Gadgets360 (India)] Google Confirms Cyber Intrusion Involving Gemini 4 Hydrogen, Gemini 4 Carbon AI Models
-      https://www.gadgets360.com/ai/news/google-gemini-cyberattack-exposes-code-from-gemini-4-hydrogen-carbon-models-12529060
-  2h  [Gadgets360 (India)] Sony's Updated PlayStation Privacy Policy Allows Use of Gamers' Personal Data for AI Development
-      https://www.gadgets360.com/ai/news/sony-playstation-account-privacy-updated-user-data-ai-training-not-optional-12529050
-  2h  [Inc42 (India)] India’s Defence AI And The Missing Link
-      https://inc42.com/features/indias-defence-ai-and-the-missing-link/
-  3h  [NASA] APOD: 2026 December 30 – Geminids Above the Road to a New Year
-      https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/
-  3h  [NASA] Counting Down to 2027: Two
-      https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/
-  3h  [Inc42 (India)] Nexus Venture-Backed MoveInSync Files IPO Papers, Eyes ₹320 Cr Fresh Issue
-      https://inc42.com/buzz/nexus-venture-backed-moveinsync-files-ipo-papers-eyes-%e2%82%b9320-cr-fresh-issue/
-  4h  [Gadgets360 (India)] iPhone 20 Pro to Get More Vibrant, Colour-Accurate Display With Samsung's M17 OLED Technology: Report
-      https://www.gadgets360.com/mobiles/news/iphone-20-pro-vibrant-colour-accurate-display-samsung-m17-oled-technology-report-12528768
-  4h  [Gadgets360 (India)] Oppo Reno 17c Price in India, Specifications Tipped Ahead of January 7 Launch
-      https://www.gadgets360.com/mobiles/news/oppo-reno-17c-price-in-india-specifications-leak-january-7-launch-12528684
-  4h  [Phys.org] Astronomers just doubled the number of known transiting exocomet systems
-      https://phys.org/news/2026-12-astronomers-transiting-exocomet.html
-  5h  [Inc42 (India)] End Of The Road For Minus Zero, FarEye Files DRHP & More
-      https://inc42.com/buzz/end-of-the-road-for-minus-zero-fareye-files-drhp-more/
-  6h  [Phys.org] How white dwarf magnetism could power alien habitability
-      https://phys.org/news/2026-12-white-dwarf-magnetism-power-alien.html
-  8h  [TechCrunch] Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture
-      https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/
-  8h  [Phys.org] New AI method turns rock scans into 3D models with less manual work
-      https://phys.org/news/2026-12-ai-method-scans-3d-manual.html
-  8h  [The Verge] Trump’s strikes on Cuba put key energy shipping routes at risk
-      https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs
-  8h  [TechCrunch] We dug, we pestered, we published: our favorite scoops of 2026
-      https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/
-  9h  [ScienceDaily] The zombie fungus that inspired “The Last of Us” has a disturbing new secret
-      https://www.sciencedaily.com/releases/2026/12/261229020627.htm
-  9h  [ScienceDaily Tech] The “impossible” LED breakthrough that could change everything
-      https://www.sciencedaily.com/releases/2026/12/261222034215.htm
-  9h  [The Verge] Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work
-      https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording
- 10h  [Phys.org] Climate warming reshapes soil organic carbon composition, global study finds
-      https://phys.org/news/2026-12-climate-reshapes-soil-carbon-composition.html
- 11h  [NASA] NASA Awards Program Analysis, Support Services Contract
-      https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/
- 11h  [Ars Technica] Politics overrules personal experience: partisanship and antidepressants
-      https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/
- 12h  [TechCrunch] XPeng CEO says humanoid robots could become more profitable than its cars
-      https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/
- 12h  [Space.com] On this day in space! Dec. 29, 1777: Captain James Cook observes an annular solar eclipse while searching for the Northwest Passage
-      https://www.space.com/space-exploration/on-this-day-in-space-december-29-2026
- 12h  [Phys.org] Why E.T. might use galactic stellar beacons to attract attention
-      https://phys.org/news/2026-12-galactic-stellar-beacons-attention.html
- 12h  [TechCrunch] SpaceX made Future Ventures’ investors a lot of money. Now they want more.
-      https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/
- 13h  [Phys.org] Historic breakthrough: 40 years ago, telescopes in Sweden and the US proved that Earth's tectonic plates are moving
-      https://phys.org/news/2026-12-historic-breakthrough-years-telescopes-sweden.html
- 14h  [Inc42 (India)] How Newtral Is Using AI To End Manufacturers’ Compliance Woes
-      https://inc42.com/startups/how-newtral-is-using-ai-to-end-manufacturers-compliance-woes/
+  1h  [Gadgets360 (India)] Smartphone Prices in India Double in Five Years, Average Selling Price Hits Rs. 34,500: Union Minister Jitin Prasada
+      https://www.gadgets360.com/mobiles/news/average-smartphone-selling-price-parliament-jitin-prasada-12533778
+  1h  [Gadgets360 (India)] Oppo A7c With 7,000mAh Battery, 120Hz Display Launched: Price, Specifications
+      https://www.gadgets360.com/mobiles/news/oppo-a7c-price-launch-availability-specifications-features-12533779
+  1h  [Inc42 (India)] [Update] CoinSwitch Seeks FEMA Clarity Amid ED Probe Into ₹47,000 Cr Transactions
+      https://inc42.com/buzz/coinswitchs-%e2%82%b947000-cr-cross-border-crypto-transactions-under-ed-radar/
+  1h  [Gadgets360 (India)] Apple Introduces Age Verification for App Store Users in California Ahead of New Age Assurance Law
+      https://www.gadgets360.com/mobiles/news/apple-age-verification-rules-accounts-california-support-requirements-12533412
+  1h  [Gadgets360 (India)] Microsoft AI Chief Mustafa Suleyman Shares 2027 AI Predictions; Foresees AI Outperforming Top Doctors, Surge in Cyberattacks
+      https://www.gadgets360.com/ai/news/microsoft-ai-ceo-mustafa-suleyman-15-predictions-for-2027-medical-diagnosis-rise-in-cyberattacks-and-more-12533636
+  2h  [Gadgets360 (India)] Meta AI Chief Alexandr Wang Apologises for Calling Humans ‘Stupid’, Using Slur in Leaked Audio
+      https://www.gadgets360.com/ai/news/meta-ai-chief-alexandr-wang-apologises-for-calling-humans-stupid-report-12533617
+  2h  [Inc42 (India)] Fintech Funding Stays Flat At $2.2 Bn As Deal Count Tanks
+      https://inc42.com/buzz/fintech-funding-stays-flat-at-2-2-bn-as-deal-count-tanks/
+  2h  [Inc42 (India)] Zoho Customer Records Copied After Hackers Breach Employee Accounts
+      https://inc42.com/buzz/zoho-customer-records-copied-after-hackers-breach-employee-accounts/
+  3h  [Gadgets360 (India)] Snapchat Announces 90-Minute Daily Usage Limit, Stricter Age Verification and New Parental Controls for Teens
+      https://www.gadgets360.com/apps/news/snapchat-agrees-to-350-million-usd-settlement-new-teen-safety-measures-introduced-12533415
+  3h  [Gadgets360 (India)] Samsung Galaxy S27 Tipped to Retrieve Information From Samsung Email to Display in Now Brief and Now Nudge
+      https://www.gadgets360.com/mobiles/news/samsung-galaxy-s27-new-software-feature-now-brief-now-nudge-specifications-12533376
+  3h  [NASA] APOD: 2026 December 31 – A Year of Launches
+      https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/
+  3h  [NASA] Counting Down to 2027: One
+      https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/
+  4h  [Gadgets360 (India)] Xiaomi 18 Pro Could Be First Non-Pixel Smartphone to Get Google's AI-Powered Notification Summaries
+      https://www.gadgets360.com/mobiles/news/xiaomi-18-pro-hyperos-4-build-google-ai-notification-summaries-apk-teardown-report-12533173
+  4h  [Gadgets360 (India)] Motorola Razr 27 Design, Colour Options Leaked Ahead of Expected CES 2027 Launch
+      https://www.gadgets360.com/mobiles/news/motorola-razr-27-design-renders-colourways-report-12533132
+  4h  [Gadgets360 (India)] Apple's 20th Anniversary iPhone Could Be Smaller Than iPhone 18 Pro, Tipster Claims
+      https://www.gadgets360.com/mobiles/news/apple-20th-anniversary-iphone-20-pro-smaller-than-iphone-18-pro-weibo-tipster-12533150
+  5h  [Gadgets360 (India)] Samsung Galaxy Unpacked 2027 Date Leaked; Four Galaxy S27 Models Expected
+      https://www.gadgets360.com/mobiles/news/samsung-galaxy-unpacked-2027-date-leak-galaxy-s27-plus-pro-ultra-models-expected-12533035
+  5h  [Inc42 (India)] Bengaluru Retains Startup Funding Crown In 2026, Mumbai Leads IPOs
+      https://inc42.com/buzz/bengaluru-retains-startup-funding-crown-in-2026-mumbai-leads-ipos/
+  5h  [Gadgets360 (India)] Alias Rukmini OTT Release: When and Where to Watch the Romcom Online
+      https://www.gadgets360.com/entertainment/news/alias-rukmini-ott-release-date-when-and-where-to-watch-online-netflix-12521318
+  7h  [Phys.org] Study identifies invasive plants that can intensify wildfires in Chile
+      https://phys.org/news/2026-12-invasive-wildfires-chile.html
+  8h  [Inc42 (India)] Beyond The Big Three: Hyderabad Bucks Startup Funding Slowdown In 2026
+      https://inc42.com/buzz/beyond-the-big-three-hyderabad-bucks-startup-funding-slowdown-in-2026/
+  9h  [The Verge] The EPA won’t pull the plug on its online archive just yet
+      https://www.theverge.com/policy/1063798/epa-web-archive-delay
+ 11h  [Ars Technica] Do drummers face higher death risk? An analysis of the Spinal Tap curse
+      https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/
+ 12h  [NASA] 2026 NASA Engineering & Safety Center Honor Awards
+      https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/
+ 12h  [Ars Technica] The Trump Administration doesn't have a science policy; it has four
+      https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/
+ 12h  [Phys.org] Microscopic tooth marks reveal mixed diet of mysterious extinct South African caprin
+      https://phys.org/news/2026-12-microscopic-tooth-reveal-diet-mysterious.html
+ 12h  [NASA] NASA’s Artemis III Short Stack Tanking Test Countdown Explained
+      https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/
+ 13h  [NASA] TB 26-11: Woven Fabric for Use in a High Oxygen Environment
+      https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/
+ 13h  [TechCrunch] Is Kalshi stacked against the little guy?
+      https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/
+ 13h  [The Verge] Trump signs ban on prediction market gambling involving war and death
+      https://www.theverge.com/news/1063637/death-bets-prediction-market-law
+ 14h  [Phys.org] A simple model could explain why some plant roots grow in waves
+      https://phys.org/news/2026-12-simple-roots.html
+(feeds that failed: PIB Science (India))
