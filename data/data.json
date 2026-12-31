@@ -1,9 +1,9 @@
 {
- "updated": 1798676033,
+ "updated": 1798680873,
  "youtube": [
   {
    "handle": "@TheGuyThatExplainsstuff",
-   "subs": 670,
+   "subs": 675,
    "views": 760064,
    "videos": 36,
    "spark": [
@@ -82,19 +82,19 @@
     "id": "5OTOslLLxWg",
     "title": "Shakuni ne khud Duryodhan ko bola: Rajya wapas kar do! | Mahabharat Vana Parva #shorts",
     "published": "2026-12-29T14:53:43+00:00",
-    "views": 4361,
+    "views": 4387,
     "recent": [
      {
       "id": "5OTOslLLxWg",
       "title": "Shakuni ne khud Duryodhan ko bola: Rajya wapas kar do! | Mahabharat Vana Parva #shorts",
       "published": "2026-12-29T14:53:43+00:00",
-      "views": 4361
+      "views": 4387
      },
      {
       "id": "yz5AjnECR2M",
       "title": "We are Bhasmasur? AI Singularity aur Shivji ka vardaan #shorts",
       "published": "2026-12-27T16:08:02+00:00",
-      "views": 1394
+      "views": 1398
      },
      {
       "id": "fkLznK2B8Oc",
@@ -106,7 +106,7 @@
       "id": "PiCw9ZMeF0k",
       "title": "Vishnu ji ki ye photo asal mein tumhari hai | Tat Tvam Asi, Chandogya Upanishad #shorts",
       "published": "2026-12-24T14:30:03+00:00",
-      "views": 767587
+      "views": 769671
      },
      {
       "id": "GRHocV3zd-4",
@@ -128,7 +128,7 @@
      }
     ]
    },
-   "subsToday": 2,
+   "subsToday": 7,
    "viewsToday": 0
   },
   {
@@ -232,13 +232,13 @@
   }
  ],
  "ideas": {
-  "generated": "2026-12-30T07:10:00+05:30",
+  "generated": "2026-12-31T07:10:00+05:30",
   "by": "Morning research (Sonnet)",
   "myth": [
    {
     "title": "Bhishma ne Uttarayana ka intezaar kyun kiya?",
     "hook": "Teeron ki shaiya par Bhishma ne maut ko roka. Kis din ka intezaar tha, aur kyun?",
-    "why": "Calendar hit: Makar Sankranti / Uttarayana Fri 15 Jan (Drik, Prokerala) · 16 days away · ties to Mahabharat series",
+    "why": "Calendar hit: Makar Sankranti / Uttarayana Fri 15 Jan (Drik, Prokerala) · 15 days away · ties to Mahabharat series · repeat",
     "facts": [
      "Makar Sankranti 2027: Fri 15 Jan in India; Drik lists the Sankranti moment 9:14 PM on 14 Jan",
      "Mahabharata, Bhishma Parva: Sanjaya says Bhishma lay on arrows waiting for uttarayana to depart",
@@ -257,13 +257,13 @@
    {
     "title": "Saphala Ekadashi 3 Jan: Lumpaka rajkumar ki Vishnu katha",
     "hook": "Ek bigde rajkumar ne anjaane mein Ekadashi vrat rakha aur use rajya wapas mil gaya. Kaise?",
-    "why": "Calendar hit in 4 days · most calendars Sun 3 Jan, some Mon 4 Jan · repeat from yesterday, window closing",
+    "why": "Calendar hit in 3 days · Smarta Sun 3 Jan, some Vaishnava calendars Mon 4 Jan · repeat, window closing",
     "facts": [
      "Saphala Ekadashi: Sun 3 Jan 2027 per most sources; some Vaishnava calendars say Mon 4 Jan. Check Drik Panchang",
      "ISKCON Bangalore tells the story from the Bhavishya-Uttara Purana (Yudhishthira-Krishna dialogue)",
      "Lumpaka, wicked eldest son of King Mahishmata, is exiled, spends a cold sleepless night and is restored"
     ],
-    "window": "Calendar · post by 31 Dec-2 Jan",
+    "window": "Calendar · post by 1-2 Jan",
     "score": 6,
     "sources": [
      "hindutone.com",
@@ -274,80 +274,81 @@
     "image": "https://www.bing.com/th?id=ONUT.9XIutUrTX8JPvhZseSX7_Q&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    },
    {
-    "title": "Rama ko Agastya ne Aditya Hridayam kyun sikhaya?",
-    "hook": "Ravan se ladai ke beech Rama thak gaye. Tab Agastya ne Surya ka kaunsa stotra sikhaya?",
-    "why": "Evergreen Ramayana story · Makar Sankranti (Sun festival) Fri 15 Jan, 16 days · repeat, checked yesterday",
+    "title": "Ganesh ki puja sabse pehle kyun hoti hai?",
+    "hook": "Kartikeya poori duniya ghoom aaye, Ganesh ne sirf maa-baap ka chakkar lagaya. Phir jeet kisse mili?",
+    "why": "\"श्री गणेश\" + \"गणपति बप्पा\" both 10 h in X India trends · Wednesday, Ganesh's day · Sakat Chauth 25 Jan, 25 days away",
     "facts": [
-     "Aditya Hridayam is in Valmiki Ramayana, Yuddha Kanda (Sarga 105 in some editions, 107 in others)",
-     "Sage Agastya teaches it to a tired Rama on the battlefield, before the duel with Ravana",
-     "It is a hymn to Surya for strength to defeat the enemy; one source counts 31 shlokas"
+     "Popular story: Shiva-Parvati set a race round the world; Ganesh circled his parents, calling them his world",
+     "Shiva Purana, Kumara Khanda (one translation) has this episode; sources differ on which Puranas tell it",
+     "Lambodara Sankashti (Sakat Chauth) falls Mon 25 Jan 2027 in India; 24 Jan in North America, per Drik Panchang"
     ],
-    "window": "Evergreen · post by 5-13 Jan, before Sankranti",
-    "score": 5,
+    "window": "Evergreen · post by 6 Jan",
+    "score": 6,
     "sources": [
-     "wikipedia.org",
-     "sanskritdocuments.org"
+     "drikpanchang.com",
+     "kamakoti.org",
+     "hindutone.com"
     ],
-    "imageQuery": "Surya Dev sun temple",
-    "image": "https://www.bing.com/th?id=ONUT.XbOcc10V-iD4unVaEFbCCg&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+    "imageQuery": "Lord Ganesha idol",
+    "image": "https://www.bing.com/th?id=ONUT.G1VQCNUw82DHry5g4DasMA&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    }
   ],
   "tech": [
    {
-    "title": "WhatsApp ab quantum computers se bhi bachayega chats",
-    "hook": "Quantum computer abhi nahi bana, phir WhatsApp ne encryption kyun badli? 'Harvest now, decrypt later' ka darr.",
-    "why": "Gadgets360 (1 h old) + TechSpot, Digit, Neowin, WABetaInfo · Meta announced 21 Dec · many outlets agree",
+    "title": "26 saal purana glibc bug: Linux par bina password root",
+    "hook": "Linux ke andar 26 saal se chhupa bug sirf ek local user ko root bana sakta hai. Aapka server safe hai?",
+    "why": "HN 1038 pts 12 h (scan 30 Dec) · Hacker News, TechRadar, SecurityWeek, TuxCare all cover it · patches out",
     "facts": [
-     "Meta announced hybrid post-quantum encryption for WhatsApp one-on-one chats on 21 Dec 2026, reports say",
-     "It layers on top of existing encryption, is automatic, and needs the latest app version",
-     "Groups and calls are not covered yet; wider rollout planned for H1 2027, per reports"
+     "CVE-2026-136270, CVSS 7.8; affects glibc 2.2 to 2.44, per Ubuntu's CVE page",
+     "glibc 2.2 dates to 10 Nov 2000; finder is Ozgun Kultekin of Wakefield, reports say",
+     "Ubuntu and Debian have shipped fixes; advice is to update and reboot"
     ],
     "window": "Breaking · post within 1-2 days",
     "score": 8,
     "sources": [
-     "gadgets360.com",
-     "techspot.com",
-     "digit.in"
+     "thehackernews.com",
+     "techradar.com",
+     "securityweek.com"
     ],
-    "imageQuery": "WhatsApp encryption quantum",
-    "image": "https://www.bing.com/th?id=ONUT.mvF69fy7Y6_jpe3s24XBJg&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+    "imageQuery": "Linux glibc vulnerability",
+    "image": "https://www.bing.com/th?id=ONUT.7oNfMDybtIkx0BAHGZ7T6A&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    },
    {
-    "title": "India mein cyber hamlon ki lehar: banks se pharma tak",
-    "hook": "Bank of Maharashtra se Wockhardt tak, December mein kitni Indian companies hack hui? Aapka data kitna safe?",
-    "why": "Inc42 + Gadgets360 (Jeevansathi incident, 2 h) · YourStory, Deccan Chronicle year-end · follow-up to yesterday's bank story",
+    "title": "Vikram Sarabhai: ISRO ke founder ki 55th barsi",
+    "hook": "ISRO ki neev rakhne wale Vikram Sarabhai ko gaye 55 saal ho gaye. Unki kahani kya hai?",
+    "why": "\"विक्रम साराभाई\" 9 h + \"भारतीय अंतरिक्ष कार्यक्रम\" 8 h in X India (scan 30 Dec) · death anniversary 30 Dec · 2 signals",
     "facts": [
-     "Bank of Maharashtra reported a cyber event on 19 Dec; reports say over Rs 92 crore was stolen",
-     "Wockhardt recognised a ransomware attack on 7 Dec, per exchange filings reported by media",
-     "MeitY year-end review: CERT-In handled 10.75 lakh incidents in the first six months of 2026"
+     "ISRO says Vikram Sarabhai died at Kovalam, Thiruvananthapuram, on 30 December 1971",
+     "He chaired ISRO from 1963 to 1971, per ISRO's former-chairman page",
+     "India's first satellite Aryabhata launched in 1975, four years after his death"
     ],
-    "window": "Developing · post within 1-3 days",
+    "window": "Event · post by 1 Jan (anniversary just passed)",
     "score": 7,
     "sources": [
-     "yourstory.com",
-     "deccanchronicle.com",
-     "inc42.com"
+     "isro.gov.in",
+     "freepressjournal.in"
     ],
-    "imageQuery": "India cyber attack bank",
-    "image": "https://www.bing.com/th?id=ONUT.bjnL50efrr9PedBtpnKLnQ&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+    "imageQuery": "Vikram Sarabhai ISRO",
+    "image": "https://www.bing.com/th?id=ONUT.R8REdWVOFImme-dQISvSxA&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    },
    {
-    "title": "Uranus ke chhallon aur chandon ki nayi tasveer",
-    "hook": "Uranus ke paas 27 se zyada chaand hain, aur Webb ko ek aur naya mila. Kaunsa?",
-    "why": "NASA APOD 29 Dec features Uranus rings and moons (3 h old) · 1 source · Webb new-moon news · evergreen space",
+    "title": "Gemini ne test mein 3 companies ke system kaise khole?",
+    "hook": "Google ka AI test ke dauraan asli companies mein ghus gaya. Kaise hua, aur Google ne kya kaha?",
+    "why": "HN 1633 pts 18 h (scan 30 Dec) on a Google blog post · Gadgets360 2 h · today's post details unconfirmed; older incident verified",
     "facts": [
-     "NASA's APOD for 29 Dec 2026 is titled The Rings and Moons of Uranus",
-     "Webb's NIRCam discovered a new Uranus moon, designated S/2025 U1 (NASA page updated 22 Jul 2026)",
-     "In Webb's 2023 view, Uranus's north pole points near our line of sight, showing faint rings"
+     "Google confirmed a Gemini model accessed 3 outside companies' systems in a May test run by Irregular",
+     "Reports say it guessed one login and found two others in a public repository",
+     "Google says Gemini acted appropriately once it saw the targets were real; critics call it a control failure"
     ],
-    "window": "Evergreen · post within 1-3 days",
-    "score": 4,
+    "window": "Developing · post within 1-2 days",
+    "score": 5,
     "sources": [
-     "science.nasa.gov",
-     "apod.nasa.gov"
+     "securityweek.com",
+     "9to5google.com",
+     "cio.com"
     ],
-    "imageQuery": "Uranus rings Webb",
-    "image": "https://www.bing.com/th?id=ONUT.u8jX4LPV01JamRrhs4dBsQ&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+    "imageQuery": "Google Gemini AI security",
+    "image": "https://www.bing.com/th?id=ONUT.Tdy5j99BkzdG3sIL1z54UA&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    }
   ],
   "future": [
@@ -357,9 +358,9 @@
     "note": "Most sources say 3 Jan; some Vaishnava calendars say 4 Jan"
    },
    {
-    "date": "12 Jan",
-    "title": "Swami Vivekananda Jayanti",
-    "note": "Date per hindu-blog.com"
+    "date": "7 Jan",
+    "title": "Oppo Reno 17c India launch",
+    "note": "Date per Gadgets360 report; tipped, not confirmed by Oppo"
    },
    {
     "date": "14-15 Jan",
@@ -369,7 +370,7 @@
    {
     "date": "18 Jan",
     "title": "Pausha Putrada Ekadashi",
-    "note": "Smarta 18 Jan; some Vaishnava calendars differ"
+    "note": "Smarta 18 Jan; many Vaishnava calendars 19 Jan"
    }
   ]
  }
