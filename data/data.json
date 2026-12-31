@@ -1,17 +1,12 @@
 {
- "updated": 1798729508,
+ "updated": 1798752486,
  "youtube": [
   {
    "handle": "@TheGuyThatExplainsstuff",
-   "subs": 757,
+   "subs": 778,
    "views": 938511,
    "videos": 37,
    "spark": [
-    {
-     "d": "2026-12-18",
-     "subs": 112,
-     "views": 53996
-    },
     {
      "d": "2026-12-19",
      "subs": 112,
@@ -76,65 +71,70 @@
      "d": "2026-12-31",
      "subs": 668,
      "views": 760064
+    },
+    {
+     "d": "2027-01-01",
+     "subs": 778,
+     "views": 938511
     }
    ],
    "latest": {
-    "id": "G77WjhEXL6M",
-    "title": "Main bhagwan hoon toh meri murti kyun nahi banti? | Namak aur paani, Chandogya Upanishad #shorts",
-    "published": "2026-12-31T14:30:28+00:00",
-    "views": 335,
+    "id": "aRtBUZsyCkY",
+    "title": "Tum Vishnu ho toh tumhari murti kahan hai? | Namak aur paani, Chandogya Upanishad #shorts",
+    "published": "2026-12-31T19:18:10+00:00",
+    "views": 1718,
     "recent": [
      {
-      "id": "G77WjhEXL6M",
-      "title": "Main bhagwan hoon toh meri murti kyun nahi banti? | Namak aur paani, Chandogya Upanishad #shorts",
-      "published": "2026-12-31T14:30:28+00:00",
-      "views": 335
+      "id": "aRtBUZsyCkY",
+      "title": "Tum Vishnu ho toh tumhari murti kahan hai? | Namak aur paani, Chandogya Upanishad #shorts",
+      "published": "2026-12-31T19:18:10+00:00",
+      "views": 1718
      },
      {
       "id": "5OTOslLLxWg",
       "title": "Shakuni ne khud Duryodhan ko bola: Rajya wapas kar do! | Mahabharat Vana Parva #shorts",
       "published": "2026-12-29T14:53:43+00:00",
-      "views": 4718
+      "views": 4860
      },
      {
       "id": "yz5AjnECR2M",
       "title": "We are Bhasmasur? AI Singularity aur Shivji ka vardaan #shorts",
       "published": "2026-12-27T16:08:02+00:00",
-      "views": 1414
+      "views": 1430
      },
      {
       "id": "fkLznK2B8Oc",
       "title": "Mahadev jaisa pati kyun? | Shiv Parvati ki kahani",
       "published": "2026-12-26T12:40:23+00:00",
-      "views": 4668
+      "views": 4690
      },
      {
       "id": "PiCw9ZMeF0k",
       "title": "Tum Khudh hi ko dhundh rahe ho | Tat Tvam Asi, Chandogya Upanishad #shorts",
       "published": "2026-12-24T14:30:03+00:00",
-      "views": 899208
+      "views": 922205
      },
      {
       "id": "GRHocV3zd-4",
       "title": "Selftalk and Upadrastha. Advice by Krishna",
       "published": "2026-12-23T09:18:56+00:00",
-      "views": 181
+      "views": 192
      },
      {
       "id": "zTDbayBDNoQ",
       "title": "Lakshman Rekha thi hi nahi? Valmiki Ramayan ka sach #shorts",
       "published": "2026-12-22T09:38:22+00:00",
-      "views": 1850
+      "views": 1860
      }
     ]
    },
-   "subsToday": 89,
-   "viewsToday": 178447
+   "subsToday": 0,
+   "viewsToday": 0
   },
   {
    "handle": "@theguythatexplainstech",
    "subs": 5,
-   "views": 3484,
+   "views": 3486,
    "videos": 6,
    "spark": [
     {
@@ -181,19 +181,24 @@
      "d": "2026-12-31",
      "subs": 5,
      "views": 3477
+    },
+    {
+     "d": "2027-01-01",
+     "subs": 5,
+     "views": 3486
     }
    ],
    "latest": {
     "id": "Yt02m4BBKq0",
     "title": "GPT's new persistent mode: how to turn it on | GPT-6.3 Astra",
     "published": "2026-12-27T17:10:00+00:00",
-    "views": 548,
+    "views": 549,
     "recent": [
      {
       "id": "Yt02m4BBKq0",
       "title": "GPT's new persistent mode: how to turn it on | GPT-6.3 Astra",
       "published": "2026-12-27T17:10:00+00:00",
-      "views": 548
+      "views": 549
      },
      {
       "id": "jgBWm88Turs",
@@ -217,7 +222,7 @@
       "id": "DWuXrwXG5lw",
       "title": "Same prompt, 2 AI models: kiski samurai fight better hai? | Claude Opus 5.5 vs Opus 5.6 #shorts",
       "published": "2026-12-23T14:30:11+00:00",
-      "views": 191
+      "views": 196
      },
      {
       "id": "P0w7vnTsRpA",
@@ -228,7 +233,7 @@
     ]
    },
    "subsToday": 0,
-   "viewsToday": 7
+   "viewsToday": 0
   }
  ],
  "ideas": {
