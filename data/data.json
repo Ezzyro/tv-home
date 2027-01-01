@@ -1,11 +1,11 @@
 {
- "updated": 1798795537,
+ "updated": 1798825090,
  "youtube": [
   {
    "handle": "@TheGuyThatExplainsstuff",
-   "subs": 789,
-   "views": 1004108,
-   "videos": 37,
+   "subs": 806,
+   "views": 1020601,
+   "videos": 38,
    "spark": [
     {
      "d": "2026-12-19",
@@ -79,62 +79,62 @@
     }
    ],
    "latest": {
-    "id": "aRtBUZsyCkY",
-    "title": "Tum Vishnu ho toh tumhari murti kahan hai? | Namak aur paani, Chandogya Upanishad #shorts",
-    "published": "2026-12-31T19:18:10+00:00",
-    "views": 2889,
+    "id": "mXqFk-vgQmM",
+    "title": "Kunti ne Karna ko nadi mein kyun chhoda? Kunti ki kahani | Mahabharath Part 5",
+    "published": "2027-01-01T14:51:48+00:00",
+    "views": 3,
     "recent": [
+     {
+      "id": "mXqFk-vgQmM",
+      "title": "Kunti ne Karna ko nadi mein kyun chhoda? Kunti ki kahani | Mahabharath Part 5",
+      "published": "2027-01-01T14:51:48+00:00",
+      "views": 3
+     },
      {
       "id": "aRtBUZsyCkY",
       "title": "Tum Vishnu ho toh tumhari murti kahan hai? | Namak aur paani, Chandogya Upanishad #shorts",
       "published": "2026-12-31T19:18:10+00:00",
-      "views": 2889
+      "views": 3644
      },
      {
       "id": "5OTOslLLxWg",
       "title": "Shakuni ne khud Duryodhan ko bola: Rajya wapas kar do! | Mahabharat Vana Parva #shorts",
       "published": "2026-12-29T14:53:43+00:00",
-      "views": 5243
+      "views": 5593
      },
      {
       "id": "yz5AjnECR2M",
       "title": "We are Bhasmasur? AI Singularity aur Shivji ka vardaan #shorts",
       "published": "2026-12-27T16:08:02+00:00",
-      "views": 1437
+      "views": 1446
      },
      {
       "id": "fkLznK2B8Oc",
       "title": "Mahadev jaisa pati kyun? | Shiv Parvati ki kahani",
       "published": "2026-12-26T12:40:23+00:00",
-      "views": 4698
+      "views": 4703
      },
      {
       "id": "PiCw9ZMeF0k",
       "title": "Tum Khudh hi ko dhundh rahe ho | Tat Tvam Asi, Chandogya Upanishad #shorts",
       "published": "2026-12-24T14:30:03+00:00",
-      "views": 945427
+      "views": 956784
      },
      {
       "id": "GRHocV3zd-4",
       "title": "Selftalk and Upadrastha. Advice by Krishna",
       "published": "2026-12-23T09:18:56+00:00",
-      "views": 197
-     },
-     {
-      "id": "zTDbayBDNoQ",
-      "title": "Lakshman Rekha thi hi nahi? Valmiki Ramayan ka sach #shorts",
-      "published": "2026-12-22T09:38:22+00:00",
-      "views": 1863
+      "views": 199
      }
     ]
    },
-   "subsToday": 11,
-   "viewsToday": 65597
+   "subsToday": 28,
+   "viewsToday": 82090
   },
   {
    "handle": "@theguythatexplainstech",
    "subs": 5,
-   "views": 3493,
+   "views": 3494,
    "videos": 6,
    "spark": [
     {
@@ -192,13 +192,13 @@
     "id": "Yt02m4BBKq0",
     "title": "GPT's new persistent mode: how to turn it on | GPT-6.3 Astra",
     "published": "2026-12-27T17:10:00+00:00",
-    "views": 549,
+    "views": 551,
     "recent": [
      {
       "id": "Yt02m4BBKq0",
       "title": "GPT's new persistent mode: how to turn it on | GPT-6.3 Astra",
       "published": "2026-12-27T17:10:00+00:00",
-      "views": 549
+      "views": 551
      },
      {
       "id": "jgBWm88Turs",
@@ -233,7 +233,7 @@
     ]
    },
    "subsToday": 0,
-   "viewsToday": 7
+   "viewsToday": 8
   }
  ],
  "ideas": {
