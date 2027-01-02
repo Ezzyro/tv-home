@@ -1,5 +1,5 @@
 {
- "updated": 1798853668,
+ "updated": 1798859552,
  "youtube": [
   {
    "handle": "@TheGuyThatExplainsstuff",
@@ -78,56 +78,7 @@
      "views": 1020601
     }
    ],
-   "latest": {
-    "id": "mXqFk-vgQmM",
-    "title": "Kunti ne Karna ko nadi mein kyun chhoda? Kunti ki kahani | Mahabharath Part 5",
-    "published": "2027-01-01T14:51:48+00:00",
-    "views": 6,
-    "recent": [
-     {
-      "id": "mXqFk-vgQmM",
-      "title": "Kunti ne Karna ko nadi mein kyun chhoda? Kunti ki kahani | Mahabharath Part 5",
-      "published": "2027-01-01T14:51:48+00:00",
-      "views": 6
-     },
-     {
-      "id": "aRtBUZsyCkY",
-      "title": "Tum Vishnu ho toh tumhari murti kahan hai? | Namak aur paani, Chandogya Upanishad #shorts",
-      "published": "2026-12-31T19:18:10+00:00",
-      "views": 4306
-     },
-     {
-      "id": "5OTOslLLxWg",
-      "title": "Shakuni ne khud Duryodhan ko bola: Rajya wapas kar do! | Mahabharat Vana Parva #shorts",
-      "published": "2026-12-29T14:53:43+00:00",
-      "views": 5695
-     },
-     {
-      "id": "yz5AjnECR2M",
-      "title": "We are Bhasmasur? AI Singularity aur Shivji ka vardaan #shorts",
-      "published": "2026-12-27T16:08:02+00:00",
-      "views": 1450
-     },
-     {
-      "id": "fkLznK2B8Oc",
-      "title": "Mahadev jaisa pati kyun? | Shiv Parvati ki kahani",
-      "published": "2026-12-26T12:40:23+00:00",
-      "views": 4706
-     },
-     {
-      "id": "PiCw9ZMeF0k",
-      "title": "Tum Khudh hi ko dhundh rahe ho | Tat Tvam Asi, Chandogya Upanishad #shorts",
-      "published": "2026-12-24T14:30:03+00:00",
-      "views": 963933
-     },
-     {
-      "id": "GRHocV3zd-4",
-      "title": "Selftalk and Upadrastha. Advice by Krishna",
-      "published": "2026-12-23T09:18:56+00:00",
-      "views": 201
-     }
-    ]
-   },
+   "latest": null,
    "subsToday": 0,
    "viewsToday": 0
   },
@@ -193,50 +144,7 @@
      "views": 3494
     }
    ],
-   "latest": {
-    "id": "Yt02m4BBKq0",
-    "title": "GPT's new persistent mode: how to turn it on | GPT-6.3 Astra",
-    "published": "2026-12-27T17:10:00+00:00",
-    "views": 551,
-    "recent": [
-     {
-      "id": "Yt02m4BBKq0",
-      "title": "GPT's new persistent mode: how to turn it on | GPT-6.3 Astra",
-      "published": "2026-12-27T17:10:00+00:00",
-      "views": 551
-     },
-     {
-      "id": "jgBWm88Turs",
-      "title": "How to run ChatGPT Skydive free | Step by step Hindi #shorts",
-      "published": "2026-12-25T12:45:36+00:00",
-      "views": 380
-     },
-     {
-      "id": "95WmKy3A2q0",
-      "title": "Same prompt, 2 AI models: kiski anime fight better hai? | GPT 6.3 Astra vs Claude Opus 5.6 #shorts",
-      "published": "2026-12-24T16:30:05+00:00",
-      "views": 981
-     },
-     {
-      "id": "YeuoFGjph3M",
-      "title": "Skydive is free: maine bas bola, computer ne khud kaam kiya | ChatGPT Skydive Hindi #shorts",
-      "published": "2026-12-24T12:51:31+00:00",
-      "views": 346
-     },
-     {
-      "id": "DWuXrwXG5lw",
-      "title": "Same prompt, 2 AI models: kiski samurai fight better hai? | Claude Opus 5.5 vs Opus 5.6 #shorts",
-      "published": "2026-12-23T14:30:11+00:00",
-      "views": 196
-     },
-     {
-      "id": "P0w7vnTsRpA",
-      "title": "Free Claude Sonnet 5.6 ne paid GPT-6.3 Astra ko 8 mein se 5 tests mein haraya",
-      "published": "2026-12-22T15:52:38+00:00",
-      "views": 1042
-     }
-    ]
-   },
+   "latest": null,
    "subsToday": 0,
    "viewsToday": 0
   }
