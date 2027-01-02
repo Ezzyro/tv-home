@@ -1,11 +1,11 @@
 {
- "updated": 1798886417,
+ "updated": 1798909991,
  "youtube": [
   {
    "handle": "@TheGuyThatExplainsstuff",
-   "subs": 818,
-   "views": 1037413,
-   "videos": 39,
+   "subs": 833,
+   "views": 1044364,
+   "videos": 40,
    "spark": [
     {
      "d": "2026-12-20",
@@ -79,63 +79,63 @@
     }
    ],
    "latest": {
-    "id": "nRdoMJMtO5E",
-    "title": "Tumhara sorry aadha hai | Mahabharat mein Kaushik aur kasai ki kahani #shorts",
-    "published": "2027-01-02T07:30:09+00:00",
-    "views": 1166,
+    "id": "d9XvBhfEMIU",
+    "title": "Treat Humans as Humans.",
+    "published": "2027-01-02T16:06:03+00:00",
+    "views": 751,
     "recent": [
+     {
+      "id": "d9XvBhfEMIU",
+      "title": "Treat Humans as Humans.",
+      "published": "2027-01-02T16:06:03+00:00",
+      "views": 751
+     },
      {
       "id": "nRdoMJMtO5E",
       "title": "Tumhara sorry aadha hai | Mahabharat mein Kaushik aur kasai ki kahani #shorts",
       "published": "2027-01-02T07:30:09+00:00",
-      "views": 1166
+      "views": 5109
      },
      {
       "id": "mXqFk-vgQmM",
-      "title": "Kunti ne Karna ko nadi mein kyun chhoda? Kunti ki kahani | Mahabharath Part 5",
+      "title": "Why Did Kunti Drowned Karna? Kunti's Story | Mahabharath Part 5",
       "published": "2027-01-01T14:51:48+00:00",
-      "views": 10
+      "views": 17
      },
      {
       "id": "aRtBUZsyCkY",
       "title": "Tum Vishnu ho toh tumhari murti kahan hai? | Namak aur paani, Chandogya Upanishad #shorts",
       "published": "2026-12-31T19:18:10+00:00",
-      "views": 5230
+      "views": 6189
      },
      {
       "id": "5OTOslLLxWg",
       "title": "Shakuni ne khud Duryodhan ko bola: Rajya wapas kar do! | Mahabharat Vana Parva #shorts",
       "published": "2026-12-29T14:53:43+00:00",
-      "views": 5831
+      "views": 5961
      },
      {
       "id": "yz5AjnECR2M",
       "title": "We are Bhasmasur? AI Singularity aur Shivji ka vardaan #shorts",
       "published": "2026-12-27T16:08:02+00:00",
-      "views": 1458
+      "views": 1459
      },
      {
       "id": "fkLznK2B8Oc",
       "title": "Mahadev jaisa pati kyun? | Shiv Parvati ki kahani",
       "published": "2026-12-26T12:40:23+00:00",
-      "views": 4712
-     },
-     {
-      "id": "PiCw9ZMeF0k",
-      "title": "Tum Khudh hi ko dhundh rahe ho | Tat Tvam Asi, Chandogya Upanishad #shorts",
-      "published": "2026-12-24T14:30:03+00:00",
-      "views": 967536
+      "views": 4716
      }
     ]
    },
-   "subsToday": 10,
-   "viewsToday": 16812
+   "subsToday": 25,
+   "viewsToday": 23763
   },
   {
    "handle": "@theguythatexplainstech",
-   "subs": 9,
+   "subs": 10,
    "views": 3496,
-   "videos": 7,
+   "videos": 8,
    "spark": [
     {
      "d": "2026-12-23",
@@ -194,22 +194,28 @@
     }
    ],
    "latest": {
-    "id": "D2LzTempRhE",
-    "title": "Guess the AI: same prompt, two videos | Sonnet 5.6 vs GPT-6.3 Astra",
-    "published": "2027-01-02T07:30:31+00:00",
-    "views": 1221,
+    "id": "h3fIrqSxScY",
+    "title": "Change these 4 settings after a breakup | Scout breakup",
+    "published": "2027-01-02T12:43:08+00:00",
+    "views": 1268,
     "recent": [
+     {
+      "id": "h3fIrqSxScY",
+      "title": "Change these 4 settings after a breakup | Scout breakup",
+      "published": "2027-01-02T12:43:08+00:00",
+      "views": 1268
+     },
      {
       "id": "D2LzTempRhE",
       "title": "Guess the AI: same prompt, two videos | Sonnet 5.6 vs GPT-6.3 Astra",
       "published": "2027-01-02T07:30:31+00:00",
-      "views": 1221
+      "views": 1449
      },
      {
       "id": "Yt02m4BBKq0",
       "title": "GPT's new persistent mode: how to turn it on | GPT-6.3 Astra",
       "published": "2026-12-27T17:10:00+00:00",
-      "views": 553
+      "views": 556
      },
      {
       "id": "jgBWm88Turs",
@@ -227,23 +233,17 @@
       "id": "YeuoFGjph3M",
       "title": "Skydive is free: maine bas bola, computer ne khud kaam kiya | ChatGPT Skydive Hindi #shorts",
       "published": "2026-12-24T12:51:31+00:00",
-      "views": 346
+      "views": 347
      },
      {
       "id": "DWuXrwXG5lw",
       "title": "Same prompt, 2 AI models: kiski samurai fight better hai? | Claude Opus 5.5 vs Opus 5.6 #shorts",
       "published": "2026-12-23T14:30:11+00:00",
-      "views": 198
-     },
-     {
-      "id": "P0w7vnTsRpA",
-      "title": "Free Claude Sonnet 5.6 ne paid GPT-6.3 Astra ko 8 mein se 5 tests mein haraya",
-      "published": "2026-12-22T15:52:38+00:00",
-      "views": 1043
+      "views": 200
      }
     ]
    },
-   "subsToday": 4,
+   "subsToday": 5,
    "viewsToday": 2
   }
  ],
