@@ -1,69 +1,69 @@
 
 ### Google daily search trends (IN) - 10 items
-- max  [200+ searches]  31 Dec 2026 23:40
-    news: "The Pogacar of F1" – Max Verstappen jokes about mastering yo-yo racing in 2026
-    news: Max Verstappen reveals what got him 'hooked' again in extraordinary F1 retirement admission
-- cm kamal yojana application status  [10000+ searches]  31 Dec 2026 23:30
-    news: CM कमल योजना... 1.50 करोड़ को मिले, कब आएंगे आपके 10000 रुपये?
-    news: CM Kamal Yojana Rs. 10000 First Instalment Delayed? Check Reasons, Online Status & How to Fix Payment Errors
-- ఆహారం  [500+ searches]  31 Dec 2026 23:30
-    news: రోజూ తినే ఈ ఆహారాలతో ఇన్​ఫ్లమేషన్​ ప్రమాదం - ఈ ఫుడ్స్​ మేలు చేస్తాయని నిపుణుల సూచన
-- ललित मोदी  [200+ searches]  31 Dec 2026 23:30
-    news: ललित मोदी ने रीमा बौरी के साथ शेयर की फोटो, कहा- द लव ऑफ माय लाइफ
-    news: जन्नत में नंगे पैर, प्यार के साथ... जानें कौन हैं ललित मोदी की नई मोहब्बत रीमा बौरी
-- व्हिस्की  [200+ searches]  31 Dec 2026 23:20
-    news: New Year 2027: शराब, चॉकलेट से लेकर Rolls-Royce तक, 1 जनवरी से क्या-क्या हो जाएगा सस्ता? यहां देखें पूरी लिस्ट
-    news: 1 जनवरी से सस्ती हो सकती है स्कॉच व्हिस्की, रम, वोडका और बीयर, ब्रिटेन से आने वाली शराब पर घटेगी इंपोर्ट ड्
-- kia  [200+ searches]  31 Dec 2026 23:20
-    news: Kia Announces 18 per cent YoY Growth
-    news: Kia India Achieves Record 3.3 Lakh Wholesales in 2026, Up 18%
-- jonny bairstow  [500+ searches]  31 Dec 2026 23:10
-    news: Jonny Bairstow, Chris Woakes and Beth Barrett-Wild named in 2027 New Year Honours
-    news: Cricketer Woakes among New Year Honours recipients
-- பார்டர்-கவாஸ்கர் டிராபி  [200+ searches]  31 Dec 2026 23:10
-    news: ஆஸி.க்கு எதிரான டெஸ்ட் தொடர்: 3 போட்டியில் பும்ரா விளையாடுவார் என எதிர்பார்ப்பு
-    news: பும்ரா விளையாடுவதற்கு அவரே முடிவெடுக்கக் கூடாது: அஸ்வின் அதிரடி கருத்து
-- मिथुन राशि  [200+ searches]  31 Dec 2026 23:00
-    news: नए साल 2027 में मिथुन राशि की हो सकती है चांदी ही चांदी! जानें पढ़ाई, कमाई और दांपत्य सुख के लिए कैसा रहेगा
-    news: Mithun Tarot Rashifal 1 January 2027: मिथुन वालों की चमकेगी किस्मत, धन और तरक्की के बनेंगे योग!
-- grok 5  [100+ searches]  31 Dec 2026 23:00
-    news: Introducing Grok 5 | SpaceX Super Intelligence
-    news: Grok 5 beta launches with faster replies in Grok Bot
+- পতাকা  [1000+ searches]  1 Jan 2027 23:20:
+    news: ‘ক্ষমতার চেয়ার টলমল করছে’! তৃণমূলের প্রতিষ্ঠা দিবসে বিজেপি-কে কটাক্ষ মমতার, জানালেন, এ বার পাল্টা জবাব
+    news: Aroop Biswas: বিজেপির হাত ধরেছিলেন মমতা বন্দ্যোপাধ্যায় ? বেইমান, গদ্দার বলে বিস্ফোরক
+- എമിറേറ്റ്സ്  [200+ searches]  1 Jan 2027 23:10:
+    news: ദുബായ് രാജ്യാന്തര വിമാനത്താവളം; തിരക്കിനിടെയിലും നടപടികൾ വേഗത്തിലാക്കാൻ വഴികളേറെ
+    news: 'നാല് മണിക്കൂർ മുൻപ് വിമാനത്താവളത്തിലെത്തണം': യാത്രക്കാർക്ക് കർശന നിർദേശവുമായി എമിറേറ്റ്സ്
+- തിരുവനന്തപുരം  [200+ searches]  1 Jan 2027 23:10:
+    news: ജൂസ് കട ഒഴിപ്പിക്കൽ: തിരുവനന്തപുരം കോർപറേഷൻ സ്ഥിരസമിതി അധ്യക്ഷന്മാർ തമ്മിൽ ‘റോഡിൽ’ തർക്കം
+    news: നടപ്പാത കൈയേറ്റം ഒഴിപ്പിക്കുന്നത് തടസ്സപ്പെടുത്തി ബി.ജെ.പി. കൗൺസിലർ | നടപ്പാത കയ്യേറ്റം ഒഴിപ്പിക്കാനെത്തിയ കോർ
+- తెలంగాణ  [1000+ searches]  1 Jan 2027 23:00:
+    news: IAS: తెలంగాణలో భారీగా ఐఏఎస్‌ల బదిలీ
+    news: మేడ్చల్ జిల్లా కొత్త కలెక్టర్‌గా కోయ శ్రీహర్ష..
+- ప్రభుత్వం  [500+ searches]  1 Jan 2027 23:00:  <-- niche
+    news: ఏపీ ప్రభుత్వ ఉద్యోగులకు శుభవార్త.. ఓపీఎస్‌లోకి మారేందుకు గడువు పొడిగింపు
+    news: CPS To OPS : సీపీఎస్ నుంచి ఓపీఎస్‌కు మారే గడువు జనవరి 15 వరకు పొడిగింపు | Hindustan Times Telugu
+- icici bank near me  [1000+ searches]  1 Jan 2027 23:00:  <-- niche
+    news: ICICI faces digital banking outage, customers report app and internet banking failures
+    news: ICICI Bank app and online services restored | Tap to know more | Inshorts
+- కింజరాపు అచ్చెన్నాయుడు  [500+ searches]  1 Jan 2027 22:50:
+    news: భూములిస్తే మూలపేటలో మరింత అభివృద్ధి
+    news: ఏపీలో టమాటా, ఉల్లి రైతులకు మంత్రి అచ్చెన్నాయుడు భరోసా..
+- ఇండియన్ అడ్మినిస్ట్రేటివ్ సర్వీస్  [1000+ searches]  1 Jan 2027 22:40:
+    news: IAS సీనియారిటీ రూల్స్ చేంజ్.. వారంతా 2026 బ్యాచ్‌గానే!
+    news: IAS సీనియారిటీ రూల్స్ మార్పు: 2026 బ్యాచ్ కింద అధికారుల ఏకీకరణ
+- विवाह  [500+ searches]  1 Jan 2027 22:40:
+    news: इस साल के दोगुने विवाह मुहूर्त: 18 जनवरी से शुरू होगा सीजन, 92 शुद्ध मुहूर्त, मई-जून में सबसे ज्यादा शादियां
+    news: Marriage Muhurat 2027: साल 2027 में 92 दिन बजेगी शहनाई, मई-जून में सबसे ज्यादा विवाह मुहूर्त, 18 जनवरी
+- वृंदा दिनेश  [500+ searches]  1 Jan 2027 22:40:
+    news: वृंदा दिनेश ने दोहरे शतक से मचाया तहलका, WPL में RCB के लिए खेलने से पहले रचा इतिहास
+    news: 7 छक्के और तूफानी दोहरा शतक... RCB की बैटर ने बल्ले से मचाई सनसनी, स्मृति मंधाना-हरमनप्रीत कौर भी नहीं कर सकीं
 
 ### X (Twitter) India - top now, and staying power over the last 24 hourly lists
-Right now: #HappyNewYear2027 | #BhayMuktVikasYuktUP | Gundaraj Uninstalled | #DragonPoster | उत्तम स्वास्थ्य | YOU CAN IMAGINE | #RC17 | Wishing | Happy 2027 | #NewBeginnings | QAZI NEEDS BETTER TEAM | हैप्पी न्यू ईयर | Grok 5 | Blood Bath | Welcoming 2027
+Right now: Iran | #RailInfra4Rajasthan | #GovernmentDoctor | #NibbaNibbi2027 | Mother of All Bombs | #JanAshirwadYatraGoa | New Kota Amrit Station | #RozgarMela | Middle East | West Asia | GBU-43 | Nad Al Sheba | Cabinet Committee | Tel Aviv | Gulf
 Strongest over the day (hours in the list):
-- Wishing  [22 h]
-- Happy New Year  [16 h]
-- Happy 2027  [20 h]
-- हैप्पी न्यू ईयर  [22 h]
-- YOU CAN IMAGINE  [17 h]
-- Welcoming 2027  [19 h]
-- DRAGON INFERNO  [15 h]
-- #SpiritPreTeaser  [11 h]
-- Grok 5  [15 h]
-- उत्तम स्वास्थ्य  [11 h]
-- शाह सतनाम  [14 h]
-- Gurez  [12 h]
-- #NewBeginnings  [14 h]
-- Goodbye 2026  [13 h]
-- #Prabhas  [13 h]
-- QAZI LIGHTS UP HYDERABAD  [15 h]
-- Dera Sacha Sauda  [13 h]
-- May God  [15 h]
-- India's Biggest Superstar  [10 h]
-- #TimeToDeliverVaranasi  [12 h]  <-- niche
-- New Dreams  [14 h]
-- #HappyNewYear2027  [8 h]
-- SPIRIT YEAR BEGINS  [7 h]
-- #MSGBhandaraMonth  [11 h]
-- #RC17  [12 h]
-- #WelcomeJanuary  [11 h]
-- Hope 2027  [12 h]
-- Shah Satnam Ji Maharaj  [9 h]  <-- niche
-- पूर्व संध्या  [11 h]
-- QAZI CONCERT IN HYDERABAD  [9 h]
+- #शास्त्रार्थ_का_शंखनाद27  [19 h]
+- Visit Sant Rampal Ji YtChannel  [19 h]  <-- niche
+- #LoveAndWar  [16 h]
+- Iran  [16 h]
+- Grok 5  [22 h]
+- YOU CAN IMAGINE  [13 h]
+- साधना टीवी  [16 h]
+- Alia  [15 h]
+- #RC17  [10 h]
+- संजय गंगवार  [15 h]
+- Bhansali  [15 h]
+- BLOCKBUSTER HYD QAZI CONCERT  [13 h]
+- Eden Gardens  [18 h]
+- शनि देव  [11 h]
+- Mashhad  [11 h]
+- उत्तम स्वास्थ्य  [9 h]
+- Kaashvi  [9 h]
+- Tel Aviv  [9 h]
+- Tehran  [12 h]
+- Happy New Year  [8 h]
+- #RahulGandhiWithStudents  [7 h]
+- New Year's Day  [13 h]
+- MAMITHA REIGNS 2027  [10 h]
+- Mother of All Bombs  [7 h]
+- Gopalganj  [8 h]
+- नेहा बोरा  [10 h]
+- HAPPY NEW YEAR QAZI FAM  [8 h]
+- #Spirit  [6 h]
+- Happy 2027  [7 h]
+- Starting 2027  [18 h]
 
 ### On-niche right now (check each before using)
-- #TimeToDeliverVaranasi
-- Shah Satnam Ji Maharaj
+- Visit Sant Rampal Ji YtChannel

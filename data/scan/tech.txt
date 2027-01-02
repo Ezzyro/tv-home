@@ -1,103 +1,104 @@
 ### Hacker News front page (points · comments · age)
-  928 pts  650 c  11h  Grok 5
-      https://spacexsi.com/news/grok-5  https://news.ycombinator.com/item?id=51138528
-  859 pts  606 c  16h  Claude Sift Beacon Evidence
-      https://github.com/DavidBellamy/claude-sift-beacon-evidence  https://news.ycombinator.com/item?id=51134890
-  800 pts  193 c  13h  River-1-Base: 2.66T-parameter open-weight model
+ 1107 pts  267 c  37h  River-1-Base: 2.66T-parameter open-weight model
       https://river.ai/river-1-base  https://news.ycombinator.com/item?id=51136885
-  507 pts  371 c   9h  Tell HN: Opus 5.5 is aggressively checking licenses
-        https://news.ycombinator.com/item?id=51139671
-  345 pts   68 c  13h  The Last Shelf – A Project to Decentralize Anna's Archive
-      https://thelastshelf.org/  https://news.ycombinator.com/item?id=51137492
-  303 pts  178 c  10h  Ask HN: Good alternatives to Claude?
-        https://news.ycombinator.com/item?id=51139409
-  183 pts  128 c  10h  Honest errors or fraud? AI audits of scientific papers raise host of questions
-      https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions  https://news.ycombinator.com/item?id=51139415
-  159 pts   83 c  17h  Home Assistant, beyond the light switch
-      https://dr-knz.net/ha/  https://news.ycombinator.com/item?id=51133521
-  152 pts   45 c  10h  Open Problems in History
-      https://historyproblems.com/about  https://news.ycombinator.com/item?id=51139625
-  115 pts   61 c   3d  Nice Plaintext Formats
-      https://aartaka.me/plaintext-formats.html  https://news.ycombinator.com/item?id=51104900
-   94 pts   71 c  13h  Optimus Gen 3 plays soccer [video]
-      https://www.youtube.com/watch?v=QdqXwaX1sqg  https://news.ycombinator.com/item?id=51137210
-   88 pts   31 c   7h  The $25B Eigenvector (2006) [pdf]
-      https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf  https://news.ycombinator.com/item?id=51140829
-   85 pts  105 c  13h  Humans will walk on the moon again before HS2 is finished
-      https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished  https://news.ycombinator.com/item?id=51137603
-   84 pts   25 c   7h  Keeping SSH keys off my laptop
-      https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/  https://news.ycombinator.com/item?id=51141224
-   84 pts    6 c  13h  Bliss lies on the other side of boredom
-      https://www.henrikkarlsson.xyz/p/boredom  https://news.ycombinator.com/item?id=51136895
-   76 pts   30 c  17h  Brain scans show children with ADHD fall into 2 opposite neurological profiles
-      https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles  https://news.ycombinator.com/item?id=51133319
-   74 pts    5 c  10h  Squid reveal a different evolutionary route to complex nervous systems
-      https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/  https://news.ycombinator.com/item?id=51139122
-   58 pts    7 c   2h  Dow dumped record amount of likely cancer-causing toxin into Mississippi River
-      https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/  https://news.ycombinator.com/item?id=51143406
-   50 pts    8 c   4h  The Joy of Kintsugi
-      https://www.autodidacts.io/the-joy-of-kintsugi/  https://news.ycombinator.com/item?id=51142878
-   43 pts    7 c  27h  Espix: A small Unix-like operating system for the ESP32
-      https://github.com/RoanBrand/espix  https://news.ycombinator.com/item?id=51128948
+  779 pts  248 c  15h  TRELLIS.3
+      https://microsoft.github.io/TRELLIS.3/  https://news.ycombinator.com/item?id=51148915
+  569 pts  500 c  16h  What if the bottleneck is software demand, not supply?
+      https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/  https://news.ycombinator.com/item?id=51147917
+  517 pts 1021 c  19h  Ask HN: What career will you switch to when AI replaces developers?
+        https://news.ycombinator.com/item?id=51146328
+  478 pts  434 c  17h  Ask HN: What tools are you using to avoid AI lock in?
+        https://news.ycombinator.com/item?id=51147014
+  403 pts   63 c   5h  Stewart Brand has died
+      https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html  https://news.ycombinator.com/item?id=51155532
+  380 pts   99 c  13h  Tell HN: Travis CI shutting down by July 2027
+        https://news.ycombinator.com/item?id=51150413
+  357 pts  220 c  16h  The frustrations of Show HN in the AI age
+      https://timjansen.id/p/feed/post/21  https://news.ycombinator.com/item?id=51147905
+  293 pts  106 c  15h  Newer Claude seems more willing to implement user tracking
+      https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking  https://news.ycombinator.com/item?id=51148557
+  241 pts  140 c   6h  174 new Polymarket accounts bet 18.6x normal before the Iran strike
+      https://www.petervijeh.com/projects/iran-strike  https://news.ycombinator.com/item?id=51155182
+  223 pts  101 c  18h  Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer
+      https://ooopsie.dev/  https://news.ycombinator.com/item?id=51146566
+  220 pts   62 c   5d  Vim flaw allows Linux, macOS command execution when opening files
+      https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh  https://news.ycombinator.com/item?id=51092557
+  215 pts   70 c  11h  The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader
+      https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/  https://news.ycombinator.com/item?id=51151577
+  207 pts   32 c  11h  Detecting speech without AI in just 18 KiB of C
+      https://arxiv.org/abs/2612.49265  https://news.ycombinator.com/item?id=51152038
+  191 pts   89 c   6h  2026 in LLMs: The year of tools in a loop
+      https://simonwillison.net/2027/Jan/1/2026-in-llms/  https://news.ycombinator.com/item?id=51154827
+  154 pts  338 c  22h  Ask HN: What hidden gems did you ship in 2026?
+        https://news.ycombinator.com/item?id=51144935
+  115 pts  165 c  14h  Ask HN: Print magazines worth supporting?
+        https://news.ycombinator.com/item?id=51149801
+  114 pts   35 c   3h  StarCraft Ghost Full Game Restored (Mostly)
+      https://ghost.hack.build  https://news.ycombinator.com/item?id=51156201
+   97 pts  129 c  15h  6K Monitors
+      https://etbe.coker.com.au/2027/01/01/6k-monitors/  https://news.ycombinator.com/item?id=51148415
+   89 pts    9 c  47h  Turn your Mermaid architecture into claymotion
+      https://suvirbhargav.github.io/claymaid/  https://news.ycombinator.com/item?id=51130128
 
 ### News feeds (newest first)
-  1h  [Inc42 (India)] SaaS Funding Slumps 60% YoY To $520 Mn In 2026
-      https://inc42.com/buzz/saas-funding-slumps-60-yoy-to-520-mn-in-2026/
-  2h  [Gadgets360 (India)] iQOO 16s Roundup: Launch Date, Expected Price in India, Specifications, Features and More
-      https://www.gadgets360.com/mobiles/features/iqoo-16s-launch-date-expected-price-in-india-specifications-features-and-more-12504454
-  3h  [NASA] APOD – 2027 January 1: An Atlas of the Southern Summer Sky
-      https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/
-  3h  [NASA] 2027 and Still Counting
-      https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/
-  3h  [Inc42 (India)] From 3one4 To Antler: Who Backed The Most Startups In 2026
-      https://inc42.com/buzz/from-3one4-to-antler-who-backed-the-most-startups-in-2026/
-  4h  [Gadgets360 (India)] Best Flagship Phones of 2026 in India: iPhone 18 Pro Max, Galaxy S26 Ultra and More
-      https://www.gadgets360.com/mobiles/features/best-flagship-phones-of-2026-in-india-iphone-18-pro-max-galaxy-s26-ultra-oppo-find-x10-pro-max-vivo-x500-motorola-signature-27-12483391
-  5h  [Inc42 (India)] MoveInSync: A Look At Shareholding Pattern & Key Personnel
-      https://inc42.com/buzz/moveinsync-a-look-at-shareholding-pattern-key-personnel/
-  5h  [NASA] NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act
-      https://www.nasa.gov/news-release/nasa/
-  7h  [Inc42 (India)] The Climb To $1 Tn: What 2027 Holds For India’s Startups And Digital Economy
-      https://inc42.com/features/2027-outlook-india-startups-and-digital-economy/
-  8h  [TechCrunch] The government squeezes in one more startup stake before 2027
-      https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/
- 13h  [TechCrunch] AI is coming up with math that even experts find strange
-      https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/
- 13h  [The Verge] What made California storms bad enough to postpone the Rose Parade
-      https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year
- 14h  [TechCrunch] The AI graveyard: a running list of projects and startups that didn’t make it
-      https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/
- 14h  [TechCrunch] Elizabeth Holmes heads into 2027 still fighting her conviction
-      https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/
- 14h  [Phys.org] Turning plants into efficient biofactories
-      https://phys.org/news/2026-12-efficient-biofactories.html
- 14h  [Phys.org] California storms force Rose Parade delay as worst yet to come
-      https://phys.org/news/2026-12-california-storms-rose-parade-delay.html
- 15h  [Phys.org] Eggs survive a 4-story drop with less than half an inch of gel-soaked sponge
-      https://phys.org/news/2026-12-eggs-survive-story-inch-gel.html
- 15h  [NASA] What’s Up: January 2027 Skywatching Tips from NASA
-      https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/
- 15h  [Phys.org] A cry of anger can sound like fear from one culture to another
-      https://phys.org/news/2026-12-cry-anger-culture.html
- 16h  [TechCrunch] The next wave of fusion power startups promises to do it cheaper and faster
-      https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/
- 16h  [Phys.org] Molecular map reveals how a West African plant hijacks the biology of sweet taste
-      https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html
- 16h  [TechCrunch] Nearly 190 new unicorns were minted in 2026 — here they are
-      https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/
- 16h  [Space.com] NASA's OSIRIS-APEX probe used Earth as a stand-in to practice hunting for habitable planets
-      https://www.space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets
- 16h  [Space.com] Party at the Artemis launch pad | Space photo of the day for Dec. 31, 2026
-      https://www.space.com/space-exploration/artemis/party-at-the-artemis-launch-pad-space-photo-of-the-day-for-dec-31-2026
- 16h  [NASA] Artemis III SLS Short Stack Rolls Out
-      https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/
- 17h  [Space.com] On this day in space! Dec. 31, 2004: NASA's Cassini spacecraft flies by Saturn's walnut moon Iapetus
-      https://www.space.com/space-exploration/on-this-day-in-space-december-31-2026
- 17h  [Phys.org] Experiment finds first evidence of solar neutrino absorption on argon
-      https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html
- 18h  [Inc42 (India)] Spinny’s Revenue Jumps 25% YoY To ₹5,820 Cr In FY26
-      https://inc42.com/buzz/spinnys-revenue-jumps-25-yoy-to-%e2%82%b95820-cr-in-fy26/
- 19h  [Phys.org] How deep can it go? New model follows 'bottomless' grooves in freezing materials
-      https://phys.org/news/2026-12-deep-bottomless-grooves-materials.html
- 19h  [Ars Technica] Amazon's “indigenous breads,” thought to be a fungus, were actually bread
-      https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/
+  1h  [Gadgets360 (India)] iQOO 16 Roundup: Launch Date, Expected Price in India, Specifications, Features and More
+      https://www.gadgets360.com/mobiles/features/iqoo-16-launch-date-expected-price-in-india-specifications-features-roundup-12522026
+  3h  [NASA] APOD: 2027 January 2 – Galaxies in Space
+      https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/
+  3h  [Inc42 (India)] Edtech’s Tumble Continues: Funding Falls 39% YoY In 2026 To $91 Mn
+      https://inc42.com/buzz/edtechs-tumble-continues-funding-falls-39-yoy-in-2026-to-91-mn/
+  3h  [Gadgets360 (India)] Best Phones With 7,000mAh or Bigger Batteries Under Rs. 30,000 in India
+      https://www.gadgets360.com/mobiles/features/best-phone-70000-mah-battery-bigger-realme-p4r-vivo-t5x-oneplus-nord-ce-6-lite-poco-x8-features-12526842
+  4h  [Inc42 (India)] From UNMANND To Drivers4Me — Indian Startups Raised About $12.1 Mn This Week
+      https://inc42.com/buzz/from-unmannd-to-drivers4me-indian-startups-raised-about-12-1-mn-this-week/
+  5h  [Gadgets360 (India)] Oppo Reno 17 5G Roundup: Launch Date, Expected Price in India and Specifications
+      https://www.gadgets360.com/mobiles/features/oppo-reno-17-5g-roundup-leaks-price-in-india-launch-date-availability-specifications-features-12521890
+ 11h  [The Verge] Plaud says a hacker may have accessed your private recordings and conversations
+      https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder
+ 13h  [Ars Technica] Exotic quantum vortexes can be modeled with soap bubbles
+      https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/
+ 13h  [Phys.org] Common bacteria can mess with the timing of biological clocks, new study finds
+      https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html
+ 13h  [Phys.org] New imaging technology spots genes that shape soybean roots
+      https://phys.org/news/2026-12-imaging-technology-genes-soybean-roots.html
+ 14h  [The Verge] Google raises Pixel 11 prices by up to $350
+      https://www.theverge.com/tech/1063999/google-pixel-11-price-hike
+ 14h  [TechCrunch] How to regain control of your feed if you’re sticking with social media
+      https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/
+ 14h  [Phys.org] Emperor penguin bone found in Antwerp dock may trace back to 1890s Belgian Antarctic expedition
+      https://phys.org/news/2026-12-emperor-penguin-bone-antwerp-dock.html
+ 15h  [Ars Technica] Bacterial debris can reset cells' internal clocks
+      https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/
+ 15h  [TechCrunch] SPACs are back, and robot makers are lining up to use them
+      https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/
+ 15h  [The Verge] Anthropic says it ‘unintentionally’ sent chat and location data to a third party
+      https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift
+ 15h  [Space.com] On this day in space! Jan. 1, 1801: Sicilian astronomer Giuseppe Piazzi discovers dwarf planet Ceres, the largest asteroid in the asteroid belt
+      https://www.space.com/space-exploration/on-this-day-in-space-january-1-2027
+ 15h  [Ars Technica] Meet the NSA's top secret hidden figures: the Queens of Code
+      https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/
+ 16h  [Space.com] New Year's fireworks from space | Space photo of the day for Jan. 1, 2027
+      https://www.space.com/space-exploration/international-space-station/new-years-fireworks-from-space-space-photo-of-the-day-for-jan-1-2027
+ 16h  [Space.com] Venus, Mars and Jupiter put on a show this January — here's when to see them
+      https://www.space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them
+ 16h  [Space.com] Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027
+      https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027
+ 16h  [Inc42 (India)] Zepto Raises ₹444 Cr In Glade Brook-Led Pre-IPO Placement
+      https://inc42.com/buzz/zepto-raises-%e2%82%b9444-cr-in-glade-brook-led-pre-ipo-placement/
+ 16h  [Inc42 (India)] NPCI Extends UPI Market Share Cap Deadline, December Transactions Hit Record 2,585 Cr
+      https://inc42.com/buzz/npci-extends-upi-market-share-cap-deadline-december-transactions-hit-record-2585-cr/
+ 17h  [Phys.org] Early farmers in Spain baked stone to make blades 7,400 years ago
+      https://phys.org/news/2026-12-early-farmers-spain-stone-blades.html
+ 17h  [Gadgets360 (India)] What Is Crypto Staking? How Rewards Work and the Risks Explained
+      https://www.gadgets360.com/cryptocurrency/features/crypto-staking-how-rewards-work-risks-of-staking-explained-crypto-trading-investors-btc-eth-crypto-explainers-12521016
+ 17h  [Ars Technica] Disney rings in the new year with full trailer for Ahsoka S2
+      https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/
+ 18h  [The Verge] Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain
+      https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein
+ 18h  [Phys.org] Rethinking AC electrosynthesis: Direct current can be just as selective and more efficient
+      https://phys.org/news/2026-12-rethinking-ac-electrosynthesis-current-efficient.html
+ 19h  [The Verge] What to expect at CES 2027
+      https://www.theverge.com/tech/1063871/ces-2027-what-to-expect
+ 19h  [The Verge] Meet the new tech laws of 2027
+      https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027
+(feeds that failed: MIT Tech Review)
