@@ -1,5 +1,5 @@
 {
- "updated": 1798844410,
+ "updated": 1798853668,
  "youtube": [
   {
    "handle": "@TheGuyThatExplainsstuff",
@@ -94,19 +94,19 @@
       "id": "aRtBUZsyCkY",
       "title": "Tum Vishnu ho toh tumhari murti kahan hai? | Namak aur paani, Chandogya Upanishad #shorts",
       "published": "2026-12-31T19:18:10+00:00",
-      "views": 4275
+      "views": 4306
      },
      {
       "id": "5OTOslLLxWg",
       "title": "Shakuni ne khud Duryodhan ko bola: Rajya wapas kar do! | Mahabharat Vana Parva #shorts",
       "published": "2026-12-29T14:53:43+00:00",
-      "views": 5684
+      "views": 5695
      },
      {
       "id": "yz5AjnECR2M",
       "title": "We are Bhasmasur? AI Singularity aur Shivji ka vardaan #shorts",
       "published": "2026-12-27T16:08:02+00:00",
-      "views": 1451
+      "views": 1450
      },
      {
       "id": "fkLznK2B8Oc",
@@ -118,7 +118,7 @@
       "id": "PiCw9ZMeF0k",
       "title": "Tum Khudh hi ko dhundh rahe ho | Tat Tvam Asi, Chandogya Upanishad #shorts",
       "published": "2026-12-24T14:30:03+00:00",
-      "views": 963616
+      "views": 963933
      },
      {
       "id": "GRHocV3zd-4",
@@ -242,145 +242,146 @@
   }
  ],
  "ideas": {
-  "generated": "2027-01-01T07:10:00+05:30",
+  "generated": "2027-01-02T07:10:00+05:30",
   "by": "Morning research (Sonnet)",
   "myth": [
    {
-    "title": "Saphala Ekadashi 3 Jan: Lumpaka rajkumar ki Vishnu katha",
-    "hook": "Ek bigde rajkumar ne anjaane mein Ekadashi vrat rakha aur use rajya wapas mil gaya. Kaise?",
-    "why": "Calendar hit in 2 days · Drik tithi ends 3 Jan 4:08 PM IST · some calendars say Sat 2 Jan / Mon 4 Jan · repeat, window closing",
+    "title": "Bhishma ne Uttarayan ka intezaar kyun kiya? Sankranti katha",
+    "hook": "58 raat baan-shaiya par lete rahe Bhishma. Unhone Uttarayan ka hi intezaar kyun kiya?",
+    "why": "Calendar hit in 13 days · Makar Sankranti Fri 15 Jan per Drik Sankranti page · Mahabharata tie-in for the series",
     "facts": [
-     "Saphala Ekadashi: Sun 3 Jan 2027 in India (Smarta); Drik tithi runs 2:24 PM 2 Jan to 4:08 PM 3 Jan IST",
-     "Parana (fast-breaking) in Delhi is Mon 4 Jan, 7:15-9:19 AM; North America observes Sat 2 Jan",
-     "Story from the Bhavishya-Uttara Purana: wicked prince Lumpaka is exiled, fasts unknowingly and is restored"
+     "Makar Sankranti: Fri 15 Jan 2027 (Sun transit 9:14 PM on 14 Jan); Drik's festival list shows 14 Jan",
+     "Mahabharata, Anushasana Parva: Bhishma says the Sun has turned north and he has lain 58 nights",
+     "Bhishma had the boon of choosing his death; Drik links his passing to Bhishma Ashtami, not Sankranti"
     ],
-    "window": "Calendar · post by 1-2 Jan",
-    "score": 7,
+    "window": "Calendar · post by 10-13 Jan",
+    "score": 9,
     "sources": [
      "drikpanchang.com",
      "hindutone.com",
-     "iskconbangalore.org"
+     "wikipedia.org"
     ],
-    "imageQuery": "Vishnu Ekadashi vrat",
-    "image": "https://www.bing.com/th?id=ONUT.9XIutUrTX8JPvhZseSX7_Q&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+    "imageQuery": "Makar Sankranti Bhishma",
+    "image": "https://www.bing.com/th?id=ONUT.uhXAa3NGwYoDbRkNdnMBZg&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+   },
+   {
+    "title": "Rajamouli ki Varanasi: Ramayana ka kaunsa prasang?",
+    "hook": "Mahesh Babu ki Varanasi mein Ramayana ka ek asli episode dikhega. Kaunsa, aur Kashi ka kya rishta?",
+    "why": "#TimeToDeliverVaranasi 12 h in X India · #Prabhas 13 h · release date unconfirmed (April or summer 2027)",
+    "facts": [
+     "Varanasi stars Mahesh Babu, Priyanka Chopra and Prithviraj Sukumaran; title revealed Nov 2025",
+     "Rajamouli has said one sequence draws on an actual Ramayana episode; reports differ on Rama role",
+     "Reports give 7 Apr 2027 or summer 2027 as release; neither is confirmed"
+    ],
+    "window": "Developing · post within 2-4 days",
+    "score": 6,
+    "sources": [
+     "outlookindia.com",
+     "aol.com",
+     "rottentomatoes.com"
+    ],
+    "imageQuery": "Varanasi Rajamouli Mahesh Babu",
+    "image": "https://www.bing.com/th?id=ONUT.rOanAOFJr1x7Rof9vFlHPw&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    },
    {
     "title": "Putrada Ekadashi 18 Jan: Raja Suketuman ki katha",
     "hook": "Bina santan ke raja Suketuman jungle gaye. Ek Ekadashi vrat ne unki kismat kaise badli?",
-    "why": "Calendar hit in 17 days · Smarta Mon 18 Jan, Vaishnava Tue 19 Jan · Vishnu trending in X India (श्री हरि 7 h)",
+    "why": "Calendar hit in 16 days · Smarta Mon 18 Jan, Vaishnava Tue 19 Jan · repeat from yesterday, date now closer",
     "facts": [
-     "Pausha Putrada Ekadashi: Mon 18 Jan 2027 (Smarta); many Vaishnava calendars say Tue 19 Jan",
+     "Pausha Putrada Ekadashi: Mon 18 Jan 2027; some calendars say Tue 19 Jan; check Drik Panchang",
      "Drik Panchang tithi: 10:26 AM 18 Jan to 7:49 AM 19 Jan, 2027",
-     "Bhavishya Purana: Krishna tells Yudhishthira of childless King Suketuman of Bhadravati and Queen Shaibya"
+     "Bhavishya Purana: Krishna tells Yudhishthira of childless King Suketuman of Bhadravati"
     ],
     "window": "Calendar · post by 13-16 Jan",
     "score": 6,
     "sources": [
      "drikpanchang.com",
      "hindutone.com",
-     "prokerala.com"
+     "hindupad.com"
     ],
     "imageQuery": "Putrada Ekadashi Vishnu",
     "image": "https://www.bing.com/th?id=ONUT.GmJeWHW7cSNzEWtfeh0gWw&pid=News&w=900&h=1200&c=7&rs=1&p=0"
-   },
-   {
-    "title": "Lakshmi ne Vishnu ko hi kyun chuna? Samudra Manthan ki katha",
-    "hook": "Samudra se nikli Lakshmi ne devtaon aur asuron ko chhodkar sirf ek ko varmala pehnayi. Kyun?",
-    "why": "\"श्री लक्ष्मी नारायण\" 9 h + \"श्री हरि विष्णु\" 7 h + \"नमो नारायण\" 8 h in X India · Thursday = Vishnu's day",
-    "facts": [
-     "Vishnu Purana, Book 1: Lakshmi rises from the ocean of milk during Samudra Manthan",
-     "She chooses Vishnu, garlands him and takes her place on his chest",
-     "Thursday is traditionally linked to Vishnu, Friday to Lakshmi; sources vary by region"
-    ],
-    "window": "Evergreen · post by 3 Jan",
-    "score": 6,
-    "sources": [
-     "kamakoti.org",
-     "hindutone.com",
-     "wikipedia.org"
-    ],
-    "imageQuery": "Lakshmi Narayan Vishnu Lakshmi",
-    "image": null
    }
   ],
   "tech": [
    {
-    "title": "NSA ka order: post-quantum crypto pe abhi shift karo",
-    "hook": "NSA ne kaha 'turant' quantum-safe encryption lagao. Kya aapka data khatre mein hai?",
-    "why": "HN 527 pts 9 h + NSA statement 201 pts 10 h (scan 31 Dec) · CyberScoop, CSO Online, Fone Arena cover it · 2 signals",
+    "title": "Artemis III ka SLS pad par: tanking test kya hai?",
+    "hook": "NASA ka Artemis III rocket pad par pahunch gaya. Tanking test mein aakhir kya jaanchenge?",
+    "why": "NASA \"Artemis III SLS Short Stack Rolls Out\" 16 h · Space.com photo of the day · tanking test early Jan",
     "facts": [
-     "NSA advisory of 2 Dec 2026 told national security system owners and vendors to 'immediately accelerate' PQC",
-     "ONCD, NSA and CISA joint statement: recent AI-linked findings are not an immediate, widespread threat",
-     "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed it in a joint statement"
+     "Short stack (core stage + boosters, no upper stage or Orion) rolled to Pad 39B on 28 Dec 2026",
+     "Tanking test in early January checks new hardware after hydrogen leaks on Artemis I and II",
+     "Reports say Artemis III stays in Earth orbit to dock with test lunar landers, targeting summer 2027"
     ],
-    "window": "Developing · post within 1-3 days",
-    "score": 8,
+    "window": "Event · post within 1-4 days",
+    "score": 7,
     "sources": [
-     "cyberscoop.com",
-     "csoonline.com",
-     "fonearena.com"
+     "nasa.gov",
+     "fox13news.com",
+     "spokesman.com"
     ],
-    "imageQuery": "post quantum cryptography NSA",
-    "image": "https://www.bing.com/th?id=ONUT.TfG_7BBdU22Mh0FIlEisOA&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+    "imageQuery": "Artemis III SLS launch pad",
+    "image": "https://www.bing.com/th?id=ONUT.lhzWGuk2JiyXF8uu3a52Kg&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    },
    {
-    "title": "Ladybird browser ab Windows par? Kya hai sach",
-    "hook": "Bina Chrome ke engine wala Ladybird browser Windows par aa gaya? Jaaniye kitna sach hai.",
-    "why": "HN 1094 pts 496 c 15 h (scan 31 Dec) · HN title says Windows alpha · Windows claim not confirmed by other outlets",
+    "title": "Grok 5 aa gaya? HN 928 pts, par sach kitna pakka hai",
+    "hook": "Grok 5 ka naam har jagah trend kar raha hai. Par kya launch sach mein confirm hua?",
+    "why": "HN 928 pts 650 c 11 h · \"Grok 5\" 15 h in X India · Google Trends India 100+ searches · launch unconfirmed",
     "facts": [
-     "Ladybird's first public alpha shipped 23 Nov 2026 for macOS and Linux, per its site and Phoronix",
-     "Ladybird's site says Windows support is planned for a later stage; WSL2 is the suggested workaround",
-     "Reports say lead dev Andreas Kling teased a Windows build in July 2026; verify the new Windows post"
+     "HN post links spacexsi.com/news/grok-5; I could not open it, so check it yourself first",
+     "Reports say SpaceX tied Grok 5 training to its Colossus II site in Memphis",
+     "Latest confirmed model in my search was Grok 4.5 (July 2026); Grok 5 specs and date not confirmed"
     ],
-    "window": "Developing · post within 1-2 days",
-    "score": 5,
+    "window": "Breaking · post within 1-2 days",
+    "score": 6,
     "sources": [
-     "ladybird.org",
-     "phoronix.com",
-     "piunikaweb.com"
+     "news.ycombinator.com",
+     "engadget.com",
+     "thestar.com.my"
     ],
-    "imageQuery": "Ladybird browser",
-    "image": "https://www.bing.com/th?id=ONUT.itKCBoG1g5h-AM14M1p20g&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+    "imageQuery": "Grok 5 SpaceXAI",
+    "image": "https://www.bing.com/th?id=ONUT.WP2-8syTQYl5Rf86IKdstQ&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    },
    {
-    "title": "Starlink India: Rs 8,600 mahina, kit Rs 34,000?",
-    "hook": "Starlink India ka price aa gaya, par launch date ka kuch pata nahi. Kya sach hai?",
-    "why": "\"Starlink\" 20 h in X India (scan 31 Dec) · price per Digit/Croma reports · launch date unconfirmed",
+    "title": "AI ka ganit jo experts ko bhi ajeeb lag raha hai",
+    "hook": "AI naye math proofs bana raha hai jo mathematicians bhi mushkil se samajh paate hain. Kya bharosa karein?",
+    "why": "TechCrunch 31 Dec feature 13 h · HN Science AI-audit story 183 pts 10 h · 2 signals",
     "facts": [
-     "Digit reports a Rs 8,600/month residential plan and Rs 34,000 hardware kit on Starlink's India site",
-     "Croma says final pricing is higher than early expectations; company has not confirmed a launch date",
-     "Reports say the government capped Starlink at 2 million connections in India"
+     "Live Science and Futurism report mathematicians finding some AI-made proofs hard to follow",
+     "Futurism reports mathematicians agree OpenAI's solutions are valid despite the difficulty",
+     "Scientific American reports experts saying two results reused earlier literature without citing it"
     ],
-    "window": "Developing · post within 1-3 days",
+    "window": "Evergreen · post by 6 Jan",
     "score": 5,
     "sources": [
-     "digit.in",
-     "croma.com"
+     "techcrunch.com",
+     "livescience.com",
+     "scientificamerican.com"
     ],
-    "imageQuery": "Starlink India dish",
-    "image": "https://www.bing.com/th?id=ONUT.JCSf3zo8q8E97fRtTzDvPQ&pid=News&w=900&h=1200&c=7&rs=1&p=0"
+    "imageQuery": "AI mathematics proof",
+    "image": "https://www.bing.com/th?id=ONUT.3kHI7KIp1w5owP-wpkaGeg&pid=News&w=900&h=1200&c=7&rs=1&p=0"
    }
   ],
   "future": [
    {
     "date": "3 Jan",
     "title": "Saphala Ekadashi",
-    "note": "India Sun 3 Jan; some calendars say 2 or 4 Jan"
+    "note": "Drik Panchang lists Sat 2 Jan; Hindu-Blog and HinduPad say 3 Jan"
    },
    {
-    "date": "7 Jan",
-    "title": "Pausha Amavasya",
-    "note": "Thu 7 Jan per Daily Jagran; check Drik Panchang"
+    "date": "13-14 Jan",
+    "title": "Lohri / Guru Gobind Singh Jayanti",
+    "note": "Drik lists Lohri 13 Jan, Jayanti 14 Jan"
    },
    {
-    "date": "14-15 Jan",
-    "title": "Lohri / Makar Sankranti / Pongal",
-    "note": "Sankranti Fri 15 Jan; Lohri 13 or 14 Jan by source"
+    "date": "15 Jan",
+    "title": "Makar Sankranti / Pongal",
+    "note": "Fri 15 Jan per Drik Sankranti page; festival list says 14 Jan"
    },
    {
     "date": "18 Jan",
     "title": "Pausha Putrada Ekadashi",
-    "note": "Smarta 18 Jan; Vaishnava calendars 19 Jan"
+    "note": "Smarta 18 Jan; some calendars 19 Jan"
    }
   ]
  }
